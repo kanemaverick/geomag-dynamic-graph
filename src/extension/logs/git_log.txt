@@ -1,0 +1,7 @@
+91c7350182db0b3117629f3294801c7fd215f8d7 2026-12-23T02:53:14+08:00 report: all three scenarios, negative mechanism comparison and censored events
+101c52dda7edbe75176b8d7c306d0707cbf1bdf0 2026-12-23T02:32:53+08:00 docs: record extension design and reproducible commands
+805d82b619fe6c4a234ad1820f874e95aebe0252 2026-12-23T02:31:35+08:00 verify: add error-only recalculation, figure and versioned evidence export
+5f7e3534a315dcc936aa9c48c9a5719bfa74ecb1 2026-12-23T02:29:28+08:00 archive: support both verified containers, save safe extension checkpoint bundle
+9f51dfe5f6fd0bedfacbc8d069e6ea53a65256a9 2026-12-23T02:25:55+08:00 extension: lock three-case inference, stratified paired blocks, warning eligibility and seven guard checks
+4ed12dcdbbc4e2c3750cf1a4cabe9ef2b0a5563d 2026-12-23T02:18:29+08:00 extension: freeze matched absolute and signed graphs and rebuild controls on 2012-22 only
+91bffb342ed9e9f5f92e55089c55cce4e311ee70 2026-12-23T02:17:29+08:00 base: preserve frozen source snapshot and dated additional plan

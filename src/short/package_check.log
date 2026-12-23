@@ -1,0 +1,55 @@
+[1] 56304 forecasts, common keys and phase counts, pooled correlations from centered sums OK
+[2] per-event RMSE/MAE recomputed from n/SSE/SAE (1887 rows): OK
+[3] pooled RMSE/MAE and equal-weight event RMSE per seed/phase/split recomputed: OK
+[4a] event-level RMSE differences recomputed (171 rows): OK
+[4b] paired-event bootstrap intervals recomputed from event sums (144 rows, seeds as in run): OK
+[5] metrics_summary seed means consistent with by-seed metrics: OK
+[6] test completeness: 11 events x 3 horizons x 7 models, seeds 3/3/3/3/3/1/1, 335 windows each: OK
+
+RELEASE RECOMPUTE CHECK PASSED.
+[TEST 2] Strict UTC alignment, horizons, and chronological event splits ...
+  PASS: 1104 windows aligned; splits 18/8/11 strictly disjoint by event & year.
+[TEST 3] Vectorized masked Pearson r exactness vs naive np.corrcoef ...
+  PASS: Vectorized masked Pearson r matches naive pairwise np.corrcoef to < 1e-12.
+[TEST 4] Missingness masking & training-only scaler isolation ...
+  PASS: Scaler isolated strictly to train; synthetic missingness properly masked & imputed.
+[TEST 5] Shuffled graph P A P^T spectral/degree invariants & unchanged features ...
+  PASS: Shuffled graph P A P^T preserves degree multiset, edge count, and padded zeros.
+[TEST 7] Unified sample alignment in <RELEASE>/predictions_delta_all_seeds.csv ...
+  PASS: split=train has identical 1584 (event_id, utc, horizon) rows across all models & seeds.
+  PASS: split=val has identical 723 (event_id, utc, horizon) rows across all models & seeds.
+  PASS: split=test has identical 1005 (event_id, utc, horizon) rows across all models & seeds.
+
+ALL VERIFICATION TESTS PASSED.
+Training-only scaler matches frozen values.
+Input hashes, UTC alignment, timing metadata, active station selection and global encoding OK.
+Distinct SuperMAG acknowledgments: 1
+split                   test   train     val
+common_minutes           665    1068     481
+segments                  11      18       8
+issue_count              335     528     241
+pre                      165     252     120
+post                     170     276     121
+station_rows           41445   75170   31462
+missing_NEZ_any            0       0       0
+missing_NEZ_partial        0       0       0
+missing_coord_any          0       0       0
+active_node_windows    20879   37133   15688
+step_count            313185  556995  235320
+masked_steps             231    1104     885
+missing_SYMH               0       0       0
+windows_missing_SYMH       0       0       0
+missing_Bz                 5      28      17
+windows_missing_Bz        23     112      55
+missing_V                 62     155      85
+windows_missing_V        204     366     183
+missing_P                 62     155      85
+windows_missing_P        204     366     183
+missing_n                 62     155      85
+windows_missing_n        204     366     183
+cross_5                   55      85      40
+cross_10                 110     170      80
+cross_15                 165     252     120
+station rows per minute min/max 51 84
+distinct common minute lengths {60: 24, 61: 12, 42: 1}
+All 56304 deltas matched to archive UTC, phases, graph sizes. Error sums rebuilt for 5610 groups. PASS

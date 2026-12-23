@@ -1,0 +1,40 @@
+dst GUARD {"mask_sha256": "1b8ca316ee2fd33def0fc97ebcaf150f1a365978b9c453ebda95724a77349692", "no_node": 0, "no_edge": 0, "node_min": 28, "node_median": 43.0, "node_max": 49, "edge_median": 97.0, "n_windows": 26242, "pairwise_checked": 27336, "target": "dst", "first_input": "2006-01-01T00", "first_t": "2006-01-03T11", "last_t": "2008-12-31T20", "last_label": "2008-12-31T23", "issue_index_sha256": "bcd0a4a71da35a8bea513ce32fd16319bdf7021431fb6bb475bf027dea4c8a32"}
+dst mlp_index_sw 42 finite, aligned and future invariant 6.275
+dst mlp_index_sw 123 finite, aligned and future invariant 6.335
+dst mlp_index_sw 456 finite, aligned and future invariant 6.398
+dst nograph_station_gru 42 finite, aligned and future invariant 7.135
+dst nograph_station_gru 123 finite, aligned and future invariant 7.775
+dst nograph_station_gru 456 finite, aligned and future invariant 8.413
+dst gnn_identity 42 finite, aligned and future invariant 9.113
+dst gnn_identity 123 finite, aligned and future invariant 9.828
+dst gnn_identity 456 finite, aligned and future invariant 10.53
+dst gnn_static_qd 42 finite, aligned and future invariant 11.216
+dst gnn_static_qd 123 finite, aligned and future invariant 11.924
+dst gnn_static_qd 456 finite, aligned and future invariant 12.6
+dst gnn_dynamic_perm 42 finite, aligned and future invariant 13.328
+dst gnn_dynamic_perm 123 finite, aligned and future invariant 14.054
+dst gnn_dynamic_perm 456 finite, aligned and future invariant 14.766
+dst gnn_dynamic_obs 42 finite, aligned and future invariant 15.481
+dst gnn_dynamic_obs 123 finite, aligned and future invariant 16.176
+dst gnn_dynamic_obs 456 finite, aligned and future invariant 16.882
+dst HELD_OUT_FINISHED {"mask_sha256": "1b8ca316ee2fd33def0fc97ebcaf150f1a365978b9c453ebda95724a77349692", "no_node": 0, "no_edge": 0, "node_min": 28, "node_median": 43.0, "node_max": 49, "edge_median": 97.0, "n_windows": 26242, "pairwise_checked": 27336, "target": "dst", "first_input": "2006-01-01T00", "first_t": "2006-01-03T11", "last_t": "2008-12-31T20", "last_label": "2008-12-31T23", "issue_index_sha256": "bcd0a4a71da35a8bea513ce32fd16319bdf7021431fb6bb475bf027dea4c8a32", "counterfactual_singles": 72, "empty_counterfactual_singles": 72, "changed_predictions": 0, "matched_targets": true, "all_finite": true, "issue_mask_without_future_labels_verified": true, "sha256": "94217b5225563a935d0f63d24a793cc056ae31b369cfbee2eb904abb2ea2081f", "elapsed_s": 18.204036899958737, "events": 28, "eligible_hours": 25363}
+ae GUARD {"mask_sha256": "1b8ca316ee2fd33def0fc97ebcaf150f1a365978b9c453ebda95724a77349692", "no_node": 0, "no_edge": 0, "node_min": 28, "node_median": 43.0, "node_max": 49, "edge_median": 97.0, "n_windows": 26242, "pairwise_checked": 27336, "target": "ae", "first_input": "2006-01-01T00", "first_t": "2006-01-03T11", "last_t": "2008-12-31T20", "last_label": "2008-12-31T23", "issue_index_sha256": "bcd0a4a71da35a8bea513ce32fd16319bdf7021431fb6bb475bf027dea4c8a32"}
+ae mlp_index_sw 42 finite, aligned and future invariant 5.943
+ae mlp_index_sw 123 finite, aligned and future invariant 6.023
+ae mlp_index_sw 456 finite, aligned and future invariant 6.084
+ae nograph_station_gru 42 finite, aligned and future invariant 6.736
+ae nograph_station_gru 123 finite, aligned and future invariant 7.423
+ae nograph_station_gru 456 finite, aligned and future invariant 8.124
+ae gnn_identity 42 finite, aligned and future invariant 8.821
+ae gnn_identity 123 finite, aligned and future invariant 9.517
+ae gnn_identity 456 finite, aligned and future invariant 10.193
+ae gnn_static_qd 42 finite, aligned and future invariant 10.871
+ae gnn_static_qd 123 finite, aligned and future invariant 11.555
+ae gnn_static_qd 456 finite, aligned and future invariant 12.285
+ae gnn_dynamic_perm 42 finite, aligned and future invariant 13.02
+ae gnn_dynamic_perm 123 finite, aligned and future invariant 13.753
+ae gnn_dynamic_perm 456 finite, aligned and future invariant 14.549
+ae gnn_dynamic_obs 42 finite, aligned and future invariant 15.27
+ae gnn_dynamic_obs 123 finite, aligned and future invariant 15.96
+ae gnn_dynamic_obs 456 finite, aligned and future invariant 16.649
+ae HELD_OUT_FINISHED {"mask_sha256": "1b8ca316ee2fd33def0fc97ebcaf150f1a365978b9c453ebda95724a77349692", "no_node": 0, "no_edge": 0, "node_min": 28, "node_median": 43.0, "node_max": 49, "edge_median": 97.0, "n_windows": 26242, "pairwise_checked": 27336, "target": "ae", "first_input": "2006-01-01T00", "first_t": "2006-01-03T11", "last_t": "2008-12-31T20", "last_label": "2008-12-31T23", "issue_index_sha256": "bcd0a4a71da35a8bea513ce32fd16319bdf7021431fb6bb475bf027dea4c8a32", "counterfactual_singles": 72, "empty_counterfactual_singles": 72, "changed_predictions": 0, "matched_targets": true, "all_finite": true, "issue_mask_without_future_labels_verified": true, "sha256": "93248206fd0f4f3951d12eb32a1d5f6adfbb02d0db3fabba6292abf0d01f889d", "elapsed_s": 18.28776070009917, "events": 181, "eligible_hours": 18794}

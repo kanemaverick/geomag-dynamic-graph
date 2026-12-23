@@ -1,0 +1,114 @@
+{
+  "sha256": "630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2",
+  "bytes": 243632082,
+  "first_hour": "1997-01-01T00",
+  "last_hour": "2008-12-31T23",
+  "arrays": {
+    "time": {
+      "shape": [
+        105192
+      ],
+      "dtype": "datetime64[h]"
+    },
+    "code": {
+      "shape": [
+        68
+      ],
+      "dtype": "<U3"
+    },
+    "codes": {
+      "shape": [
+        68
+      ],
+      "dtype": "<U3"
+    },
+    "B": {
+      "shape": [
+        105192,
+        68,
+        3
+      ],
+      "dtype": "float64"
+    },
+    "count": {
+      "shape": [
+        105192,
+        68
+      ],
+      "dtype": "uint8"
+    },
+    "mlt": {
+      "shape": [
+        105192,
+        68
+      ],
+      "dtype": "float64"
+    },
+    "mlat": {
+      "shape": [
+        68
+      ],
+      "dtype": "float64"
+    },
+    "mlt_offset_deg": {
+      "shape": [
+        68
+      ],
+      "dtype": "float64"
+    },
+    "mlt_offset_strength": {
+      "shape": [
+        68
+      ],
+      "dtype": "float64"
+    },
+    "bz": {
+      "shape": [
+        105192
+      ],
+      "dtype": "float64"
+    },
+    "speed": {
+      "shape": [
+        105192
+      ],
+      "dtype": "float64"
+    },
+    "density": {
+      "shape": [
+        105192
+      ],
+      "dtype": "float64"
+    },
+    "pressure": {
+      "shape": [
+        105192
+      ],
+      "dtype": "float64"
+    },
+    "dst": {
+      "shape": [
+        105192
+      ],
+      "dtype": "float64"
+    },
+    "ae": {
+      "shape": [
+        105192
+      ],
+      "dtype": "float64"
+    },
+    "al": {
+      "shape": [
+        105192
+      ],
+      "dtype": "float64"
+    },
+    "au": {
+      "shape": [
+        105192
+      ],
+      "dtype": "float64"
+    }
+  }
+}

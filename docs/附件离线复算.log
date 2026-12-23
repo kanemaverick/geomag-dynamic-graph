@@ -1,0 +1,417 @@
+
+>>> audit/package.py --verify
+PASS 928 个文件及清单，10 个搜索补丁含 4 次回退，3 组主模型参数 及扩展参数、3 份推理误差档
+
+>>> audit/packcheck.py
+扫描统计 {'files': 927, 'text': 864, 'manifest': 901, 'zip': 3}
+按文件识别，未检查图像、PDF 内容、大文本、嵌套压缩包和二进制体。
+
+>>> audit/check.py
+Darwin arm64 Python 3.12.16 NumPy 2.3.5 pandas 2.2.3
+PASS 覆盖 2012 87672h≈96.098%, 2022 8760h≈82.734%, 2023 17544h≈70.166%, QC mask=19911
+  ← data/hourly_qc_report.json, data/selected_stations.json, data/station_summary_qc.csv, data/yearly_coverage_qc.csv, model/final_test/missingness_audit.json, physics/manifest.json, physics/station_influence/manifest.json, risk/input_hashes.json 
+PASS 亚暴 488/522 配对，260 个事件日, pre ΔH/H=-0.001717/+0.018107, post ΔH/H=-0.005248/+0.032126, latepost ΔH/H=-0.007681/+0.027180, strictpost ΔH/H=-0.010353/+0.021372
+  ← substorm/results/events_and_controls_utc.csv, substorm/results/paired_H_vs_dH_comparison.csv, substorm/results/per_event_table.csv, substorm/results/superposed_curves_1min.csv 
+PASS 脉冲 36/37 有效, main_dN_r07 Δ=+0.07183 上升 35, cm_removed_r07 Δ=+0.04965 上升 35
+  ← pulse/event-times.csv, pulse/pulse_per_event_results.csv, pulse/pulse_summary_metrics.csv 
+PASS 短窗 11个测试事件 335窗，动态−单位 RMSE 窗等权/事件等权 5min +0.1500/+0.1003, 10min +0.2488/+0.0829, 15min +0.4215/+0.2143
+  ← pulse/event-times.csv, short/event_audit.csv, short/event_error_sums.csv, short/metrics_by_seed.csv, short/metrics_summary.csv 
+PASS 2025资料 15/68站，覆盖21.75497%，台账 -100 6+左删失1, -50 32+左删失1
+  ← data/selected_stations.json, extdata/reports/crossings.csv, extdata/reports/hourly_coverage.csv, extdata/reports/stations.csv, extdata/reports/summary.json 
+PASS 切分和验证 27行训练摘录，原始验证最小 4.954777，QC seed42 验证 4.971100，四图同参 91387，三切分 [87610, 8698, 17482]
+  ← data/hourly_qc_report.json, data/selected_stations.json, model/autoresearch/loop-261223-0054/qc_val_comparison.json, model/autoresearch/loop-261223-0054/results.tsv, model/final_test/metadata.json, model/final_test/metrics_per_seed.csv, model/logs/frozen_training.csv, model/logs/iter6_verify.json, model/logs/provenance.json, model/logs/qc_verify.json, physics/controls_dst50_nonoverlap.csv 
+PASS 小时表 连续 2020–24 小时，逐行复算总边和跨纬密度
+  ← physics/hourly_topology_2020_2024.csv.gz 
+PASS 越线 -100nT 17→17; -50nT 50→49; −1h≤−30 46/50; quiet 同UTC 49/49 DiD=+0.0531423 [+0.028806,+0.079869] p=9.999e-05; at_risk 同UTC 3/49 DiD=+0.0177641 [-0.009804,+0.045518] p=0.21748; 5月最低 -406 [05-11 02,+1h) UTC
+  ← physics/controls_at_risk_dst50_nonoverlap.csv, physics/controls_dst50_nonoverlap.csv, physics/events_dst100.csv, physics/events_dst50.csv, physics/may2024_hourly.csv, physics/summary_statistics.csv + 小时表
+PASS 站点 S2 417 边，跨纬 19，删 LRV 后 0，6664 对×站记录
+  ← data/station_summary_qc.csv, physics/snapshot_edges.csv, physics/station_influence/loso_station_influence.csv, physics/station_influence/pair_station_deletion.csv, physics/station_influence/s2_station_deletion.csv + 越线配对
+PASS 概率 val_2022 阳性 63/7999，logreg C−B ΔAP=-0.018307, test_2023_2024 阳性 149/15093，logreg C−B ΔAP=-0.023743
+  ← physics/forecast_features.csv.gz, risk/input_hashes.json, risk/metrics_summary.csv, risk/predictions_test_2023_2024.csv.gz, risk/predictions_val_2022.csv.gz + 小时表
+PASS 密度跃变 quiet +0.046756，at_risk +0.018974，测试发报 128 命中 11 虚警 117
+  ← jumps/alert_summary.csv, jumps/alerts.csv, jumps/pair_peaks.csv, jumps/paired_ci.csv, jumps/thresholds.csv, jumps/train_eligible_runs.csv, physics/controls_at_risk_dst50_nonoverlap.csv, physics/controls_dst50_nonoverlap.csv, physics/forecast_features.csv.gz + 小时表
+PASS 预测 9×3×17482 行 UTC 及三时效标签，环电流回退 421 行
+  ← data/selected_stations.json, model/final_test/metadata.json, model/final_test/predictions_test.csv.gz + 小时表
+PASS 误差 种子分数均值/集成分数 persistence 8.09105/8.09105, obrien_mcpherron_2000 7.31418/7.31418, ridge_dst_sw 6.72645/6.72645, mlp_dst_sw 6.78111/6.75640, nograph_station_gru 6.62862/6.58084, gnn_identity 6.68754/6.63821, gnn_static_geo 6.62188/6.58207, gnn_dynamic_perm 6.65903/6.61194, gnn_dynamic_obs 6.65564/6.61178，最大绝对偏差 RMSE/MAE/r 3.1e-05/2.6e-05/6e-10
+  ← model/final_test/metrics_by_year_2023_2024.csv, model/final_test/metrics_ex_may2024.csv, model/final_test/metrics_per_seed.csv, model/final_test/metrics_summary.csv, model/recheck/ensemble_metrics.csv + 预测
+PASS 极值 按目标小时筛选，实测动态图集成 1/2/3h 最低值差/同步差 nT -6.192/-6.192, +2.433/+94.303, +20.251/+133.773
+  ← model/final_test/may2024_underestimation.csv, model/recheck/may2024_ensemble_minima.csv + 预测
+PASS 配对区间 56 个配对区间，集成三时效均值差(nT) 动态 −nograph_station_gru +0.030944 [-0.014369,+0.077348], −gnn_identity -0.026435 [-0.059588,+0.003675], −gnn_static_geo +0.029709 [+0.006146,+0.057779], −gnn_dynamic_perm -0.000157 [-0.028002,+0.030832]
+  ← model/final_test/bootstrap_paired_ci.csv + 预测
+PASS 解释 49 事件 × 2 时次，读出权重最高站遮蔽变化相对全站均值 +0.728609 nT
+  ← model/interpretation/event_pre12h_group_attention.csv, model/interpretation/interpretation_summary.json, model/interpretation/occlusion_per_timestamp.csv, model/interpretation/region_enrichment_summary.csv, physics/controls_dst50_nonoverlap.csv + 预测
+  WARN 冷却汇总 8 行零报警却写 FAR=0，应按未定义处理。
+PASS 报警 冷却72组及24h合并36组，动态图集成 -50 资格15070 触发47 发报39 中33 漏17 虚6 起点提前0h 24, -100 资格16864 触发13 发报12 中10 漏7 虚2 起点提前0h 10
+  ← model/final_test/warning_at_risk_3h_cooldown_ledger.csv, model/final_test/warning_at_risk_3h_cooldown_summary.csv, model/final_test/warning_audit_frozen_24h_summary.csv + 预测及小时表
+SKIP QC增强（未提供 --qc）
+本次已执行的检查均通过。 未训练。
+
+>>> audit/calendar_ci.py --verify audit/calendar_ci.csv
+PASS 16 个日历块配对区间，B=5000，seed=20261223 ← model/final_test/predictions_test.csv.gz
+
+>>> audit/probe.py
+train 2021-12-03T11 2021-12-31T20 682
+val 2022-01-03T11 2022-12-31T20 8698
+test 2023-01-03T11 2023-01-31T20 682
+PASS 6 个未来扰动点与当前值负对照，跨年切分、目标缺测无压缩、配置默认值一致。
+仅审计 CPU 预处理函数。未执行图、网络前向或训练。
+← model/final_test/metadata.json, model/code/exp_gnn_dst/src/{config,dataset}.py
+dataset.py SHA-256 331486ecdbd8ff31ac6fb73736ef3b0b1a53c90e3f56f72bc04c4835b579adb5
+
+>>> audit/substorm_matmul.py
+Darwin arm64 3.12.16 NumPy 2.3.5 BLAS accelerate
+03_network_analysis.py LF-SHA256 672cbe2f35e949ea4ef3a5656eeecee9607b0829dd711cb92db6715a9c23e85f
+warning counts in order: divide by zero, overflow, invalid value
+ones float64 7 matmul [0, 0, 0] einsum 0, entries 30
+ones float64 8 matmul [0, 0, 0] einsum 0, entries 30
+ones float64 12 matmul [0, 0, 0] einsum 0, entries 30
+ones float64 24 matmul [0, 0, 0] einsum 0, entries 30
+ones float32 7 matmul [0, 0, 0] einsum 0, entries 30
+ones float32 8 matmul [0, 0, 0] einsum 0, entries 30
+ones float32 12 matmul [0, 0, 0] einsum 0, entries 30
+ones float32 24 matmul [0, 0, 0] einsum 0, entries 30
+ones int64 7 matmul [0, 0, 0] einsum 0, entries 30
+ones int64 8 matmul [0, 0, 0] einsum 0, entries 30
+ones int64 12 matmul [0, 0, 0] einsum 0, entries 30
+ones int64 24 matmul [0, 0, 0] einsum 0, entries 30
+original fixture windows 1 masked 0 active 11 11 valid pairs scored 55 max_abs_dr 3.331e-16
+matmul warnings 0 {'N': [0, 0, 0], 'Sx': [0, 0, 0], 'Sxx': [0, 0, 0], 'Sxy': [0, 0, 0]}
+boundary fixtures windows 5 masked 3 active 0 14 valid pairs scored 121 max_abs_dr 5.551e-17
+matmul warnings 0 {'N': [0, 0, 0], 'Sx': [0, 0, 0], 'Sxx': [0, 0, 0], 'Sxy': [0, 0, 0]}
+SKIP archival windows: no approved input provided
+PASS numerical comparisons. Warning counts reported separately.
+
+>>> audit/s2.py
+PASS r_full pairs,positive,negative,HL,HL+,HL- 903 417 244 180 19 82
+PASS full positive edges max_abs_dr 3.33e-16
+PASS r_drop_last pairs,positive,negative,HL,HL+,HL- 903 111 8 180 18 0
+Sources physics/snapshot_{nodes,edges}.csv, physics/station_influence/s1_s4_lrv_l1o_polarity.csv
+
+>>> audit/rank.py
+PASS 43 station identities and 903 pair updates, sign & signed class, max abs error 4.44e-16
+Source audit/s2_signed.csv, audit/s2_factors.csv, physics/snapshot_nodes.csv
+R 11 first_share 0.40349070 effective_dim 4.31513850
+R 12 first_share 0.78424508 effective_dim 1.59697809
+all positive old/full/retained/new/rank1/joint 111 417 81 336 429 328
+all negative old/full/retained/new/rank1/joint 8 244 0 244 261 244
+all both old/full/retained/new/rank1/joint 119 661 81 580 690 572
+low_high positive old/full/retained/new/rank1/joint 18 19 1 18 19 18
+low_high negative old/full/retained/new/rank1/joint 0 82 0 82 95 82
+low_high both old/full/retained/new/rank1/joint 18 101 1 100 114 100
+PASS s2_partition.csv 21
+PASS s2_spectrum.csv 2
+
+>>> audit/increments.py
+PASS model/final_test/predictions_test.csv.gz -> audit/increments.csv and model/recheck/ensemble_metrics.csv
+9 models x 3 horizons, 17482 rows and 198 tail hours each. Persistence increment r undefined.
+          model  horizon_h     n  r_increment  rmse_nT   mae_nT  target_le_nT  n_tail  tail_rmse_nT  tail_mae_nT  tail_bias_nT  tail_sse_share
+gnn_dynamic_obs          1 17482     0.640613 4.003216 2.450475          -100     198     18.527666    11.882125      1.692393        0.242604
+gnn_dynamic_obs          2 17482     0.589788 6.806601 4.195197          -100     198     34.504659    22.319538      7.449098        0.291051
+gnn_dynamic_obs          3 17482     0.535026 9.025519 5.505506          -100     198     48.274843    32.603854     14.477342        0.324020
+
+>>> jumps/code/run.py --verify
+Python 3.12.16 NumPy 2.3.5 single process, 1 BLAS thread
+Read-only replay from training runs and observed dst_t in evidence/risk
+split,grid_hours,first_issue_t_idx,last_issue_t_idx,candidate_hours,n_at_risk_hours,risk_head36_hours,hours_le_m50,n_events,eligible_pre3_windows,events_all_three_eligible
+val_2022,8760,87731,96428,8698,7976,7999,168,21,63,21
+test_2023_2024,17544,96491,113972,17482,15070,15093,1006,50,149,49
+split,signal,threshold,n_at_risk_hours,n_raw_triggers,n_events,n_alerts,hits,misses,false_alarms,pod,far,csi,lead_end_1h,lead_end_2h,lead_end_3h,positive_start_lead_hits,mean_lead_end_h,mean_lead_start_h
+val_2022,jump,0.05344809823261385,7976,87,21,75,3,18,72,0.14285714285714285,0.96,0.03225806451612903,0,2,1,3,2.3333333333333335,1.3333333333333335
+val_2022,density,0.2730173493877896,7976,75,21,35,4,17,31,0.19047619047619047,0.8857142857142857,0.07692307692307693,2,2,0,2,1.5,0.5
+val_2022,residual_jump,0.028961823130450842,7976,101,21,90,6,15,84,0.2857142857142857,0.9333333333333333,0.05714285714285714,0,2,4,6,2.6666666666666665,1.6666666666666665
+val_2022,amplitude,13.525638395736562,7976,152,21,61,10,11,51,0.47619047619047616,0.8360655737704918,0.1388888888888889,4,3,3,6,1.9,0.8999999999999999
+test_2023_2024,jump,0.05344809823261385,15070,143,50,128,11,39,117,0.22,0.9140625,0.0658682634730539,5,4,2,6,1.7272727272727273,0.7272727272727273
+test_2023_2024,density,0.2730173493877896,15070,128,50,54,7,43,47,0.14,0.8703703703703703,0.07216494845360824,2,4,1,5,1.8571428571428572,0.8571428571428572
+test_2023_2024,residual_jump,0.028961823130450842,15070,185,50,165,10,40,155,0.2,0.9393939393939394,0.04878048780487805,2,5,3,8,2.1,1.1
+test_2023_2024,amplitude,13.525638395736562,15070,230,50,95,19,31,76,0.38,0.8,0.15079365079365079,9,8,2,10,1.631578947368421,0.631578947368421
+group,n,n_m3,n_m2,n_m1
+val_2022,21,7,9,5
+test_2023_2024,50,8,21,21
+paired_events,49,8,20,21
+quiet,49,20,14,15
+at_risk,49,16,25,8
+control,n_pairs,mean_event_peak,mean_control_peak,mean_paired_difference,ci95_low,ci95_high,resamples,seed
+quiet,49,0.05536129001550618,0.008605265382332014,0.046756024633174166,0.02262722632877969,0.07445693216591263,10000,20261223
+at_risk,49,0.05536129001550618,0.03638705839645808,0.018974231619048095,-0.0014930977201244723,0.04335934295484538,10000,20261223
+PASS: 9 tables byte-identical, inputs and derived mask verified
+
+>>> window/code/verify.py
+PASS hashes; 15070 rational identities; 143 triggers; 128 alerts; S2 overlap; 4 groups
+
+>>> lead/replay.py --verify
+Python 3.12.16 NumPy 2.3.5 blocks 53 B 5000 seed 20261223
+SHA256 4fc8e07a47663c18a8b1a7b82158b497aea0790996b07ebd22bc2f45b4d74879 model/final_test/predictions_test.csv.gz
+SHA256 a25e4871e04a186de74a26035b91d3d381ee597996e5dcd6711bb07a54eb62e0 risk/predictions_test_2023_2024.csv.gz
+UTC history 17544 hours, minimum first 59 h -26.0 <- risk/predictions_test_2023_2024.csv.gz
+Verified 9 x 3 x 17482 UTC labels and 3 targets, float32 triggers agree <- model/final_test/predictions_test.csv.gz
+PASS warning_audit_frozen_24h_summary.csv 18 ensemble rows (zero-alert FAR: original 0, replay blank)
+PASS event_warnings.csv 18 ensemble rows (zero-alert FAR: original 0, replay blank)
+PASS warning_audit_frozen_24h_ledger.csv 356 records, 4 methods; reconstructed others: gnn_identity, gnn_static_geo, mlp_dst_sw, ridge_dst_sw, persistence
+PASS warning_at_risk_3h_cooldown_summary.csv 18 ensemble rows (zero-alert FAR: original 0, replay blank)
+PASS warning_at_risk_3h_cooldown_ledger.csv 637 records, 8 methods; reconstructed others: persistence
+PASS blocks.csv 1908 rows
+PASS cooldown_hours.csv.gz 31934 rows
+PASS lead_events.csv 134 rows
+PASS ledger.csv 1464 rows
+PASS paired.csv 32 rows
+PASS summary.csv 36 rows
+All checks completed; no fitting.
+
+>>> lead/test_replay.py
+test_published (__main__.Delivery.test_published) ... ok
+test_calendar_and_zero_denominators (__main__.Rules.test_calendar_and_zero_denominators) ... ok
+test_exact_and_lead (__main__.Rules.test_exact_and_lead) ... ok
+test_fixed_cooldown_labels_do_not_depend_on_matching (__main__.Rules.test_fixed_cooldown_labels_do_not_depend_on_matching) ... ok
+test_threshold_history (__main__.Rules.test_threshold_history) ... ok
+test_transitive_merge_one_to_one (__main__.Rules.test_transitive_merge_one_to_one) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.191s
+
+OK
+
+>>> phase/code/replay.py
+PASS 1911 counted endpoints, 147 group records, 49 paired events, 10000 joint bootstrap draws
+PASS 5 reconstructed tables and original count file sha256, tolerance 2e-14
+Primary effect,metric,n_events,far,near,change,ci95_low,ci95_high
+event_minus_at_risk,D0_minus_E,49,-0.0035235805107751727,0.015219721004422588,0.01874330151519776,-0.0066487338263758276,0.04511660866479687
+
+>>> audit/phase_check.py
+PASS event minus quiet D0-E 0.055731971 [0.033234677, 0.080657390]
+PASS event minus at_risk D0-E 0.018743302 [-0.006648734, 0.045116609]
+Source phase/raw_counts and summary, physics controls. Original nonoverlapping IDs preserved.
+
+>>> audit/s6c.py
+PASS s6c.csv 9
+PASS s6c_events.csv 50
+Sources jumps/events,alerts,thresholds; lead/lead_events,ledger,cooldown_hours; window/eligible
+model gnn_dynamic_obs
+threshold_nT -50
+protocol cooldown3
+events 50
+eligible_hours 15070
+jump_issued 128
+model_issued 39
+same_release_hour 7
+same_release_false 1
+jump_hits 11
+model_hits 33
+both 10
+jump_only 1
+model_only 23
+neither 16
+jump_earlier 4
+same_lead 6
+model_earlier 0
+delta_m2 0
+delta_m1 0
+delta_0 6
+delta_p1 4
+delta_p2 0
+mean_jump_minus_model_h 0.4
+jump_pre_start 6
+model_pre_start 9
+both_pre_start 3
+
+>>> aecheck/aecheck/verify_tables.py aecheck
+all_1997_2008 AE matched 105192 ties 1714 ties-to-even discrepancies 880 hourly AU-AL discrepancies 26112
+train_1997_2004 AE matched 70128 ties 1163 ties-to-even discrepancies 595 hourly AU-AL discrepancies 17437
+validation_2005 AE matched 8760 ties 132 ties-to-even discrepancies 64 hourly AU-AL discrepancies 2137
+test_2006_2008 AE matched 26304 ties 419 ties-to-even discrepancies 221 hourly AU-AL discrepancies 6538
+PASS 144 calendar months, 12 years, four periods, three indices and annual AE hashes.
+
+>>> audit/indices.py
+AE Kyoto offset h -1 compared 26303 equal 748 MAE nT 55.87427289662776
+AE Kyoto offset h 0 compared 26304 equal 26304 MAE nT 0.0
+AE Kyoto offset h 1 compared 26303 equal 748 MAE nT 55.87427289662776
+PASS basdata/omni_sources,interface,omni_yearly -> aecheck/frozen,version,edition,rounding -> polar configs
+PRVAE/E02, code 10 6311520 minutes, 105192 hours, 26112 hourly AE vs rounded AU-AL differences
+PASS substorm/metadata/data_quality_summary.csv, >=98% raw vs 1-decimal 21 22
+
+>>> audit/polar_check.py
+PASS dst 18 fits, 531 epochs, split, selection, feature list, input/source hashes
+PASS dst persistence time alignment and 2007/08 extrema 
+PASS dst confirmed events 28 pre-reconstruction support 0 eligible 25363 complete events 28 first 23 ready flags checked for prefix compatibility only
+PASS dst dynamic triggers/issues/hits/false/early 33 23 13 10 5
+dst dynamic minus nograph_station_gru nT -0.004289 [-0.015851, 0.007633]
+dst dynamic minus gnn_identity nT -0.011853 [-0.038280, 0.005635]
+dst dynamic minus gnn_static_qd nT -0.024220 [-0.031316, -0.016856]
+dst dynamic minus gnn_dynamic_perm nT -0.007312 [-0.018514, 0.003632]
+PASS ae 18 fits, 378 epochs, split, selection, feature list, input/source hashes
+PASS ae persistence time alignment and 2007/08 extrema + 2007/08 AE hashes against three sources
+PASS ae confirmed events 181 pre-reconstruction support 0 eligible 18794 complete events 176 first 23 ready flags checked for prefix compatibility only
+PASS ae dynamic triggers/issues/hits/false/early 49 48 41 7 6
+ae dynamic minus nograph_station_gru nT -1.227333 [-1.489510, -0.972593]
+ae dynamic minus gnn_identity nT -1.263402 [-1.505150, -1.025254]
+ae dynamic minus gnn_static_qd nT 0.149156 [-0.066394, 0.357804]
+ae dynamic minus gnn_dynamic_perm nT -0.527662 [-0.695881, -0.360709]
+PASS 768 metrics, 256 mean3, 896 paired intervals, 64 gates and 7224 ledger rows
+Sources polar/outputs and tables, basdata/omni_yearly, aecheck/scalar. No targets saved.
+
+>>> audit/extension_check.py
+PASS 21 runs, 383 epochs, archived validation rule <- extension/tables/training_{epochs,summary}.csv
+PASS year boundary: last 24 h maximum disturbance -23.0 nT; Jan 1 confirmations are not forecastable <- risk/predictions_test_2023_2024.csv.gz, extdata/reports/crossings.csv, audit/year_start.csv, persistence errors
+PASS full_2324 releases 2023-01-03T12 2024-12-31T21 17482 mean nodes 47.3749 zero positive 0 negative present 17226
+PASS 27 series, 1416042 component values, 3 ridge float deltas <- model/final_test/predictions_test.csv.gz
+  -50 hits/all/eligible 33 50 50 false/alerts 13 46 first alert end 2023-01-04T05:00Z
+  -100 hits/all/eligible 10 17 17 false/alerts 5 15 first alert end 2023-02-27T15:00Z
+PASS masked_2324 releases 2023-01-03T12 2024-12-31T21 17482 mean nodes 14.8183 zero positive 6 negative present 9948
+  -50 hits/all/eligible 22 50 50 false/alerts 13 35 first alert end 2023-01-04T07:00Z
+  -100 hits/all/eligible 5 17 17 false/alerts 5 10 first alert end 2023-02-27T16:00Z
+PASS year_2025 releases 2025-01-03T12 2025-12-31T21 8698 mean nodes 14.7704 zero positive 3 negative present 4639
+  -50 hits/all/eligible 15 33 32 false/alerts 13 28 first alert end 2025-01-04T07:00Z
+  -100 hits/all/eligible 3 7 6 false/alerts 0 3 first alert end 2025-06-01T10:00Z
+PASS 528 RMSE/MAE/r/bias rows, 1056 alert rows, 264 ensemble ledgers, original lead L <- extension/results/inference, extension/tables, lead/lead_events.csv
+PASS 176 paired contrasts (48 h, UTC year strata, 2000 draws) <- extension/tables/bootstrap.csv
+Overlap -50 both/full-only/masked-only 22 11 0
+Overlap -100 both/full-only/masked-only 5 5 0
+PASS mask_events.csv 1474
+PASS mask_overlap.csv 44
+
+>>> audit/sectors.py
+PASS BAS 125 candidates -> 68, first 3 split coverage [0.80059341, 0.70472066, 0.65428374] UTC months 144 trimmed to 98863142 rows, unequal overlaps 34
+  <- basdata/{station_coverage,split_coverage,bas_monthly,different_overlaps,omni_yearly}.csv, bas_source and interfaces; polar5/station_order.csv, replication/monthly_input.csv, both environments and catalogs
+PASS 1997-2004 matched 5522 common/days/months 4017 2338 96 <- replication/selection, pairing, included and counts
+1997-2004 full pre n 4017 pp/day95/month95 [-0.632687, -0.941255, -0.314596, -0.919472, -0.35422]
+1997-2004 full strict_post n 4017 pp/day95/month95 [-4.470846, -4.939074, -4.019799, -5.025814, -3.910127]
+1997-2004 posthoc_omit pre n 3035 pp/day95/month95 [-0.304636, -0.6618, 0.051628, -0.606886, 0.006345]
+1997-2004 posthoc_omit strict_post n 3035 pp/day95/month95 [-3.76355, -4.265861, -3.273327, -4.346983, -3.189152]
+PASS 2006-2008 matched 2035 common/days/months 1224 811 36 <- replication/selection, pairing, included and counts
+PASS polar5 118030 lag records, full-grid pre/strict_post dN and N at r>=.7 in pp [np.float64(-0.252124), np.float64(-1.947899), np.float64(0.436124), np.float64(1.42016)] <- polar5/lag_counts.csv.gz, effects.csv
+2006-2008 full pre n 1224 pp/day95/month95 [-0.797654, -1.519465, -0.08941, -1.470307, -0.159064]
+2006-2008 full strict_post n 1224 pp/day95/month95 [-4.697684, -5.646461, -3.764242, -5.979167, -3.445697]
+PASS 312 published effect rows; day and month cluster bootstrap 5000 draws, seed 20261223 <- replication/event_did_pp.csv.gz, effects.csv and polar5/sector_difference.csv
+PASS 384 rows including year omissions; no raw station data read
+
+>>> audit/replay2005.py
+PASS 2005 only 105120 ticks, 105094 legal, 76121 scored, 1627 positive, 549 covered events <- replay/support and scores CSV, events.csv
+PASS S H2 all/covered 403 315 q99 0.25034593 triggers/alerts/hits 486 226 8 <- replay/issues.csv, alarm_metrics.csv
+PASS activity H2 all/covered 403 315 q99 109.84818922 triggers/alerts/hits 244 103 0 <- replay/issues.csv, alarm_metrics.csv
+PASS 10 annual estimates and CIs. S AP, prevalence, AUC [0.02218043, 0.02137387, 0.50018977] <- replay/annual.csv, calendar_blocks.csv
+PASS independent 2005 case subset 429 night-day pp -0.811379 <- replay/{pairing,case_inclusion,case_effects}.csv
+
+>>> audit/replay_products.py
+Full 5-minute grid 105120 scored 76121 all labels and eligible opportunities reconstructed
+S_ap 0.022180430032 0.019602959785 0.025912618597
+S_rate 0.021373865293 0.01978824666 0.022928617661
+S_ap_minus_rate 0.00080656473876 -0.0011400320378 0.0041219878917
+S_auc 0.50018977451 0.47571170955 0.52533084358
+activity_ap 0.017294066988 0.015997157066 0.018698184267
+activity_rate 0.021373865293 0.01978824666 0.022928617661
+activity_ap_minus_rate -0.0040797983054 -0.0049484630243 -0.0031170924856
+activity_auc 0.44494147435 0.4204665551 0.46964665258
+S_ap_common 0.022180430032 0.019602959785 0.025912618597
+S_minus_activity_ap 0.0048863630442 0.0025416678327 0.0084098602191
+PASS replay/src/offline.py line 93 batches 80 exact elements 65093016
+PASS replay/src/offline.py line 95 batches 80 exact elements 10002
+PASS 53-block counts, integer and half-rank verification. Warnings depend on platform and run.
+
+>>> audit/abg.py
+PASS QC fingerprint, UTC labels, targets, extension nodes, inactive controls: 8779
+max |CPU-GPU| seed, ensemble nT 0.018795927734402085 0.005624342447921056
+PASS abg_summary.csv 3 rows
+2023 drop - CPU, nT 0.000202904 [-0.001358096, 0.001878296]
+2024 drop - CPU, nT 0.000000366 [0.000000000, 0.000001333]
+all drop - CPU, nT 0.000086236 [-0.000579082, 0.000852670]
+PASS abg_rmse.csv 48 rows
+PASS abg_boundary.csv 60 rows
+PASS abg_alerts.csv 3 rows
+
+>>> state/state.py
+Python 3.12.16 NumPy 2.3.5 draws SHA256 fb21e9f6a561e302d46a360343e77f0530b99b484a95ebfd73a1f39e2c7f12ec
+ae PASS all ensemble metrics, graph ledgers, opportunities, paired CIs; max G closure error 1.6981971384666394e-11
+{'target': 'ae', 'events': 181, 'eligible': 181, 'dynamic_early': 6, 'identity_early': 6, 'both': 5, 'dynamic_only': 1, 'identity_only': 1, 'neither': 174}
+dst PASS all ensemble metrics, graph ledgers, opportunities, paired CIs; max G closure error 1.9512169657787126e-14
+{'target': 'dst', 'events': 28, 'eligible': 28, 'dynamic_early': 5, 'identity_early': 6, 'both': 4, 'dynamic_only': 1, 'identity_only': 2, 'neither': 21}
+PASS all 4 aggregate tables agree; files and sibling inputs verified read-only
+
+>>> state2/state2.py
+PASS WDC: 12 streams, 17482 origins, 15070 ready, 50 events, risk labels and cooldown ledgers
+PASS WDC: G closure all draws, max absolute error 6.505906924303417e-14
+wdc_dst H23: 99 delta_ME -0.733792896969697 CI -1.0199477257305667 -0.44668525760784245 valid 5000
+polar_dst H23: 56 delta_ME 0.036119120461600075 CI -0.4473786763377574 0.5414798408426252 valid 5000
+polar_ae H23: 353 delta_ME -9.51793121773753 CI -10.783220110477492 -8.318214081915347 valid 5000
+PASS H strata, signed MSE identities and RMSE/G checks for all 12 cells
+PASS read-only reconstruction, relative hashes and all tables
+
+>>> audit/state_check.py
+PASS polar_ae origins A/B/C 7448 18260 534 H23 n 353 ME delta nT -9.517931 95% [-10.78322011  -8.31821408]
+PASS polar_dst origins A/B/C 879 25279 84 H23 n 56 ME delta nT 0.036119 95% [-0.44737868  0.54147984]
+PASS wdc_dst origins A/B/C 2412 14921 149 H23 n 99 ME delta nT -0.733793 95% [-1.01994773 -0.44668526]
+PASS state, state2 manifests, 96 RMSE, 72 paired contrasts, 12 bias rows and polar overlaps
+
+>>> audit/common_alerts.py
+Regular graph threshold bits changed by float32 averaging per threshold: [0, 0]
+PASS latency source fingerprints, recorded probes, 18 fits, 389 epochs
+PASS latency regular archive matches source, exact absolute errors and bits
+PASS latency two event lists, 64 original alarm sets, 3015 ledger rows
+PASS latency 288 scores (r via moments), 384 paired CIs, 108 versus_regular including all 12 dynamic_minus_identity rows
+PASS blind baseline in nT, training scale, disabled-channel constants and graph counts
+PASS blind source fingerprints, recorded probes, 18 fits, 336 epochs
+PASS blind regular archive matches source, exact absolute errors and bits
+PASS blind two event lists, 72 original alarm sets, 4739 ledger rows
+PASS blind 288 scores (r via moments), 384 paired CIs, 108 versus_regular including all 12 dynamic_minus_identity rows
+PASS common_alerts.csv 24 rows
+scenario           model  threshold  n_events  alerts  hits  false_alarms  h1  h2  h3  early
+ regular gnn_dynamic_obs        -50        50     101    32            69  23   7   2      9
+ regular gnn_dynamic_obs       -100        17      28    10            18  10   0   0      0
+ latency gnn_dynamic_obs        -50        50      95    25            70  19   4   2      6
+ latency gnn_dynamic_obs       -100        17      25     2            23   2   0   0      0
+   blind gnn_dynamic_obs        -50        50      92    33            59  16  15   2     17
+   blind gnn_dynamic_obs       -100        17      15     5            10   4   1   0      1
+PASS common_rates.csv 32 rows
+PASS common_graph.csv 3 rows
+scenario  n_origins  blocks  draws     seed  dynamic_minus_identity        lo        hi  change_vs_regular  change_lo  change_hi
+ regular      17482     105   5000 20261223               -0.026435 -0.058530  0.005472                NaN        NaN        NaN
+ latency      17482     105   5000 20261223               -0.025401 -0.057365  0.009087           0.001034  -0.036608   0.044385
+   blind      17482     105   5000 20261223               -0.581912 -0.984798 -0.143509          -0.555477  -0.944543  -0.131563
+Scenarios regular, latency, blind on 17482 common origins, no refit
+
+>>> readout/verify.py
+PASS SHA-256, recomputed tables, CPU vs archive prediction gaps, quiet-reference intervals
+region / basis / contrast / percentage points [95% CI]
+auroral_65_75 available event_minus_quiet 2.525545 [1.508646, 3.536035]
+auroral_65_75 available event_minus_risk 0.554647 [-0.408182, 1.531711]
+auroral_65_75 available risk_minus_quiet 1.970898 [0.849701, 3.033408]
+auroral_nightside available event_minus_quiet 0.984199 [0.290746, 1.685119]
+auroral_nightside available event_minus_risk -0.174796 [-0.806664, 0.490391]
+auroral_nightside available risk_minus_quiet 1.158995 [0.387919, 1.899428]
+nightside_18_06 available event_minus_quiet -1.328092 [-2.441349, -0.220301]
+nightside_18_06 available event_minus_risk -2.071961 [-3.919620, -0.310972]
+nightside_18_06 available risk_minus_quiet 0.743869 [-0.731315, 2.335032]
+auroral_65_75 common event_minus_quiet 2.734346 [1.647705, 3.802697]
+auroral_65_75 common event_minus_risk 0.613723 [-0.456691, 1.699422]
+auroral_65_75 common risk_minus_quiet 2.120623 [1.015690, 3.187905]
+auroral_nightside common event_minus_quiet 1.039237 [0.340071, 1.734144]
+auroral_nightside common event_minus_risk -0.290917 [-0.995568, 0.414789]
+auroral_nightside common risk_minus_quiet 1.330154 [0.570369, 2.069453]
+nightside_18_06 common event_minus_quiet -0.967529 [-2.126981, 0.124904]
+nightside_18_06 common event_minus_risk -2.174171 [-4.176844, -0.193048]
+nightside_18_06 common risk_minus_quiet 1.206643 [-0.449676, 2.977363]
+Empty sectors: 0 Excluded events: 0
+CPU vs GPU archive max abs nT, single then ensemble: 0.006668199951171516 0.002041020751946121
+
+>>> audit/readout_check.py
+PASS available event_minus_quiet pp [2.525545 1.508646 3.536035]
+PASS available event_minus_risk pp [ 0.554647 -0.408182  1.531711]
+PASS common event_minus_quiet pp [2.734346 1.647705 3.802697]
+PASS common event_minus_risk pp [ 0.613723 -0.456691  1.699422]
+PASS 294 times aligned to 49 physics pairs, 98 station intersections, 7 availability and 18 effect rows. Max float64 gaps (pp) {'available': 4.1967723513058885e-07, 'common': 4.440892098500626e-16}
+
+>>> audit/blind_pairs.py
+PASS blind_leads 50 rows
+PASS blind_pairs 4 rows
+
+>>> opportunity/verify.py
+S23: AP 0.189787663 vs 0.191633961, difference -0.001846297 [-0.009002395, +0.005277670]
+S123: AP 0.593448384 vs 0.593768713, difference -0.000320329 [-0.015858402, +0.014485050]
+PASS SHA-256, 18 PR jump integrals and AUROCs, 16 paired 5000-draw intervals, 18 threshold rows
+
+>>> audit/opportunity_check.py
+S23 n 15070 positives 99 negatives 14971 H1 retained as negatives 50 S>=50 no/1/2/3 6 28 9 2 AP 0.189787663 AUROC 0.925507834
+S23 AP dynamic minus identity -0.001846297 [-0.009002395, 0.005277670]
+S123 n 15070 positives 149 negatives 14921 H1 positives 50 S>=50 no/1/2/3 6 30 9 2 AP 0.593448384 AUROC 0.950153133
+S123 AP dynamic minus identity -0.000320329 [-0.015858402, 0.014485050]
+PASS 18 scores, 18 threshold decompositions, 16 paired 5000-draw intervals from hourly forecasts
+
+PASS 31 offline checks. No raw arrays, training or new inference.

@@ -1,0 +1,18 @@
+commit 0e57781f6825e804252d7a5c95aec225fb90db85
+Date:   Wed Dec 23 01:19:06 2026 +0800
+
+    experiment: reduce hidden_dim from 48 to 32 to curb cross-cycle overfitting
+
+diff --git a/src/config.py b/src/config.py
+index 421de92..f9a6616 100644
+--- a/src/config.py
++++ b/src/config.py
+@@ -28,7 +28,7 @@ class ExperimentConfig:
+     geo_length_scale_km: float = 3500.0  # Distance decay scale for static geographic graph
+ 
+     # Model architecture (shared across matched GNN variants)
+-    hidden_dim: int = 48
++    hidden_dim: int = 32
+     global_dim: int = 32
+     num_gnn_layers: int = 2
+     gnn_use_interaction: bool = True   # Include (h - m) and (h * m) before nonlinearity

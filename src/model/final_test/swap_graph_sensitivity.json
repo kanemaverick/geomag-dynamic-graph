@@ -1,0 +1,128 @@
+{
+  "42": {
+    "dynamic_obs": {
+      "mean_rmse": 6.671426296234131,
+      "rmse_h1": 4.054198265075684,
+      "rmse_h2": 6.874300003051758,
+      "rmse_h3": 9.085779190063477,
+      "mean_abs_diff_vs_obs_nT": 0.0,
+      "p95_abs_diff_vs_obs_nT": 0.0,
+      "max_abs_diff_vs_obs_nT": 0.0,
+      "delta_mean_rmse_vs_obs": 0.0
+    },
+    "dynamic_perm": {
+      "mean_rmse": 6.678144931793213,
+      "rmse_h1": 4.06027364730835,
+      "rmse_h2": 6.884891033172607,
+      "rmse_h3": 9.089271545410156,
+      "mean_abs_diff_vs_obs_nT": 0.222108855843544,
+      "p95_abs_diff_vs_obs_nT": 0.7952613830566406,
+      "max_abs_diff_vs_obs_nT": 11.146102905273438,
+      "delta_mean_rmse_vs_obs": 0.006718635559082031
+    },
+    "static_geo": {
+      "mean_rmse": 6.6728363037109375,
+      "rmse_h1": 4.05800199508667,
+      "rmse_h2": 6.876832485198975,
+      "rmse_h3": 9.083675384521484,
+      "mean_abs_diff_vs_obs_nT": 0.21622952818870544,
+      "p95_abs_diff_vs_obs_nT": 0.7523164749145508,
+      "max_abs_diff_vs_obs_nT": 8.477493286132812,
+      "delta_mean_rmse_vs_obs": 0.0014100074768066406
+    },
+    "identity": {
+      "mean_rmse": 6.683979034423828,
+      "rmse_h1": 4.052832126617432,
+      "rmse_h2": 6.884510517120361,
+      "rmse_h3": 9.114595413208008,
+      "mean_abs_diff_vs_obs_nT": 0.2413078248500824,
+      "p95_abs_diff_vs_obs_nT": 0.8549165725708008,
+      "max_abs_diff_vs_obs_nT": 18.391952514648438,
+      "delta_mean_rmse_vs_obs": 0.012552738189697266
+    }
+  },
+  "123": {
+    "dynamic_obs": {
+      "mean_rmse": 6.65863561630249,
+      "rmse_h1": 4.0453572273254395,
+      "rmse_h2": 6.858112812042236,
+      "rmse_h3": 9.07243537902832,
+      "mean_abs_diff_vs_obs_nT": 0.0,
+      "p95_abs_diff_vs_obs_nT": 0.0,
+      "max_abs_diff_vs_obs_nT": 0.0,
+      "delta_mean_rmse_vs_obs": 0.0
+    },
+    "dynamic_perm": {
+      "mean_rmse": 6.6548638343811035,
+      "rmse_h1": 4.043971061706543,
+      "rmse_h2": 6.85472297668457,
+      "rmse_h3": 9.065898895263672,
+      "mean_abs_diff_vs_obs_nT": 0.14139652252197266,
+      "p95_abs_diff_vs_obs_nT": 0.5081722736358643,
+      "max_abs_diff_vs_obs_nT": 6.665885925292969,
+      "delta_mean_rmse_vs_obs": -0.0037717819213867188
+    },
+    "static_geo": {
+      "mean_rmse": 6.655040740966797,
+      "rmse_h1": 4.046154022216797,
+      "rmse_h2": 6.855907440185547,
+      "rmse_h3": 9.06305980682373,
+      "mean_abs_diff_vs_obs_nT": 0.168672576546669,
+      "p95_abs_diff_vs_obs_nT": 0.5621030330657959,
+      "max_abs_diff_vs_obs_nT": 6.906219482421875,
+      "delta_mean_rmse_vs_obs": -0.0035948753356933594
+    },
+    "identity": {
+      "mean_rmse": 6.665374279022217,
+      "rmse_h1": 4.048794746398926,
+      "rmse_h2": 6.864722728729248,
+      "rmse_h3": 9.082605361938477,
+      "mean_abs_diff_vs_obs_nT": 0.14292652904987335,
+      "p95_abs_diff_vs_obs_nT": 0.47949719429016113,
+      "max_abs_diff_vs_obs_nT": 3.513660430908203,
+      "delta_mean_rmse_vs_obs": 0.0067386627197265625
+    }
+  },
+  "456": {
+    "dynamic_obs": {
+      "mean_rmse": 6.636826038360596,
+      "rmse_h1": 4.00201416015625,
+      "rmse_h2": 6.833438396453857,
+      "rmse_h3": 9.07502555847168,
+      "mean_abs_diff_vs_obs_nT": 0.0,
+      "p95_abs_diff_vs_obs_nT": 0.0,
+      "max_abs_diff_vs_obs_nT": 0.0,
+      "delta_mean_rmse_vs_obs": 0.0
+    },
+    "dynamic_perm": {
+      "mean_rmse": 6.64319372177124,
+      "rmse_h1": 4.01076602935791,
+      "rmse_h2": 6.842448711395264,
+      "rmse_h3": 9.076367378234863,
+      "mean_abs_diff_vs_obs_nT": 0.25246191024780273,
+      "p95_abs_diff_vs_obs_nT": 0.8904664516448975,
+      "max_abs_diff_vs_obs_nT": 11.460784912109375,
+      "delta_mean_rmse_vs_obs": 0.006367683410644531
+    },
+    "static_geo": {
+      "mean_rmse": 6.648695468902588,
+      "rmse_h1": 4.009697914123535,
+      "rmse_h2": 6.851736545562744,
+      "rmse_h3": 9.084651947021484,
+      "mean_abs_diff_vs_obs_nT": 0.2906665802001953,
+      "p95_abs_diff_vs_obs_nT": 0.9244070053100586,
+      "max_abs_diff_vs_obs_nT": 10.03564453125,
+      "delta_mean_rmse_vs_obs": 0.011869430541992188
+    },
+    "identity": {
+      "mean_rmse": 6.6338348388671875,
+      "rmse_h1": 4.0032124519348145,
+      "rmse_h2": 6.8249311447143555,
+      "rmse_h3": 9.073359489440918,
+      "mean_abs_diff_vs_obs_nT": 0.3301178216934204,
+      "p95_abs_diff_vs_obs_nT": 0.9926667213439941,
+      "max_abs_diff_vs_obs_nT": 11.416145324707031,
+      "delta_mean_rmse_vs_obs": -0.002991199493408203
+    }
+  }
+}

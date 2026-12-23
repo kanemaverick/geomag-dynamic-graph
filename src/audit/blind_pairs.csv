@@ -1,0 +1,5 @@
+threshold,reference,metric,n_events,both,blind_dynamic_only,reference_only,neither,discordant,p_exact
+-50,blind_identity,hit,50,27,6,0,17,6,0.03125
+-50,blind_identity,early,50,12,5,1,32,6,0.21875
+-50,regular_dynamic,hit,50,24,9,8,9,17,1.0
+-50,regular_dynamic,early,50,6,11,3,30,14,0.057373046875

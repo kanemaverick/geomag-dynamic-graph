@@ -1,0 +1,10 @@
+{
+  "file": "hourly_2025.npz",
+  "bytes": 1760455,
+  "local_sha256": "a92c707479a2c5828e55dc85920d62753c9a8e0be840c0c47223376becda47c8",
+  "destination_sha256": "a92c707479a2c5828e55dc85920d62753c9a8e0be840c0c47223376becda47c8",
+  "transfer": "scp",
+  "verification": "shasum -a 256 and certutil -hashfile SHA256",
+  "verified_utc": "2026-12-22T18:13:08Z",
+  "files_transferred": 1
+}

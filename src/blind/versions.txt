@@ -1,0 +1,4 @@
+8375f7dd88df90b3e3886411abfd0483c5944373 2026-12-23T05:32:27+08:00 Report the frozen historical replay with all seeds
+67437f344936022173ccabf3bb2cad9755a9157d 2026-12-23T04:39:24+08:00 Document frozen controls and derive comparison report from verified CSVs
+cec8f83262ebe96ab177026ec289c8ab1b53e644 2026-12-23T04:36:40+08:00 Freeze counterfactual checks, score schema and paired calendar contrasts
+0d6546cbae747bb0eaefc55c55ef43ca1ac509bd 2026-12-23T04:31:39+08:00 Freeze blind training and split logic

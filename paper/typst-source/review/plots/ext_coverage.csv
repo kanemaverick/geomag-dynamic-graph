@@ -1,0 +1,4 @@
+case,n_segment_hours,n_issues,missing_dst,removed_by_missing,n_zero_positive,n_zero_signed,n_any_negative,n_no_pairs,n_valid_mean,n_valid_min,n_valid_max,n_valid_median,n_common_10_mean,n_common_10_min,n_common_10_max,n_common_10_median,n_nondegenerate_mean,n_nondegenerate_min,n_nondegenerate_max,n_nondegenerate_median,n_positive_mean,n_positive_min,n_positive_max,n_positive_median,n_negative_mean,n_negative_min,n_negative_max,n_negative_median
+full_2324,17544,17482,0,0,0,0,17226,0,47.37489989704,36,55,43,1114.770278,630,1485,903,1114.770278,630,1485,903,107.5358082599,21,1081,92,19.70564008695,0,244,16
+masked_2324,17544,17482,0,0,6,1,9948,0,14.8182702208,13,15,15,102.4605308317,77,105,105,102.4605308317,77,105,105,13.25351790413,0,93,11,1.432673607139,0,24,1
+year_2025,8760,8698,0,0,3,0,4639,0,14.77040699011,13,15,15,101.7875373649,78,105,105,101.7875373649,78,105,105,13.65969188319,0,75,12,1.415957691423,0,27,1

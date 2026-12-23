@@ -1,0 +1,6 @@
+PASS SHA256, non-pickle tensors and size checks for all 21 neural checkpoints and ridge
+PASS full_2324 seed and ensemble RMSE, MAE, r, skill, bias and UTC
+PASS masked_2324 seed and ensemble RMSE, MAE, r, skill, bias and UTC
+PASS year_2025 seed and ensemble RMSE, MAE, r, skill, bias and UTC
+PASS 176 signed differences and paired 95% intervals. Blocks avoid gaps and year boundaries.
+PASS 1056 warning summaries, 264 ensemble ledgers, no reused events or alerts, event and alert denominators

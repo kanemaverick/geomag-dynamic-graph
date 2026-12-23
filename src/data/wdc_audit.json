@@ -1,0 +1,5453 @@
+{
+  "generated_utc": "2026-12-22T16:49:01.799493+00:00",
+  "hourly_npz_path": "hourly.npz",
+  "hourly_npz_bytes": 75455376,
+  "hourly_npz_sha256": "448a6209b5d61e772548abbdf796d4522139c316475aeb483bcefb800f8efd6c",
+  "shape": {
+    "T": 113976,
+    "N": 68,
+    "C": 3
+  },
+  "time_range_utc": [
+    "2012-01-01T00",
+    "2024-12-31T23"
+  ],
+  "geomagnetic_coordinate_model": {
+    "type": "Centered Dipole (MAG)",
+    "reference": "IGRF-13 epoch 2020.0 (Alken et al., 2021, Earth, Planets and Space 73:49); Laundal & Richmond (2017, Space Sci. Rev. 206:27-59)",
+    "g10_nT": -29404.8,
+    "g11_nT": -1450.9,
+    "h11_nT": 4652.5,
+    "north_dipole_pole_lat_deg": 80.589469,
+    "north_dipole_pole_lon_deg": -72.67971,
+    "mlt_definition": "MLT = (12 + (mlon_station - mlon_subsolar(t)) / 15) mod 24, where mlon_subsolar(t) rotates the geographic subsolar unit vector with the same R_GEO_to_MAG matrix."
+  },
+  "selection_policy": {
+    "source": "World Data Centre for Geomagnetism (Edinburgh), British Geological Survey",
+    "train_period_only": "2012-2021 (120 months); 2022-2024 strictly excluded from selection",
+    "excluded_dst_stations": [
+      "HER",
+      "HON",
+      "KAK",
+      "SJG"
+    ],
+    "min_train_months": 90,
+    "min_late_train_months_2020_2021": 6,
+    "target_n_stations": 68,
+    "eligible_candidate_count": 112,
+    "occupied_grid_cells": 32,
+    "total_grid_cells": 36,
+    "algorithm": "Step 1: select highest training-coverage station in each non-empty 6x6 (lat x lon) cell; Step 2: greedily maximize min(great_circle_dist_deg, 30) * train_cov^2 until N=68."
+  },
+  "aggregate_coverage": {
+    "train_2012_2021": 0.9643,
+    "val_2022": 0.8273,
+    "test_2023_2024": 0.7017,
+    "overall_2012_2024": 0.9134,
+    "by_year": {
+      "2012": {
+        "mean_station_coverage": 0.9668,
+        "median_station_coverage": 0.9983,
+        "stations_ge_90pct": 64,
+        "stations_ge_50pct": 67,
+        "stations_with_any_data": 67,
+        "mean_active_stations_per_hour": 65.75
+      },
+      "2013": {
+        "mean_station_coverage": 0.9639,
+        "median_station_coverage": 0.9972,
+        "stations_ge_90pct": 63,
+        "stations_ge_50pct": 67,
+        "stations_with_any_data": 67,
+        "mean_active_stations_per_hour": 65.55
+      },
+      "2014": {
+        "mean_station_coverage": 0.9869,
+        "median_station_coverage": 0.9975,
+        "stations_ge_90pct": 66,
+        "stations_ge_50pct": 68,
+        "stations_with_any_data": 68,
+        "mean_active_stations_per_hour": 67.11
+      },
+      "2015": {
+        "mean_station_coverage": 0.9815,
+        "median_station_coverage": 0.9974,
+        "stations_ge_90pct": 64,
+        "stations_ge_50pct": 68,
+        "stations_with_any_data": 68,
+        "mean_active_stations_per_hour": 66.74
+      },
+      "2016": {
+        "mean_station_coverage": 0.9784,
+        "median_station_coverage": 0.9983,
+        "stations_ge_90pct": 64,
+        "stations_ge_50pct": 68,
+        "stations_with_any_data": 68,
+        "mean_active_stations_per_hour": 66.53
+      },
+      "2017": {
+        "mean_station_coverage": 0.958,
+        "median_station_coverage": 0.9949,
+        "stations_ge_90pct": 63,
+        "stations_ge_50pct": 66,
+        "stations_with_any_data": 67,
+        "mean_active_stations_per_hour": 65.14
+      },
+      "2018": {
+        "mean_station_coverage": 0.9575,
+        "median_station_coverage": 0.995,
+        "stations_ge_90pct": 63,
+        "stations_ge_50pct": 66,
+        "stations_with_any_data": 68,
+        "mean_active_stations_per_hour": 65.11
+      },
+      "2019": {
+        "mean_station_coverage": 0.9608,
+        "median_station_coverage": 0.9963,
+        "stations_ge_90pct": 62,
+        "stations_ge_50pct": 67,
+        "stations_with_any_data": 68,
+        "mean_active_stations_per_hour": 65.33
+      },
+      "2020": {
+        "mean_station_coverage": 0.9556,
+        "median_station_coverage": 0.9969,
+        "stations_ge_90pct": 61,
+        "stations_ge_50pct": 67,
+        "stations_with_any_data": 68,
+        "mean_active_stations_per_hour": 64.98
+      },
+      "2021": {
+        "mean_station_coverage": 0.9338,
+        "median_station_coverage": 0.9969,
+        "stations_ge_90pct": 60,
+        "stations_ge_50pct": 65,
+        "stations_with_any_data": 65,
+        "mean_active_stations_per_hour": 63.5
+      },
+      "2022": {
+        "mean_station_coverage": 0.8273,
+        "median_station_coverage": 0.9884,
+        "stations_ge_90pct": 50,
+        "stations_ge_50pct": 58,
+        "stations_with_any_data": 59,
+        "mean_active_stations_per_hour": 56.26
+      },
+      "2023": {
+        "mean_station_coverage": 0.7861,
+        "median_station_coverage": 0.986,
+        "stations_ge_90pct": 53,
+        "stations_ge_50pct": 55,
+        "stations_with_any_data": 55,
+        "mean_active_stations_per_hour": 53.46
+      },
+      "2024": {
+        "mean_station_coverage": 0.6174,
+        "median_station_coverage": 0.9827,
+        "stations_ge_90pct": 42,
+        "stations_ge_50pct": 42,
+        "stations_with_any_data": 43,
+        "mean_active_stations_per_hour": 41.98
+      }
+    }
+  },
+  "aggregate_format_audit": {
+    "orientations_station_months": {
+      "XYZF": 9516,
+      "HDZF": 456
+    },
+    "data_qualities_station_months": {
+      "Definitive": 9972
+    },
+    "timestamp_label_counts": {
+      "minute_00": 7285464,
+      "minute_30_floored": 0,
+      "other_minute": 0,
+      "unparseable": 0,
+      "out_of_range": 0
+    },
+    "total_isolated_spikes_detected": 2,
+    "total_quiet_baseline_step_candidates": 15
+  },
+  "stations": {
+    "ABG": {
+      "name": "Alibag",
+      "lat": 18.638,
+      "lon": 72.872,
+      "mlat_centered_dipole": 10.808313,
+      "mlon_centered_dipole": 146.92904,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.997719,
+        "val_2022": 0.998402,
+        "test_2023_2024": 0.499259,
+        "overall_2012_2024": 0.921045,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 0.999201,
+          "2014": 1.0,
+          "2015": 0.999429,
+          "2016": 0.999886,
+          "2017": 0.998973,
+          "2018": 1.0,
+          "2019": 0.999543,
+          "2020": 0.980305,
+          "2021": 0.999886,
+          "2022": 0.998402,
+          "2023": 0.999886,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 643,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 104305,
+          "median_abs_diff_nT": 0.0249,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "ABG Alibag\nIndian Institute of Geomagnetism (India (IN))\nIf these data are used in a publication kindly acknowledge:\nIndian Institute of Geomagnetism, Bombay\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 120.8,
+          "Y": 53.1,
+          "Z": 138.6
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "ABK": {
+      "name": "Abisko",
+      "lat": 68.358,
+      "lon": 18.823,
+      "mlat_centered_dipole": 66.264848,
+      "mlon_centered_dipole": 113.658776,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 1.0,
+        "val_2022": 0.0,
+        "test_2023_2024": 0.0,
+        "overall_2012_2024": 0.769215,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 1.0,
+          "2014": 1.0,
+          "2015": 1.0,
+          "2016": 1.0,
+          "2017": 1.0,
+          "2018": 1.0,
+          "2019": 1.0,
+          "2020": 1.0,
+          "2021": 1.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 120,
+        "orientations": {
+          "XYZF": 120
+        },
+        "data_qualities": {
+          "Definitive": 120
+        },
+        "timestamp_stats": {
+          "minute_00": 87672,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 0,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 87672,
+          "median_abs_diff_nT": 0.0249,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "ABK Abisko\nGeological Survey of Sweden (Sweden (SE))\nIf these data are used in a publication kindly acknowledge:\nGeological Survey of Sweden (SGU)\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 821.8,
+          "Y": 438.4,
+          "Z": 610.5
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "AIA": {
+      "name": "Faraday Islands (Argentine Island) - Akademik Vernadsky base",
+      "lat": -65.245,
+      "lon": -64.258,
+      "mlat_centered_dipole": -55.909865,
+      "mlon_centered_dipole": 6.281687,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.992221,
+        "val_2022": 0.997945,
+        "test_2023_2024": 0.498746,
+        "overall_2012_2024": 0.916702,
+        "by_year": {
+          "2012": 0.99852,
+          "2013": 1.0,
+          "2014": 0.999543,
+          "2015": 0.999087,
+          "2016": 0.999545,
+          "2017": 0.978881,
+          "2018": 0.972603,
+          "2019": 0.98984,
+          "2020": 0.985087,
+          "2021": 0.999087,
+          "2022": 0.997945,
+          "2023": 0.998858,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 2130,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 104482,
+          "median_abs_diff_nT": 0.0249,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "AIA Faraday Islands (Argentine Island) - Akademik Vernadsky base\nNational Antarctic Scientific Center of Ukraine (Ukraine (UA))\nIf these data are used in a publication kindly acknowledge:\n1) British Antarctic Survey (Before Feb 96) \n2) Ukrainian Antartic Center,Institute of Geophysics\n Academy of Sciences of the Ukraine (After Feb 96)\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 176.8,
+          "Y": 276.4,
+          "Z": 234.3
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "ASC": {
+      "name": "Ascension Island",
+      "lat": -7.95,
+      "lon": -14.38,
+      "mlat_centered_dipole": -2.94367,
+      "mlon_centered_dipole": 57.537696,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.993795,
+        "val_2022": 0.998973,
+        "test_2023_2024": 0.49715,
+        "overall_2012_2024": 0.917746,
+        "by_year": {
+          "2012": 0.997495,
+          "2013": 0.989384,
+          "2014": 0.993151,
+          "2015": 0.99589,
+          "2016": 0.986453,
+          "2017": 0.998516,
+          "2018": 0.979909,
+          "2019": 1.0,
+          "2020": 0.997382,
+          "2021": 0.999772,
+          "2022": 0.998973,
+          "2023": 0.995662,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 1723,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 104601,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "ASC Ascension Island\nBritish Geological Survey (United Kingdom of Great Britain and N Ireland (GB))\nIf these data are used in a publication kindly acknowledge:\nBritish Geological Survey\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 158.3,
+          "Y": 36.8,
+          "Z": 19.1
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "ASP": {
+      "name": "Alice Springs",
+      "lat": -23.762,
+      "lon": 133.883,
+      "mlat_centered_dipole": -32.097807,
+      "mlon_centered_dipole": -151.110844,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.997285,
+        "val_2022": 0.999543,
+        "test_2023_2024": 0.99943,
+        "overall_2012_2024": 0.997789,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 1.0,
+          "2014": 0.998858,
+          "2015": 0.998402,
+          "2016": 0.999772,
+          "2017": 0.988014,
+          "2018": 0.997146,
+          "2019": 0.996119,
+          "2020": 0.995332,
+          "2021": 0.999201,
+          "2022": 0.999543,
+          "2023": 0.999201,
+          "2024": 0.999658
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 756,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113724,
+          "median_abs_diff_nT": 0.0249,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "ASP Alice Springs\nGeoscience Australia (Australia (AU))\nIf these data are used in a publication kindly acknowledge:\nAustralian Geological Survey Organisation\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 141.5,
+          "Y": 121.7,
+          "Z": 30.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "BDV": {
+      "name": "Budkov",
+      "lat": 49.08,
+      "lon": 14.02,
+      "mlat_centered_dipole": 48.731016,
+      "mlon_centered_dipole": 97.522362,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.999886,
+        "val_2022": 1.0,
+        "test_2023_2024": 0.499316,
+        "overall_2012_2024": 0.922843,
+        "by_year": {
+          "2012": 0.998862,
+          "2013": 1.0,
+          "2014": 1.0,
+          "2015": 1.0,
+          "2016": 1.0,
+          "2017": 1.0,
+          "2018": 1.0,
+          "2019": 1.0,
+          "2020": 1.0,
+          "2021": 1.0,
+          "2022": 1.0,
+          "2023": 1.0,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 30,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 105182,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "BDV Budkov\nGeophysical Institute, Academy of Sciences of the Czech Republic (Czechia (CZ))\nIf these data are used in a publication kindly acknowledge:\nGeophysical Institute, Academy of Sciences of the Czech Republic, Prague\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 195.0,
+          "Y": 140.0,
+          "Z": 49.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "BMT": {
+      "name": "Beijing Ming Tombs",
+      "lat": 40.3,
+      "lon": 116.2,
+      "mlat_centered_dipole": 30.989309,
+      "mlon_centered_dipole": -172.106768,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.992643,
+        "val_2022": 0.998973,
+        "test_2023_2024": 0.4658,
+        "overall_2012_2024": 0.912034,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 1.0,
+          "2014": 1.0,
+          "2015": 1.0,
+          "2016": 1.0,
+          "2017": 0.940525,
+          "2018": 0.995434,
+          "2019": 0.992694,
+          "2020": 0.998975,
+          "2021": 0.998744,
+          "2022": 0.998973,
+          "2023": 0.932877,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 2613,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 103950,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "BMT Beijing Ming Tombs\nIf these data are used in a publication kindly acknowledge:\nChinese Academy of Sciences, Institute of Geophysics, Beijing, China\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 121.2,
+          "Y": 60.9,
+          "Z": 19.7
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "BOU": {
+      "name": "Boulder",
+      "lat": 40.14,
+      "lon": -105.233,
+      "mlat_centered_dipole": 47.845721,
+      "mlon_centered_dipole": -37.801071,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.996475,
+        "val_2022": 0.977169,
+        "test_2023_2024": 0.964432,
+        "overall_2012_2024": 0.990059,
+        "by_year": {
+          "2012": 0.999772,
+          "2013": 0.996119,
+          "2014": 0.992922,
+          "2015": 0.999201,
+          "2016": 0.987022,
+          "2017": 0.99589,
+          "2018": 0.995548,
+          "2019": 0.999886,
+          "2020": 0.999203,
+          "2021": 0.999201,
+          "2022": 0.977169,
+          "2023": 0.934018,
+          "2024": 0.994763
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 3262,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 112843,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "BOU Boulder\nUnited States Geological Survey (United States of America (US))\nIf these data are used in a publication kindly acknowledge:\nU.S. Geological Survey\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 242.9,
+          "Y": 225.4,
+          "Z": 246.9
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "BRW": {
+      "name": "Barrow",
+      "lat": 71.32,
+      "lon": -156.62,
+      "mlat_centered_dipole": 70.068603,
+      "mlon_centered_dipole": -110.887125,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.994616,
+        "val_2022": 0.985046,
+        "test_2023_2024": 0.996466,
+        "overall_2012_2024": 0.994165,
+        "by_year": {
+          "2012": 0.999203,
+          "2013": 0.990868,
+          "2014": 0.999087,
+          "2015": 0.999772,
+          "2016": 0.999545,
+          "2017": 0.995205,
+          "2018": 0.978881,
+          "2019": 0.999658,
+          "2020": 0.986111,
+          "2021": 0.997831,
+          "2022": 0.985046,
+          "2023": 0.993493,
+          "2024": 0.999431
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 1878,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113311,
+          "median_abs_diff_nT": 0.0251,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "BRW Barrow\nUnited States Geological Survey (United States of America (US))\nIf these data are used in a publication kindly acknowledge:\nU.S. Geological Survey\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 1569.9,
+          "Y": 530.2,
+          "Z": 599.3
+        },
+        "count_jumps_gt_1000nT": 9,
+        "sample_jumps_gt_1000nT": [
+          {
+            "component": "X",
+            "time_utc": "2013-03-17T16",
+            "prev_nT": 8578.8,
+            "curr_nT": 7128.9,
+            "delta_nT": -1449.9,
+            "dst_nT": -84.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2013-03-17T17",
+            "prev_nT": 7128.9,
+            "curr_nT": 8220.1,
+            "delta_nT": 1091.2,
+            "dst_nT": -99.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2015-06-22T19",
+            "prev_nT": 7747.2,
+            "curr_nT": 8920.0,
+            "delta_nT": 1172.8,
+            "dst_nT": -47.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2015-12-20T16",
+            "prev_nT": 8520.8,
+            "curr_nT": 7493.4,
+            "delta_nT": -1027.4,
+            "dst_nT": -94.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2023-04-23T22",
+            "prev_nT": 8289.0,
+            "curr_nT": 9302.2,
+            "delta_nT": 1013.2,
+            "dst_nT": -149.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2024-03-24T16",
+            "prev_nT": 8953.9,
+            "curr_nT": 7476.9,
+            "delta_nT": -1477.0,
+            "dst_nT": -101.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2024-03-24T17",
+            "prev_nT": 7476.9,
+            "curr_nT": 8548.7,
+            "delta_nT": 1071.8,
+            "dst_nT": -114.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2024-05-10T19",
+            "prev_nT": 8840.0,
+            "curr_nT": 7722.5,
+            "delta_nT": -1117.5,
+            "dst_nT": -131.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2024-05-10T20",
+            "prev_nT": 7722.5,
+            "curr_nT": 9292.4,
+            "delta_nT": 1569.9,
+            "dst_nT": -157.0
+          }
+        ],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "BSL": {
+      "name": "Stennis Space Center (Bay St. Louis)",
+      "lat": 30.35,
+      "lon": -89.64,
+      "mlat_centered_dipole": 39.304637,
+      "mlon_centered_dipole": -18.985165,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.979355,
+        "val_2022": 0.886644,
+        "test_2023_2024": 0.966085,
+        "overall_2012_2024": 0.970187,
+        "by_year": {
+          "2012": 0.996357,
+          "2013": 0.995662,
+          "2014": 0.997831,
+          "2015": 0.991096,
+          "2016": 0.992372,
+          "2017": 0.994635,
+          "2018": 0.991667,
+          "2019": 0.998973,
+          "2020": 0.996015,
+          "2021": 0.838813,
+          "2022": 0.886644,
+          "2023": 0.958904,
+          "2024": 0.973247
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 10135,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 110578,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "BSL Stennis Space Center (Bay St. Louis)\nUnited States Geological Survey (United States of America (US))\nIf these data are used in a publication kindly acknowledge:\nU.S. Geological Survey\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 161.7,
+          "Y": 121.8,
+          "Z": 75.3
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "CBB": {
+      "name": "Cambridge Bay",
+      "lat": 69.123,
+      "lon": -105.031,
+      "mlat_centered_dipole": 76.167075,
+      "mlon_centered_dipole": -52.89898,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.876255,
+        "val_2022": 0.0,
+        "test_2023_2024": 0.0,
+        "overall_2012_2024": 0.674028,
+        "by_year": {
+          "2012": 0.996585,
+          "2013": 0.0,
+          "2014": 0.871119,
+          "2015": 0.996347,
+          "2016": 0.996926,
+          "2017": 0.988927,
+          "2018": 0.927283,
+          "2019": 0.989612,
+          "2020": 0.996926,
+          "2021": 0.997831,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 108,
+        "orientations": {
+          "XYZF": 108
+        },
+        "data_qualities": {
+          "Definitive": 108
+        },
+        "timestamp_stats": {
+          "minute_00": 78912,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 6265,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 76823,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "CBB Cambridge Bay\nGeological Survey of Canada (Canada (CA))\nIf these data are used in a publication kindly acknowledge:\nGeological Survey of Canada\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 985.9,
+          "Y": 862.7,
+          "Z": 512.4
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "CBI": {
+      "name": "Chichijima",
+      "lat": 27.096,
+      "lon": 142.185,
+      "mlat_centered_dipole": 19.263867,
+      "mlon_centered_dipole": -147.378716,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.980359,
+        "val_2022": 1.0,
+        "test_2023_2024": 0.990367,
+        "overall_2012_2024": 0.983409,
+        "by_year": {
+          "2012": 0.999886,
+          "2013": 0.997146,
+          "2014": 0.996005,
+          "2015": 0.990068,
+          "2016": 0.998065,
+          "2017": 0.877968,
+          "2018": 1.0,
+          "2019": 0.983676,
+          "2020": 0.997837,
+          "2021": 0.962785,
+          "2022": 1.0,
+          "2023": 0.999886,
+          "2024": 0.980874
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 132,
+          "HDZF": 24
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 5671,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": [
+          -4.858,
+          -4.48
+        ],
+        "f_consistency": {
+          "n_checked": 112085,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "CBI Chichijima\nIf these data are used in a publication kindly acknowledge:\nKakioka Magnetic Observatory, Japan Meteorological Agency\nhttp://www.kakioka-jma.go.jp/en/index.html\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 111.07,
+          "Y": 60.81,
+          "Z": 22.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "CKI": {
+      "name": "Cocos (Keeling) Islands",
+      "lat": -12.1875,
+      "lon": 96.8336,
+      "mlat_centered_dipole": -21.433625,
+      "mlon_centered_dipole": 168.981684,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.897824,
+        "val_2022": 0.996575,
+        "test_2023_2024": 0.995212,
+        "overall_2012_2024": 0.920404,
+        "by_year": {
+          "2012": 0.0,
+          "2013": 0.998174,
+          "2014": 0.999772,
+          "2015": 0.999886,
+          "2016": 0.999545,
+          "2017": 0.99863,
+          "2018": 0.996347,
+          "2019": 0.998858,
+          "2020": 0.998179,
+          "2021": 0.990753,
+          "2022": 0.996575,
+          "2023": 0.996918,
+          "2024": 0.993511
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 864,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 104904,
+          "median_abs_diff_nT": 0.0248,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "CKI Cocos (Keeling) Islands\nGeoscience Australia (Australia (AU))\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 111.8,
+          "Y": 52.1,
+          "Z": 40.5
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "CLF": {
+      "name": "Chambon-la-Foret",
+      "lat": 48.025,
+      "lon": 2.26,
+      "mlat_centered_dipole": 49.627196,
+      "mlon_centered_dipole": 85.583316,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.998506,
+        "val_2022": 0.999201,
+        "test_2023_2024": 0.998917,
+        "overall_2012_2024": 0.998623,
+        "by_year": {
+          "2012": 0.999658,
+          "2013": 0.999315,
+          "2014": 1.0,
+          "2015": 0.990411,
+          "2016": 0.997495,
+          "2017": 0.99863,
+          "2018": 1.0,
+          "2019": 0.999543,
+          "2020": 1.0,
+          "2021": 1.0,
+          "2022": 0.999201,
+          "2023": 0.998288,
+          "2024": 0.999545
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 460,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113819,
+          "median_abs_diff_nT": 0.0249,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "CLF Chambon-la-Foret\nInstitut de Physique du Globe de Paris (France (FR))\nIf these data are used in a publication kindly acknowledge:\nInstitute de Physique du Globe de Paris\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 225.5,
+          "Y": 118.3,
+          "Z": 91.8
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "CNB": {
+      "name": "Canberra",
+      "lat": -35.32,
+      "lon": 149.36,
+      "mlat_centered_dipole": -42.024171,
+      "mlon_centered_dipole": -132.649106,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.998665,
+        "val_2022": 0.99863,
+        "test_2023_2024": 0.998746,
+        "overall_2012_2024": 0.998675,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 0.999658,
+          "2014": 0.999543,
+          "2015": 0.999886,
+          "2016": 0.997382,
+          "2017": 1.0,
+          "2018": 1.0,
+          "2019": 0.993493,
+          "2020": 0.998179,
+          "2021": 0.998516,
+          "2022": 0.99863,
+          "2023": 0.997945,
+          "2024": 0.999545
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 453,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113825,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "CNB Canberra\nGeoscience Australia (Australia (AU))\nIf these data are used in a publication kindly acknowledge:\nAustralian Geological Survey Organisation\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 147.4,
+          "Y": 187.9,
+          "Z": 112.3
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "CSY": {
+      "name": "Casey Station",
+      "lat": -66.283,
+      "lon": 110.533,
+      "mlat_centered_dipole": -75.669585,
+      "mlon_centered_dipole": -174.774709,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.983107,
+        "val_2022": 1.0,
+        "test_2023_2024": 0.998461,
+        "overall_2012_2024": 0.986769,
+        "by_year": {
+          "2012": 0.90699,
+          "2013": 1.0,
+          "2014": 0.987671,
+          "2015": 0.996689,
+          "2016": 0.998634,
+          "2017": 0.98379,
+          "2018": 0.959703,
+          "2019": 0.999772,
+          "2020": 0.998862,
+          "2021": 0.999087,
+          "2022": 1.0,
+          "2023": 0.997032,
+          "2024": 0.999886
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 4524,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 112468,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "CSY Casey Station\nGeoscience Australia (Australia (AU))\nIf these data are used in a publication kindly acknowledge:\nAntarctic Division, Tasmania, Australia\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 633.6,
+          "Y": 681.4,
+          "Z": 407.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "CTA": {
+      "name": "Charters Towers",
+      "lat": -20.09,
+      "lon": 146.264,
+      "mlat_centered_dipole": -27.27781,
+      "mlon_centered_dipole": -138.381256,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.90501,
+        "val_2022": 0.726142,
+        "test_2023_2024": 0.992134,
+        "overall_2012_2024": 0.904673,
+        "by_year": {
+          "2012": 0.999545,
+          "2013": 1.0,
+          "2014": 0.99589,
+          "2015": 0.854224,
+          "2016": 1.0,
+          "2017": 0.995776,
+          "2018": 0.999886,
+          "2019": 0.663584,
+          "2020": 0.643443,
+          "2021": 0.897945,
+          "2022": 0.726142,
+          "2023": 0.984589,
+          "2024": 0.999658
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 32595,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 103111,
+          "median_abs_diff_nT": 0.0322,
+          "p999_abs_diff_nT": 1.0373,
+          "max_abs_diff_nT": 1.2128,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "CTA Charters Towers\nGeoscience Australia (Australia (AU))\nIf these data are used in a publication kindly acknowledge:\nAustralian Geological Survey Organisation\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 139.7,
+          "Y": 107.1,
+          "Z": 25.4
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "ESK": {
+      "name": "Eskdalemuir",
+      "lat": 55.314,
+      "lon": -3.206,
+      "mlat_centered_dipole": 57.548205,
+      "mlon_centered_dipole": 83.321385,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 1.0,
+        "val_2022": 1.0,
+        "test_2023_2024": 0.999886,
+        "overall_2012_2024": 0.999982,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 1.0,
+          "2014": 1.0,
+          "2015": 1.0,
+          "2016": 1.0,
+          "2017": 1.0,
+          "2018": 1.0,
+          "2019": 1.0,
+          "2020": 1.0,
+          "2021": 1.0,
+          "2022": 1.0,
+          "2023": 1.0,
+          "2024": 0.999772
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 6,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113974,
+          "median_abs_diff_nT": 0.0249,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "ESK Eskdalemuir\nBritish Geological Survey (United Kingdom of Great Britain and N Ireland (GB))\nIf these data are used in a publication kindly acknowledge:\nBritish Geological Survey\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 468.4,
+          "Y": 207.2,
+          "Z": 282.7
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "EYR": {
+      "name": "Eyrewell",
+      "lat": -43.474,
+      "lon": 172.393,
+      "mlat_centered_dipole": -46.783819,
+      "mlon_centered_dipole": -106.043245,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.944897,
+        "val_2022": 0.999772,
+        "test_2023_2024": 0.993673,
+        "overall_2012_2024": 0.956622,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 0.998402,
+          "2014": 0.927511,
+          "2015": 0.972146,
+          "2016": 0.739299,
+          "2017": 0.95411,
+          "2018": 0.943836,
+          "2019": 0.945434,
+          "2020": 0.979736,
+          "2021": 0.988813,
+          "2022": 0.999772,
+          "2023": 0.99589,
+          "2024": 0.991462
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 9060,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 109032,
+          "median_abs_diff_nT": 0.0251,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "EYR Eyrewell\nInstitute of Geological and Nuclear Sciences Limited (New Zealand (NZ))\nIf these data are used in a publication kindly acknowledge:\nInstitute of Geological  Nuclear Sciences Ltd, Wellington, New Zealand\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 217.0,
+          "Y": 208.5,
+          "Z": 297.3
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "FCC": {
+      "name": "Fort Churchill",
+      "lat": 58.759,
+      "lon": -94.088,
+      "mlat_centered_dipole": 67.285022,
+      "mlon_centered_dipole": -29.357104,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.922256,
+        "val_2022": 0.924087,
+        "test_2023_2024": 0.986605,
+        "overall_2012_2024": 0.932302,
+        "by_year": {
+          "2012": 0.981216,
+          "2013": 0.996461,
+          "2014": 0.991553,
+          "2015": 0.996005,
+          "2016": 0.977914,
+          "2017": 0.953539,
+          "2018": 0.989269,
+          "2019": 0.606279,
+          "2020": 0.734631,
+          "2021": 0.99589,
+          "2022": 0.924087,
+          "2023": 0.988699,
+          "2024": 0.984517
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 23138,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 106260,
+          "median_abs_diff_nT": 0.0251,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "FCC Fort Churchill\nGeological Survey of Canada (Canada (CA))\nIf these data are used in a publication kindly acknowledge:\nGeological Survey of Canada\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 1099.6,
+          "Y": 816.9,
+          "Z": 1029.5
+        },
+        "count_jumps_gt_1000nT": 3,
+        "sample_jumps_gt_1000nT": [
+          {
+            "component": "X",
+            "time_utc": "2024-05-11T13",
+            "prev_nT": 9775.2,
+            "curr_nT": 8675.6,
+            "delta_nT": -1099.6,
+            "dst_nT": -279.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2024-05-11T14",
+            "prev_nT": 8675.6,
+            "curr_nT": 9706.1,
+            "delta_nT": 1030.5,
+            "dst_nT": -281.0
+          },
+          {
+            "component": "Z",
+            "time_utc": "2024-10-10T17",
+            "prev_nT": 57535.9,
+            "curr_nT": 56506.4,
+            "delta_nT": -1029.5,
+            "dst_nT": -50.0
+          }
+        ],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "FRD": {
+      "name": "Fredericksburg",
+      "lat": 38.21,
+      "lon": -77.367,
+      "mlat_centered_dipole": 47.584019,
+      "mlon_centered_dipole": -5.462506,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.992609,
+        "val_2022": 0.985274,
+        "test_2023_2024": 0.945166,
+        "overall_2012_2024": 0.984742,
+        "by_year": {
+          "2012": 0.991803,
+          "2013": 0.990868,
+          "2014": 0.984703,
+          "2015": 0.99395,
+          "2016": 0.997495,
+          "2017": 0.996347,
+          "2018": 0.991781,
+          "2019": 0.996575,
+          "2020": 0.987363,
+          "2021": 0.995205,
+          "2022": 0.985274,
+          "2023": 0.90411,
+          "2024": 0.986111
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 4933,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 112237,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "FRD Fredericksburg\nUnited States Geological Survey (United States of America (US))\nIf these data are used in a publication kindly acknowledge:\nU.S. Geological Survey\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 266.7,
+          "Y": 146.0,
+          "Z": 166.8
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "FRN": {
+      "name": "Fresno",
+      "lat": 37.09,
+      "lon": -119.72,
+      "mlat_centered_dipole": 43.144239,
+      "mlon_centered_dipole": -53.138971,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.989153,
+        "val_2022": 0.988813,
+        "test_2023_2024": 0.495668,
+        "overall_2012_2024": 0.913166,
+        "by_year": {
+          "2012": 0.988616,
+          "2013": 0.997489,
+          "2014": 0.958562,
+          "2015": 0.993493,
+          "2016": 0.986111,
+          "2017": 0.99395,
+          "2018": 0.99395,
+          "2019": 0.982534,
+          "2020": 0.997154,
+          "2021": 0.999658,
+          "2022": 0.988813,
+          "2023": 0.992694,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 2916,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 104079,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "FRN Fresno\nUnited States Geological Survey (United States of America (US))\nIf these data are used in a publication kindly acknowledge:\nU.S. Geological Survey\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 154.8,
+          "Y": 154.9,
+          "Z": 47.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "FUQ": {
+      "name": "Fuquene",
+      "lat": 5.47,
+      "lon": -73.737,
+      "mlat_centered_dipole": 14.878888,
+      "mlon_centered_dipole": -1.088992,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.669073,
+        "val_2022": 0.0,
+        "test_2023_2024": 0.493331,
+        "overall_2012_2024": 0.590598,
+        "by_year": {
+          "2012": 0.991803,
+          "2013": 0.978196,
+          "2014": 0.979795,
+          "2015": 0.995091,
+          "2016": 0.819786,
+          "2017": 0.465525,
+          "2018": 0.503767,
+          "2019": 0.544863,
+          "2020": 0.411316,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.985314
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 120,
+        "orientations": {
+          "HDZF": 108,
+          "XYZF": 12
+        },
+        "data_qualities": {
+          "Definitive": 120
+        },
+        "timestamp_stats": {
+          "minute_00": 87696,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 60794,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": [
+          -8.16,
+          -6.723
+        ],
+        "f_consistency": {
+          "n_checked": 67314,
+          "median_abs_diff_nT": 0.0371,
+          "p999_abs_diff_nT": 1.0356,
+          "max_abs_diff_nT": 1.1796,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "FUQ Fuquene\nIf these data are used in a publication kindly acknowledge:\nInstituto Geografico 'Agustin Codazzi', Bogota, Colombia\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey"
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 530.4,
+          "Y": 242.25,
+          "Z": 245.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "GAN": {
+      "name": "Gan International Airport",
+      "lat": -0.6946,
+      "lon": 73.15374,
+      "mlat_centered_dipole": -8.466841,
+      "mlon_centered_dipole": 145.406741,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.89812,
+        "val_2022": 0.0,
+        "test_2023_2024": 0.0,
+        "overall_2012_2024": 0.690847,
+        "by_year": {
+          "2012": 0.909836,
+          "2013": 0.886986,
+          "2014": 0.986872,
+          "2015": 0.971804,
+          "2016": 0.991576,
+          "2017": 0.949772,
+          "2018": 0.831393,
+          "2019": 0.723858,
+          "2020": 0.91291,
+          "2021": 0.815868,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 120,
+        "orientations": {
+          "XYZF": 108,
+          "HDZF": 12
+        },
+        "data_qualities": {
+          "Definitive": 120
+        },
+        "timestamp_stats": {
+          "minute_00": 87672,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 26606,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": [
+          -4.533,
+          -4.362
+        ],
+        "f_consistency": {
+          "n_checked": 78740,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "GAN Gan International Airport\nETH Zürich, Institut für Geophysik (Switzerland (CH))\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 105.9,
+          "Y": 215.6,
+          "Z": 44.4
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "GDH": {
+      "name": "Qeqertarsuaq (Godhavn)",
+      "lat": 69.252,
+      "lon": -53.533,
+      "mlat_centered_dipole": 77.763769,
+      "mlon_centered_dipole": 33.245392,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.994434,
+        "val_2022": 0.998402,
+        "test_2023_2024": 0.99829,
+        "overall_2012_2024": 0.995332,
+        "by_year": {
+          "2012": 0.992714,
+          "2013": 0.998973,
+          "2014": 0.996461,
+          "2015": 0.998402,
+          "2016": 0.999317,
+          "2017": 0.999315,
+          "2018": 0.999772,
+          "2019": 0.99726,
+          "2020": 0.973361,
+          "2021": 0.988813,
+          "2022": 0.998402,
+          "2023": 0.997603,
+          "2024": 0.998975
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 1594,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113444,
+          "median_abs_diff_nT": 0.0251,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "GDH Qeqertarsuaq (Godhavn)\nDTU Space, National Space Institute, Technical University of Denmark (Denmark (DK))\nIf these data are used in a publication kindly acknowledge:\nRemote Sensing and Geomagnetism, Danish Meteorological Institute\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 646.8,
+          "Y": 527.7,
+          "Z": 711.5
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "GNG": {
+      "name": "Gingin",
+      "lat": -31.356,
+      "lon": 115.715,
+      "mlat_centered_dipole": -40.653455,
+      "mlon_centered_dipole": -170.541802,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.995723,
+        "val_2022": 0.996233,
+        "test_2023_2024": 0.997093,
+        "overall_2012_2024": 0.995973,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 1.0,
+          "2014": 0.986986,
+          "2015": 1.0,
+          "2016": 0.999089,
+          "2017": 0.998516,
+          "2018": 0.987557,
+          "2019": 0.98984,
+          "2020": 0.996926,
+          "2021": 0.998288,
+          "2022": 0.996233,
+          "2023": 0.995205,
+          "2024": 0.998975
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 1377,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113517,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "GNG Gingin\nGeoscience Australia (Australia (AU))\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 144.8,
+          "Y": 121.2,
+          "Z": 82.2
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "GUA": {
+      "name": "Guam",
+      "lat": 13.59,
+      "lon": 144.87,
+      "mlat_centered_dipole": 6.073666,
+      "mlon_centered_dipole": -143.435297,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.883258,
+        "val_2022": 0.0,
+        "test_2023_2024": 0.0,
+        "overall_2012_2024": 0.679415,
+        "by_year": {
+          "2012": 0.998065,
+          "2013": 0.985274,
+          "2014": 0.997945,
+          "2015": 0.994064,
+          "2016": 0.999203,
+          "2017": 0.994635,
+          "2018": 0.977397,
+          "2019": 0.996005,
+          "2020": 0.889344,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 108,
+        "orientations": {
+          "XYZF": 108
+        },
+        "data_qualities": {
+          "Definitive": 108
+        },
+        "timestamp_stats": {
+          "minute_00": 78912,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 4397,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 77437,
+          "median_abs_diff_nT": 0.0249,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "GUA Guam\nUnited States Geological Survey (United States of America (US))\nIf these data are used in a publication kindly acknowledge:\nU.S. Geological Survey\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 81.7,
+          "Y": 38.8,
+          "Z": 18.5
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "GUI": {
+      "name": "Guimar",
+      "lat": 28.321,
+      "lon": -16.441,
+      "mlat_centered_dipole": 33.231042,
+      "mlon_centered_dipole": 61.036511,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.911465,
+        "val_2022": 0.699886,
+        "test_2023_2024": 0.953146,
+        "overall_2012_2024": 0.90162,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 0.673973,
+          "2014": 1.0,
+          "2015": 1.0,
+          "2016": 0.975865,
+          "2017": 0.909817,
+          "2018": 0.881849,
+          "2019": 0.982991,
+          "2020": 0.704463,
+          "2021": 0.985845,
+          "2022": 0.699886,
+          "2023": 0.937557,
+          "2024": 0.968693
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 33639,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 102763,
+          "median_abs_diff_nT": 0.0298,
+          "p999_abs_diff_nT": 1.0131,
+          "max_abs_diff_nT": 1.1851,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "GUI Guimar\nInstituto Geografico Nacional (Spain (ES))\nIf these data are used in a publication kindly acknowledge:\nInstituto Geografico Nacional\nServicio de Geomagnetismo\nSpain\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 185.2,
+          "Y": 74.7,
+          "Z": 46.9
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "HBK": {
+      "name": "Hartebeesthoek",
+      "lat": -25.88,
+      "lon": 27.71,
+      "mlat_centered_dipole": -27.202942,
+      "mlon_centered_dipole": 95.7239,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.984339,
+        "val_2022": 0.898059,
+        "test_2023_2024": 0.988486,
+        "overall_2012_2024": 0.978346,
+        "by_year": {
+          "2012": 0.984745,
+          "2013": 0.99258,
+          "2014": 0.991096,
+          "2015": 0.965982,
+          "2016": 0.988388,
+          "2017": 0.974087,
+          "2018": 0.990297,
+          "2019": 0.989498,
+          "2020": 0.992259,
+          "2021": 0.974429,
+          "2022": 0.898059,
+          "2023": 0.980479,
+          "2024": 0.996471
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 7179,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 111508,
+          "median_abs_diff_nT": 0.0249,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "HBK Hartebeesthoek\nSouth African National Space Agency (South Africa (ZA))\nIf these data are used in a publication kindly acknowledge:\nSouth African National Space Agency (SANSA) Space Science (SSS). Permission must be obtained for commercial use.\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 162.3,
+          "Y": 91.2,
+          "Z": 36.7
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "HRN": {
+      "name": "Hornsund",
+      "lat": 77.0,
+      "lon": 15.55,
+      "mlat_centered_dipole": 74.236947,
+      "mlon_centered_dipole": 124.140207,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.981225,
+        "val_2022": 0.989726,
+        "test_2023_2024": 0.498803,
+        "overall_2012_2024": 0.907621,
+        "by_year": {
+          "2012": 0.998634,
+          "2013": 0.985388,
+          "2014": 0.998858,
+          "2015": 0.999772,
+          "2016": 1.0,
+          "2017": 0.999886,
+          "2018": 1.0,
+          "2019": 1.0,
+          "2020": 0.901298,
+          "2021": 0.928539,
+          "2022": 0.989726,
+          "2023": 0.998973,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 5219,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 103447,
+          "median_abs_diff_nT": 0.0269,
+          "p999_abs_diff_nT": 0.9044,
+          "max_abs_diff_nT": 1.0541,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "HRN Hornsund\nInstitute of Geophysics Polish Academy of Sciences (Poland (PL))\nIf these data are used in a publication kindly acknowledge:\nInstitute of Geophysics Polish Academy of Sciences\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 706.8,
+          "Y": 351.6,
+          "Z": 476.8
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "HUA": {
+      "name": "Huancayo",
+      "lat": -12.05,
+      "lon": -75.33,
+      "mlat_centered_dipole": -2.649279,
+      "mlon_centered_dipole": -2.594628,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 1.0,
+        "val_2022": 1.0,
+        "test_2023_2024": 1.0,
+        "overall_2012_2024": 1.0,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 1.0,
+          "2014": 1.0,
+          "2015": 1.0,
+          "2016": 1.0,
+          "2017": 1.0,
+          "2018": 1.0,
+          "2019": 1.0,
+          "2020": 1.0,
+          "2021": 1.0,
+          "2022": 1.0,
+          "2023": 1.0,
+          "2024": 1.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 0,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113976,
+          "median_abs_diff_nT": 0.0251,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "HUA Huancayo\nInstituto Geofisico del Perú (Peru (PE))\nIf these data are used in a publication kindly acknowledge:\nInstituto Geofisico del Peru\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 394.6,
+          "Y": 68.6,
+          "Z": 79.3
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "IQA": {
+      "name": "Iqaluit",
+      "lat": 63.753,
+      "lon": -68.518,
+      "mlat_centered_dipole": 73.125855,
+      "mlon_centered_dipole": 6.347982,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.791621,
+        "val_2022": 0.0,
+        "test_2023_2024": 0.935249,
+        "overall_2012_2024": 0.752887,
+        "by_year": {
+          "2012": 0.993739,
+          "2013": 0.992922,
+          "2014": 0.999886,
+          "2015": 0.819292,
+          "2016": 0.796107,
+          "2017": 0.91153,
+          "2018": 0.431164,
+          "2019": 0.991667,
+          "2020": 0.978825,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.959589,
+          "2024": 0.910974
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 132,
+        "orientations": {
+          "XYZF": 132
+        },
+        "data_qualities": {
+          "Definitive": 132
+        },
+        "timestamp_stats": {
+          "minute_00": 96456,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 31921,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 85811,
+          "median_abs_diff_nT": 0.0271,
+          "p999_abs_diff_nT": 0.9101,
+          "max_abs_diff_nT": 1.0651,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "IQA Iqaluit\nGeological Survey of Canada (Canada (CA))\nIf these data are used in a publication kindly acknowledge:\nGeological Survey of Canada\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 1128.6,
+          "Y": 665.3,
+          "Z": 633.6
+        },
+        "count_jumps_gt_1000nT": 1,
+        "sample_jumps_gt_1000nT": [
+          {
+            "component": "X",
+            "time_utc": "2024-10-10T17",
+            "prev_nT": 9234.9,
+            "curr_nT": 8106.3,
+            "delta_nT": -1128.6,
+            "dst_nT": -50.0
+          }
+        ],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "IRT": {
+      "name": "Irkutsk (Patrony)",
+      "lat": 52.17,
+      "lon": 104.45,
+      "mlat_centered_dipole": 42.769287,
+      "mlon_centered_dipole": 177.602234,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.999042,
+        "val_2022": 0.0,
+        "test_2023_2024": 0.0,
+        "overall_2012_2024": 0.768478,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 1.0,
+          "2014": 1.0,
+          "2015": 1.0,
+          "2016": 1.0,
+          "2017": 0.998744,
+          "2018": 1.0,
+          "2019": 0.99863,
+          "2020": 0.998748,
+          "2021": 0.994292,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 120,
+        "orientations": {
+          "XYZF": 120
+        },
+        "data_qualities": {
+          "Definitive": 120
+        },
+        "timestamp_stats": {
+          "minute_00": 87672,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 250,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 87588,
+          "median_abs_diff_nT": 0.0249,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "IRT Irkutsk (Patrony)\nIf these data are used in a publication kindly acknowledge:\nInstitute of Solar-Terrestrial Physics\nIrkutsk,Russia\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 120.4,
+          "Y": 91.1,
+          "Z": 97.5
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "IZN": {
+      "name": "Iznik",
+      "lat": 40.5,
+      "lon": 29.72,
+      "mlat_centered_dipole": 37.880021,
+      "mlon_centered_dipole": 109.792986,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.901998,
+        "val_2022": 0.890982,
+        "test_2023_2024": 0.476915,
+        "overall_2012_2024": 0.83572,
+        "by_year": {
+          "2012": 0.934312,
+          "2013": 0.983219,
+          "2014": 0.956963,
+          "2015": 0.721689,
+          "2016": 0.921676,
+          "2017": 0.884018,
+          "2018": 0.944635,
+          "2019": 0.985046,
+          "2020": 0.916781,
+          "2021": 0.771461,
+          "2022": 0.890982,
+          "2023": 0.955137,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 27840,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 95252,
+          "median_abs_diff_nT": 0.0249,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "IZN Iznik\nEarthquake Research Institute (Turkey (TR))\nIf these data are used in a publication kindly acknowledge:\nIznik  Geomagnetic Observatory, Bogazici University Kandilli Observatory and E.R.I\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 104.5,
+          "Y": 91.1,
+          "Z": 28.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "KDU": {
+      "name": "Kakadu",
+      "lat": -12.69,
+      "lon": 132.47,
+      "mlat_centered_dipole": -21.168446,
+      "mlon_centered_dipole": -153.601966,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.995574,
+        "val_2022": 0.941667,
+        "test_2023_2024": 0.991279,
+        "overall_2012_2024": 0.99077,
+        "by_year": {
+          "2012": 0.99704,
+          "2013": 1.0,
+          "2014": 0.999886,
+          "2015": 0.999772,
+          "2016": 0.963684,
+          "2017": 1.0,
+          "2018": 1.0,
+          "2019": 0.998174,
+          "2020": 0.997609,
+          "2021": 0.999658,
+          "2022": 0.941667,
+          "2023": 0.991324,
+          "2024": 0.991234
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 3156,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 112924,
+          "median_abs_diff_nT": 0.0251,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "KDU Kakadu\nGeoscience Australia (Australia (AU))\nIf these data are used in a publication kindly acknowledge:\nAustralian Geological Survey Organisation\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 122.4,
+          "Y": 68.5,
+          "Z": 32.3
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "KEP": {
+      "name": "King Edward Point",
+      "lat": -54.2821,
+      "lon": -36.4929,
+      "mlat_centered_dipole": -46.380205,
+      "mlon_centered_dipole": 29.975957,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.995837,
+        "val_2022": 1.0,
+        "test_2023_2024": 0.999601,
+        "overall_2012_2024": 0.996736,
+        "by_year": {
+          "2012": 0.999317,
+          "2013": 0.994064,
+          "2014": 0.999315,
+          "2015": 0.98847,
+          "2016": 0.999317,
+          "2017": 0.980479,
+          "2018": 1.0,
+          "2019": 1.0,
+          "2020": 0.999772,
+          "2021": 0.997603,
+          "2022": 1.0,
+          "2023": 0.999886,
+          "2024": 0.999317
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 1116,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113604,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "KEP King Edward Point\nBritish Geological Survey (United Kingdom of Great Britain and N Ireland (GB))\nIf these data are used in a publication kindly acknowledge:\nBritish Geological Survey\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 430.5,
+          "Y": 278.5,
+          "Z": 168.3
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "KNY": {
+      "name": "Kanoya",
+      "lat": 31.42,
+      "lon": 130.88,
+      "mlat_centered_dipole": 22.7301,
+      "mlon_centered_dipole": -158.295656,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.999897,
+        "val_2022": 1.0,
+        "test_2023_2024": 1.0,
+        "overall_2012_2024": 0.999921,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 0.999772,
+          "2014": 1.0,
+          "2015": 1.0,
+          "2016": 0.999545,
+          "2017": 1.0,
+          "2018": 1.0,
+          "2019": 0.999658,
+          "2020": 1.0,
+          "2021": 1.0,
+          "2022": 1.0,
+          "2023": 1.0,
+          "2024": 1.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "HDZF": 12,
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 22,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": [
+          -6.413,
+          -6.147
+        ],
+        "f_consistency": {
+          "n_checked": 113967,
+          "median_abs_diff_nT": 0.0269,
+          "p999_abs_diff_nT": 0.493,
+          "max_abs_diff_nT": 0.4999,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "KNY Kanoya\nJapan Meterological Agency (Japan (JP))\nIf these data are used in a publication kindly acknowledge:\nKakioka Magnetic Observatory, Japan Meteorological Agency\nhttp://www.kakioka-jma.go.jp/en/index.html\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 130.9,
+          "Y": 85.5,
+          "Z": 72.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "KNZ": {
+      "name": "Kanozan",
+      "lat": 35.256,
+      "lon": 139.956,
+      "mlat_centered_dipole": 27.195339,
+      "mlon_centered_dipole": -150.322894,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.995209,
+        "val_2022": 0.609132,
+        "test_2023_2024": 0.746067,
+        "overall_2012_2024": 0.927186,
+        "by_year": {
+          "2012": 0.999886,
+          "2013": 0.999658,
+          "2014": 0.999772,
+          "2015": 0.999543,
+          "2016": 1.0,
+          "2017": 0.995205,
+          "2018": 0.996233,
+          "2019": 0.968379,
+          "2020": 0.998406,
+          "2021": 0.994977,
+          "2022": 0.609132,
+          "2023": 0.997831,
+          "2024": 0.494991
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "HDZF": 108,
+          "XYZF": 48
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 24890,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": [
+          -7.94,
+          -6.768
+        ],
+        "f_consistency": {
+          "n_checked": 105677,
+          "median_abs_diff_nT": 0.0273,
+          "p999_abs_diff_nT": 0.9739,
+          "max_abs_diff_nT": 1.1647,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "KNZ Kanozan\nIf these data are used in a publication kindly acknowledge:\nGeoSpatial Information Authority of Japan\nhttp://www.gsi.go.jp/ENGLISH/index.html\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey"
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 129.34,
+          "Y": 105.92,
+          "Z": 85.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "KOU": {
+      "name": "Kourou",
+      "lat": 5.21,
+      "lon": -52.73,
+      "mlat_centered_dipole": 14.042702,
+      "mlon_centered_dipole": 20.502781,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.988605,
+        "val_2022": 0.973516,
+        "test_2023_2024": 0.981874,
+        "overall_2012_2024": 0.986409,
+        "by_year": {
+          "2012": 0.980191,
+          "2013": 0.978311,
+          "2014": 0.961187,
+          "2015": 0.999543,
+          "2016": 0.980874,
+          "2017": 0.997146,
+          "2018": 0.997945,
+          "2019": 0.993607,
+          "2020": 0.998975,
+          "2021": 0.998288,
+          "2022": 0.973516,
+          "2023": 0.964384,
+          "2024": 0.999317
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 4647,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 112427,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "KOU Kourou\nInstitut de Physique du Globe de Paris (France (FR))\nIf these data are used in a publication kindly acknowledge:\nInstitute de Physique du Globe de Paris\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 178.1,
+          "Y": 119.0,
+          "Z": 75.6
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "LRM": {
+      "name": "Learmonth",
+      "lat": -22.22,
+      "lon": 114.1,
+      "mlat_centered_dipole": -31.559334,
+      "mlon_centered_dipole": -172.631254,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.993476,
+        "val_2022": 0.992922,
+        "test_2023_2024": 0.981646,
+        "overall_2012_2024": 0.991612,
+        "by_year": {
+          "2012": 0.965278,
+          "2013": 0.989726,
+          "2014": 0.999886,
+          "2015": 1.0,
+          "2016": 0.999886,
+          "2017": 1.0,
+          "2018": 0.999886,
+          "2019": 0.998516,
+          "2020": 0.994194,
+          "2021": 0.987443,
+          "2022": 0.992922,
+          "2023": 0.966438,
+          "2024": 0.996812
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 2868,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113020,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "LRM Learmonth\nGeoscience Australia (Australia (AU))\nIf these data are used in a publication kindly acknowledge:\nAustralian Geological Survey Organisation\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 127.9,
+          "Y": 88.7,
+          "Z": 93.4
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "LRV": {
+      "name": "Leirvogur",
+      "lat": 64.183,
+      "lon": -21.7,
+      "mlat_centered_dipole": 68.89254,
+      "mlon_centered_dipole": 69.975874,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.999966,
+        "val_2022": 0.999886,
+        "test_2023_2024": 1.0,
+        "overall_2012_2024": 0.999965,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 1.0,
+          "2014": 1.0,
+          "2015": 1.0,
+          "2016": 1.0,
+          "2017": 1.0,
+          "2018": 0.999658,
+          "2019": 1.0,
+          "2020": 1.0,
+          "2021": 1.0,
+          "2022": 0.999886,
+          "2023": 1.0,
+          "2024": 1.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "HDZF": 108,
+          "XYZF": 48
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 12,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": [
+          -12.903,
+          348.717
+        ],
+        "f_consistency": {
+          "n_checked": 113972,
+          "median_abs_diff_nT": 0.0269,
+          "p999_abs_diff_nT": 1.3601,
+          "max_abs_diff_nT": 2.099,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "LRV Leirvogur\nIf these data are used in a publication kindly acknowledge:\nScience Institute, University of Iceland\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 888.86,
+          "Y": 484.03,
+          "Z": 639.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "LSA": {
+      "name": "Lhasa",
+      "lat": 29.633,
+      "lon": 91.033,
+      "mlat_centered_dipole": 20.571129,
+      "mlon_centered_dipole": 164.907642,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.999886,
+        "val_2022": 0.956621,
+        "test_2023_2024": 0.0,
+        "overall_2012_2024": 0.842651,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 1.0,
+          "2014": 1.0,
+          "2015": 1.0,
+          "2016": 1.0,
+          "2017": 1.0,
+          "2018": 1.0,
+          "2019": 1.0,
+          "2020": 0.998975,
+          "2021": 0.999886,
+          "2022": 0.956621,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 132,
+        "orientations": {
+          "XYZF": 96,
+          "HDZF": 36
+        },
+        "data_qualities": {
+          "Definitive": 132
+        },
+        "timestamp_stats": {
+          "minute_00": 96432,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 1170,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": [
+          359.253,
+          359.5
+        ],
+        "f_consistency": {
+          "n_checked": 96042,
+          "median_abs_diff_nT": 0.0252,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "LSA Lhasa\nIf these data are used in a publication kindly acknowledge:\nState Seismological Bureau, Beijing, China\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 123.0,
+          "Y": 385.15,
+          "Z": 279.5
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": [
+          {
+            "component": "Y",
+            "time_utc": "2020-01-01T00",
+            "delta_1h_nT": -385.15,
+            "median_24h_shift_nT": -366.63,
+            "dst_nT": -4.0
+          }
+        ]
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "MAW": {
+      "name": "Mawson",
+      "lat": -67.6,
+      "lon": 62.88,
+      "mlat_centered_dipole": -73.056019,
+      "mlon_centered_dipole": 113.722103,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.999875,
+        "val_2022": 0.9879,
+        "test_2023_2024": 0.999373,
+        "overall_2012_2024": 0.998877,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 1.0,
+          "2014": 0.999886,
+          "2015": 1.0,
+          "2016": 1.0,
+          "2017": 0.999886,
+          "2018": 0.999886,
+          "2019": 0.999772,
+          "2020": 0.999545,
+          "2021": 0.999772,
+          "2022": 0.9879,
+          "2023": 0.999658,
+          "2024": 0.999089
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 384,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113848,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "MAW Mawson\nGeoscience Australia (Australia (AU))\nIf these data are used in a publication kindly acknowledge:\nAustralian Geological Survey Organisation\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 697.5,
+          "Y": 721.9,
+          "Z": 690.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "MCQ": {
+      "name": "Macquarie Island",
+      "lat": -54.5,
+      "lon": 158.95,
+      "mlat_centered_dipole": -59.552983,
+      "mlon_centered_dipole": -116.04537,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.999555,
+        "val_2022": 0.987215,
+        "test_2023_2024": 0.991906,
+        "overall_2012_2024": 0.997429,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 0.99726,
+          "2014": 0.999772,
+          "2015": 1.0,
+          "2016": 0.999772,
+          "2017": 0.999658,
+          "2018": 1.0,
+          "2019": 0.999543,
+          "2020": 0.999886,
+          "2021": 0.999658,
+          "2022": 0.987215,
+          "2023": 0.98516,
+          "2024": 0.998634
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 879,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113683,
+          "median_abs_diff_nT": 0.0251,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "MCQ Macquarie Island\nGeoscience Australia (Australia (AU))\nIf these data are used in a publication kindly acknowledge:\nAustralian Geological Survey Organisation\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 1321.0,
+          "Y": 623.2,
+          "Z": 758.0
+        },
+        "count_jumps_gt_1000nT": 2,
+        "sample_jumps_gt_1000nT": [
+          {
+            "component": "X",
+            "time_utc": "2024-05-11T08",
+            "prev_nT": 9205.3,
+            "curr_nT": 10273.6,
+            "delta_nT": 1068.3,
+            "dst_nT": -364.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2024-10-10T17",
+            "prev_nT": 9119.8,
+            "curr_nT": 10440.8,
+            "delta_nT": 1321.0,
+            "dst_nT": -50.0
+          }
+        ],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "MEA": {
+      "name": "Meanook",
+      "lat": 54.616,
+      "lon": -113.347,
+      "mlat_centered_dipole": 61.179287,
+      "mlon_centered_dipole": -51.514691,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.954786,
+        "val_2022": 0.847374,
+        "test_2023_2024": 0.941917,
+        "overall_2012_2024": 0.94455,
+        "by_year": {
+          "2012": 0.996812,
+          "2013": 0.989954,
+          "2014": 0.986187,
+          "2015": 0.974772,
+          "2016": 0.980533,
+          "2017": 0.986416,
+          "2018": 0.989498,
+          "2019": 0.979795,
+          "2020": 0.9926,
+          "2021": 0.671005,
+          "2022": 0.847374,
+          "2023": 0.979224,
+          "2024": 0.904713
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 18958,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 107656,
+          "median_abs_diff_nT": 0.0263,
+          "p999_abs_diff_nT": 0.8737,
+          "max_abs_diff_nT": 1.1182,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "MEA Meanook\nGeological Survey of Canada (Canada (CA))\nIf these data are used in a publication kindly acknowledge:\nGeological Survey of Canada\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 1076.9,
+          "Y": 560.5,
+          "Z": 1066.8
+        },
+        "count_jumps_gt_1000nT": 2,
+        "sample_jumps_gt_1000nT": [
+          {
+            "component": "X",
+            "time_utc": "2012-03-09T06",
+            "prev_nT": 13588.8,
+            "curr_nT": 12511.9,
+            "delta_nT": -1076.9,
+            "dst_nT": -92.0
+          },
+          {
+            "component": "Z",
+            "time_utc": "2017-09-08T14",
+            "prev_nT": 54660.1,
+            "curr_nT": 55726.9,
+            "delta_nT": 1066.8,
+            "dst_nT": -116.0
+          }
+        ],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "MMB": {
+      "name": "Memambetsu",
+      "lat": 43.91,
+      "lon": 144.19,
+      "mlat_centered_dipole": 36.153991,
+      "mlon_centered_dipole": -147.632669,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 1.0,
+        "val_2022": 1.0,
+        "test_2023_2024": 1.0,
+        "overall_2012_2024": 1.0,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 1.0,
+          "2014": 1.0,
+          "2015": 1.0,
+          "2016": 1.0,
+          "2017": 1.0,
+          "2018": 1.0,
+          "2019": 1.0,
+          "2020": 1.0,
+          "2021": 1.0,
+          "2022": 1.0,
+          "2023": 1.0,
+          "2024": 1.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "HDZF": 12,
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 0,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": [
+          -8.988,
+          -8.617
+        ],
+        "f_consistency": {
+          "n_checked": 113976,
+          "median_abs_diff_nT": 0.0268,
+          "p999_abs_diff_nT": 0.4938,
+          "max_abs_diff_nT": 0.4997,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "MMB Memambetsu\nJapan Meterological Agency (Japan (JP))\nIf these data are used in a publication kindly acknowledge:\nKakioka Magnetic Observatory, Japan Meteorological Agency\nhttp://www.kakioka-jma.go.jp/en/index.html\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 158.0,
+          "Y": 140.1,
+          "Z": 51.4
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "MOS": {
+      "name": "Krasnaya Pakhra (Moscow)",
+      "lat": 55.467,
+      "lon": 37.317,
+      "mlat_centered_dipole": 51.353756,
+      "mlon_centered_dipole": 121.460929,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.960056,
+        "val_2022": 0.0,
+        "test_2023_2024": 0.0,
+        "overall_2012_2024": 0.738489,
+        "by_year": {
+          "2012": 0.766849,
+          "2013": 0.990411,
+          "2014": 0.993721,
+          "2015": 0.970205,
+          "2016": 0.911771,
+          "2017": 0.991096,
+          "2018": 0.984817,
+          "2019": 1.0,
+          "2020": 0.996129,
+          "2021": 0.996119,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 120,
+        "orientations": {
+          "XYZF": 120
+        },
+        "data_qualities": {
+          "Definitive": 120
+        },
+        "timestamp_stats": {
+          "minute_00": 87672,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 10506,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 84170,
+          "median_abs_diff_nT": 0.0269,
+          "p999_abs_diff_nT": 0.8858,
+          "max_abs_diff_nT": 1.2796,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "MOS Krasnaya Pakhra (Moscow)\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 14376.9,
+          "Y": 2482.2,
+          "Z": 42665.4
+        },
+        "count_jumps_gt_1000nT": 22,
+        "sample_jumps_gt_1000nT": [
+          {
+            "component": "X",
+            "time_utc": "2012-11-09T08",
+            "prev_nT": -134.0,
+            "curr_nT": -3200.0,
+            "delta_nT": -3066.0,
+            "dst_nT": 5.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2012-11-13T13",
+            "prev_nT": -2863.0,
+            "curr_nT": -113.0,
+            "delta_nT": 2750.0,
+            "dst_nT": -4.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2014-07-09T10",
+            "prev_nT": -48.2,
+            "curr_nT": 14328.7,
+            "delta_nT": 14376.9,
+            "dst_nT": 1.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2014-07-09T11",
+            "prev_nT": 14328.7,
+            "curr_nT": 16591.4,
+            "delta_nT": 2262.7,
+            "dst_nT": -2.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2015-01-29T11",
+            "prev_nT": 19529.3,
+            "curr_nT": 15335.4,
+            "delta_nT": -4193.9,
+            "dst_nT": -4.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2015-01-29T12",
+            "prev_nT": 15335.4,
+            "curr_nT": 16814.6,
+            "delta_nT": 1479.2,
+            "dst_nT": -8.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2015-01-30T08",
+            "prev_nT": 16804.1,
+            "curr_nT": 18227.4,
+            "delta_nT": 1423.3,
+            "dst_nT": -21.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2015-01-30T09",
+            "prev_nT": 18227.4,
+            "curr_nT": 16795.6,
+            "delta_nT": -1431.8,
+            "dst_nT": -21.0
+          },
+          {
+            "component": "Y",
+            "time_utc": "2014-07-09T10",
+            "prev_nT": 178.6,
+            "curr_nT": 2660.8,
+            "delta_nT": 2482.2,
+            "dst_nT": 1.0
+          },
+          {
+            "component": "Y",
+            "time_utc": "2014-07-25T08",
+            "prev_nT": 3157.3,
+            "curr_nT": 5430.4,
+            "delta_nT": 2273.1,
+            "dst_nT": -5.0
+          }
+        ],
+        "isolated_spikes": [
+          {
+            "component": "Y",
+            "time_utc": "2015-01-30T08",
+            "prev_nT": 2854.8,
+            "curr_nT": 4376.3,
+            "next_nT": 2843.5,
+            "dst_nT": -21.0
+          },
+          {
+            "component": "Z",
+            "time_utc": "2015-01-30T08",
+            "prev_nT": 49601.4,
+            "curr_nT": 51365.4,
+            "next_nT": 49601.0,
+            "dst_nT": -21.0
+          }
+        ],
+        "quiet_baseline_step_candidates": [
+          {
+            "component": "X",
+            "time_utc": "2012-11-09T07",
+            "delta_1h_nT": -344.0,
+            "median_24h_shift_nT": -3407.0,
+            "dst_nT": 4.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2012-11-09T08",
+            "delta_1h_nT": -3066.0,
+            "median_24h_shift_nT": -3407.0,
+            "dst_nT": 5.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2012-11-13T12",
+            "delta_1h_nT": 337.0,
+            "median_24h_shift_nT": 3238.5,
+            "dst_nT": -7.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2012-11-13T13",
+            "delta_1h_nT": 2750.0,
+            "median_24h_shift_nT": 3243.0,
+            "dst_nT": -4.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2014-07-09T10",
+            "delta_1h_nT": 14376.9,
+            "median_24h_shift_nT": 16626.8,
+            "dst_nT": 1.0
+          },
+          {
+            "component": "X",
+            "time_utc": "2014-07-09T11",
+            "delta_1h_nT": 2262.7,
+            "median_24h_shift_nT": 16625.55,
+            "dst_nT": -2.0
+          },
+          {
+            "component": "Y",
+            "time_utc": "2014-07-09T10",
+            "delta_1h_nT": 2482.2,
+            "median_24h_shift_nT": 2887.85,
+            "dst_nT": 1.0
+          },
+          {
+            "component": "Y",
+            "time_utc": "2014-07-09T11",
+            "delta_1h_nT": 384.1,
+            "median_24h_shift_nT": 2886.65,
+            "dst_nT": -2.0
+          },
+          {
+            "component": "Z",
+            "time_utc": "2012-08-05T13",
+            "delta_1h_nT": 2136.0,
+            "median_24h_shift_nT": 2991.5,
+            "dst_nT": 2.0
+          },
+          {
+            "component": "Z",
+            "time_utc": "2012-08-05T14",
+            "delta_1h_nT": 869.0,
+            "median_24h_shift_nT": 2990.5,
+            "dst_nT": 2.0
+          },
+          {
+            "component": "Z",
+            "time_utc": "2014-07-09T10",
+            "delta_1h_nT": 42665.4,
+            "median_24h_shift_nT": 49351.1,
+            "dst_nT": 1.0
+          },
+          {
+            "component": "Z",
+            "time_utc": "2014-07-09T11",
+            "delta_1h_nT": 6694.3,
+            "median_24h_shift_nT": 49350.6,
+            "dst_nT": -2.0
+          }
+        ]
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "NVS": {
+      "name": "Novosibirsk (Klyuchi)",
+      "lat": 54.85,
+      "lon": 83.23,
+      "mlat_centered_dipole": 46.112993,
+      "mlon_centered_dipole": 160.185206,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.997057,
+        "val_2022": 0.997489,
+        "test_2023_2024": 0.495839,
+        "overall_2012_2024": 0.919939,
+        "by_year": {
+          "2012": 0.995105,
+          "2013": 0.999772,
+          "2014": 0.998516,
+          "2015": 0.994521,
+          "2016": 0.999203,
+          "2017": 0.997717,
+          "2018": 0.994635,
+          "2019": 0.998744,
+          "2020": 0.99556,
+          "2021": 0.996804,
+          "2022": 0.997489,
+          "2023": 0.0,
+          "2024": 0.990323
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105216,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 1095,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 104851,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "NVS Novosibirsk (Klyuchi)\nThe Trofimuk Institute of Petroleum Geology and Geophysics, Siberian Branch of the Russian Academy of Sciences (None)\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 765.5,
+          "Y": 158.3,
+          "Z": 331.5
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "PET": {
+      "name": "Paratunka (Petropavlovsk)",
+      "lat": 52.971,
+      "lon": 158.248,
+      "mlat_centered_dipole": 46.512375,
+      "mlon_centered_dipole": -137.206401,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.99757,
+        "val_2022": 0.0,
+        "test_2023_2024": 0.0,
+        "overall_2012_2024": 0.767346,
+        "by_year": {
+          "2012": 0.981557,
+          "2013": 0.996233,
+          "2014": 0.999772,
+          "2015": 0.999201,
+          "2016": 0.999886,
+          "2017": 1.0,
+          "2018": 0.999886,
+          "2019": 1.0,
+          "2020": 0.999545,
+          "2021": 0.999658,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 120,
+        "orientations": {
+          "XYZF": 120
+        },
+        "data_qualities": {
+          "Definitive": 120
+        },
+        "timestamp_stats": {
+          "minute_00": 87672,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 639,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 87459,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "PET Paratunka (Petropavlovsk)\nInstitute of Cosmophysical Researches and Radio Wave Propagation-RAS (Russian Federation (RU))\nIf these data are used in a publication kindly acknowledge:\nRussian Academy of Sciences,Far Eastern Branch\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 115.9,
+          "Y": 120.3,
+          "Z": 73.2
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "PIL": {
+      "name": "Pilar",
+      "lat": -31.667,
+      "lon": -63.881,
+      "mlat_centered_dipole": -22.357892,
+      "mlon_centered_dipole": 8.092509,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.92391,
+        "val_2022": 0.98516,
+        "test_2023_2024": 0.985693,
+        "overall_2012_2024": 0.938127,
+        "by_year": {
+          "2012": 0.902322,
+          "2013": 0.976256,
+          "2014": 0.973858,
+          "2015": 0.856963,
+          "2016": 0.911202,
+          "2017": 0.905936,
+          "2018": 0.946918,
+          "2019": 0.801484,
+          "2020": 0.977459,
+          "2021": 0.986644,
+          "2022": 0.98516,
+          "2023": 0.992694,
+          "2024": 0.978711
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 20304,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 106924,
+          "median_abs_diff_nT": 0.0286,
+          "p999_abs_diff_nT": 0.9823,
+          "max_abs_diff_nT": 1.2051,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "PIL Pilar\nServicio Meteorológico Nacional (Argentina (AR))\nIf these data are used in a publication kindly acknowledge:\nServicio Meteorologico Nacional, Centro de Geophysica, Argentina\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 194.1,
+          "Y": 87.7,
+          "Z": 29.3
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "PPT": {
+      "name": "Pamatai (Papeete)",
+      "lat": -17.567,
+      "lon": -149.574,
+      "mlat_centered_dipole": -15.213287,
+      "mlon_centered_dipole": -74.20764,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.87005,
+        "val_2022": 0.94395,
+        "test_2023_2024": 0.971956,
+        "overall_2012_2024": 0.891416,
+        "by_year": {
+          "2012": 0.997837,
+          "2013": 0.999315,
+          "2014": 0.995548,
+          "2015": 0.959018,
+          "2016": 0.988046,
+          "2017": 0.877511,
+          "2018": 0.937443,
+          "2019": 0.440753,
+          "2020": 0.558515,
+          "2021": 0.946689,
+          "2022": 0.94395,
+          "2023": 0.956393,
+          "2024": 0.987477
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 37104,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 101600,
+          "median_abs_diff_nT": 0.0271,
+          "p999_abs_diff_nT": 0.9396,
+          "max_abs_diff_nT": 1.152,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "PPT Pamatai (Papeete)\nInstitut de Physique du Globe de Paris (France (FR))\nIf these data are used in a publication kindly acknowledge:\nInstitut de physique du globe de Paris (IPGP)\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 165.5,
+          "Y": 49.6,
+          "Z": 37.1
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "PST": {
+      "name": "Port Stanley",
+      "lat": -51.7,
+      "lon": -57.89,
+      "mlat_centered_dipole": -42.550049,
+      "mlon_centered_dipole": 12.401561,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.984157,
+        "val_2022": 0.982991,
+        "test_2023_2024": 0.473666,
+        "overall_2012_2024": 0.905489,
+        "by_year": {
+          "2012": 0.996471,
+          "2013": 0.991438,
+          "2014": 0.995548,
+          "2015": 0.999429,
+          "2016": 0.998406,
+          "2017": 0.957648,
+          "2018": 0.947831,
+          "2019": 0.989269,
+          "2020": 0.988388,
+          "2021": 0.977055,
+          "2022": 0.982991,
+          "2023": 0.94863,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 5954,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 103204,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "PST Port Stanley\nBritish Geological Survey (United Kingdom of Great Britain and N Ireland (GB))\nIf these data are used in a publication kindly acknowledge:\nBritish Geological Survey\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 94.3,
+          "Y": 131.2,
+          "Z": 147.6
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "SBA": {
+      "name": "Scott Base",
+      "lat": -77.829,
+      "lon": 166.671,
+      "mlat_centered_dipole": -79.094536,
+      "mlon_centered_dipole": -73.478329,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.987225,
+        "val_2022": 0.998973,
+        "test_2023_2024": 0.0,
+        "overall_2012_2024": 0.836167,
+        "by_year": {
+          "2012": 0.999886,
+          "2013": 0.983333,
+          "2014": 0.969521,
+          "2015": 0.98653,
+          "2016": 0.972222,
+          "2017": 0.996233,
+          "2018": 0.9879,
+          "2019": 0.982991,
+          "2020": 0.994194,
+          "2021": 0.999429,
+          "2022": 0.998973,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 132,
+        "orientations": {
+          "XYZF": 132
+        },
+        "data_qualities": {
+          "Definitive": 132
+        },
+        "timestamp_stats": {
+          "minute_00": 96432,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 2954,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 95303,
+          "median_abs_diff_nT": 0.0251,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "SBA Scott Base\nInstitute of Geological and Nuclear Sciences Limited (New Zealand (NZ))\nIf these data are used in a publication kindly acknowledge:\nInstitute of Geological  Nuclear Sciences Ltd, Wellington, New Zealand\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 386.9,
+          "Y": 481.9,
+          "Z": 496.5
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "SBL": {
+      "name": "Sable Island",
+      "lat": 43.9321,
+      "lon": -60.0095,
+      "mlat_centered_dipole": 53.068332,
+      "mlon_centered_dipole": 15.24152,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.994799,
+        "val_2022": 0.999543,
+        "test_2023_2024": 0.997606,
+        "overall_2012_2024": 0.995596,
+        "by_year": {
+          "2012": 0.997837,
+          "2013": 0.998973,
+          "2014": 0.991781,
+          "2015": 0.998858,
+          "2016": 0.998862,
+          "2017": 0.98653,
+          "2018": 0.999543,
+          "2019": 0.975571,
+          "2020": 1.0,
+          "2021": 1.0,
+          "2022": 0.999543,
+          "2023": 0.999315,
+          "2024": 0.995902
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 1502,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113474,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "SBL Sable Island\nBritish Geological Survey (United Kingdom of Great Britain and N Ireland (GB))\nIf these data are used in a publication kindly acknowledge:\nThe results presented in this paper rely on the data collected at Sable Island observatory, operated by the British Geological Survey and Sable Offshore Energy with support from Sperry Drilling Services, Halliburton.*** IMPORTANT ***These data may not be used for commercial purposes without the express permission of the British Geological Survey.\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 523.3,
+          "Y": 171.7,
+          "Z": 122.3
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "SFS": {
+      "name": "San Fernando",
+      "lat": 36.667,
+      "lon": -5.945,
+      "mlat_centered_dipole": 39.861238,
+      "mlon_centered_dipole": 73.740075,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.973572,
+        "val_2022": 0.990297,
+        "test_2023_2024": 0.489911,
+        "overall_2012_2024": 0.900409,
+        "by_year": {
+          "2012": 0.979281,
+          "2013": 0.957648,
+          "2014": 0.894635,
+          "2015": 0.983904,
+          "2016": 0.986794,
+          "2017": 0.981621,
+          "2018": 0.978539,
+          "2019": 0.982306,
+          "2020": 0.999203,
+          "2021": 0.991667,
+          "2022": 0.990297,
+          "2023": 0.981164,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 7701,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 102625,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "SFS San Fernando\nReal Instituto y Observatorio de la Armada (Spain (ES))\nIf these data are used in a publication kindly acknowledge:\nReal Instituto y Observatorio de la Armada, Seccion de Geofisica\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 251.0,
+          "Y": 56.5,
+          "Z": 38.2
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "SHE": {
+      "name": "Saint Helena",
+      "lat": -15.961,
+      "lon": -5.747,
+      "mlat_centered_dipole": -12.104064,
+      "mlon_centered_dipole": 64.781493,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.934848,
+        "val_2022": 0.995205,
+        "test_2023_2024": 0.49601,
+        "overall_2012_2024": 0.871938,
+        "by_year": {
+          "2012": 0.981899,
+          "2013": 0.585388,
+          "2014": 0.910502,
+          "2015": 0.984475,
+          "2016": 0.964481,
+          "2017": 0.9371,
+          "2018": 0.986644,
+          "2019": 0.998858,
+          "2020": 0.999431,
+          "2021": 0.999315,
+          "2022": 0.995205,
+          "2023": 0.993379,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 17431,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 99380,
+          "median_abs_diff_nT": 0.0263,
+          "p999_abs_diff_nT": 0.9008,
+          "max_abs_diff_nT": 1.177,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "SHE Saint Helena\nGFZ Helmholtz Centre for Geosciences (Germany (DE))\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 161.2,
+          "Y": 43.0,
+          "Z": 22.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "SHU": {
+      "name": "Shumagin",
+      "lat": 55.35,
+      "lon": -160.46,
+      "mlat_centered_dipole": 54.604191,
+      "mlon_centered_dipole": -101.228043,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.953452,
+        "val_2022": 0.398744,
+        "test_2023_2024": 0.755415,
+        "overall_2012_2024": 0.880334,
+        "by_year": {
+          "2012": 0.999317,
+          "2013": 0.999087,
+          "2014": 0.997146,
+          "2015": 0.977968,
+          "2016": 0.999089,
+          "2017": 0.939726,
+          "2018": 0.987443,
+          "2019": 0.989954,
+          "2020": 0.649818,
+          "2021": 0.995548,
+          "2022": 0.398744,
+          "2023": 0.518379,
+          "2024": 0.991803
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 31791,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 100337,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "SHU Shumagin\nUnited States Geological Survey (United States of America (US))\nIf these data are used in a publication kindly acknowledge:\nU.S. Geological Survey\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 590.7,
+          "Y": 246.1,
+          "Z": 522.5
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "SIT": {
+      "name": "Sitka",
+      "lat": 57.06,
+      "lon": -135.33,
+      "mlat_centered_dipole": 60.318631,
+      "mlon_centered_dipole": -77.256335,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.98759,
+        "val_2022": 0.985731,
+        "test_2023_2024": 0.498632,
+        "overall_2012_2024": 0.912183,
+        "by_year": {
+          "2012": 0.976548,
+          "2013": 0.987443,
+          "2014": 0.986073,
+          "2015": 0.998174,
+          "2016": 0.997268,
+          "2017": 0.995205,
+          "2018": 0.997831,
+          "2019": 1.0,
+          "2020": 0.999886,
+          "2021": 0.937443,
+          "2022": 0.985731,
+          "2023": 0.99863,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 3645,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 103967,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "SIT Sitka\nUnited States Geological Survey (United States of America (US))\nIf these data are used in a publication kindly acknowledge:\nU.S. Geological Survey\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 903.7,
+          "Y": 621.1,
+          "Z": 539.2
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "TAM": {
+      "name": "Tamanrasset",
+      "lat": 22.79,
+      "lon": 5.53,
+      "mlat_centered_dipole": 24.38984,
+      "mlon_centered_dipole": 82.269595,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.989449,
+        "val_2022": 0.957192,
+        "test_2023_2024": 0.932114,
+        "overall_2012_2024": 0.978145,
+        "by_year": {
+          "2012": 0.999089,
+          "2013": 0.992922,
+          "2014": 0.998858,
+          "2015": 0.995548,
+          "2016": 0.994991,
+          "2017": 0.990297,
+          "2018": 0.976256,
+          "2019": 0.975913,
+          "2020": 0.979964,
+          "2021": 0.990639,
+          "2022": 0.957192,
+          "2023": 0.865868,
+          "2024": 0.998179
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 7463,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 111485,
+          "median_abs_diff_nT": 0.0249,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "TAM Tamanrasset\nCentre de Recherche en Astronomie, Astrophysique et Geophysique (Algeria (DZ)); Institut de Physique du Globe de Paris (France (FR))\nIf these data are used in a publication kindly acknowledge:\nCentre de Recherche en Astronomie\nAstrophysique et Geophysique, Algeria\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 172.6,
+          "Y": 106.8,
+          "Z": 26.6
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "TDC": {
+      "name": "Tristan da Cunha",
+      "lat": -37.067,
+      "lon": -12.316,
+      "mlat_centered_dipole": -32.013669,
+      "mlon_centered_dipole": 54.878913,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.798145,
+        "val_2022": 0.897146,
+        "test_2023_2024": 0.973267,
+        "overall_2012_2024": 0.83271,
+        "by_year": {
+          "2012": 0.997495,
+          "2013": 0.999201,
+          "2014": 0.972374,
+          "2015": 0.9621,
+          "2016": 0.805783,
+          "2017": 0.0,
+          "2018": 0.248744,
+          "2019": 0.999087,
+          "2020": 0.999317,
+          "2021": 0.996233,
+          "2022": 0.897146,
+          "2023": 0.96758,
+          "2024": 0.978939
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105216,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 30911,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 94909,
+          "median_abs_diff_nT": 0.0276,
+          "p999_abs_diff_nT": 0.9352,
+          "max_abs_diff_nT": 1.1465,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "TDC Tristan da Cunha\nDTU Space, National Space Institute, Technical University of Denmark (Denmark (DK)); GFZ Helmholtz Centre for Geosciences (Germany (DE))\nIf these data are used in a publication kindly acknowledge:\nNational Space Institute at the Technical University of Denmark\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 155.9,
+          "Y": 114.2,
+          "Z": 58.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "THL": {
+      "name": "Qaanaaq (Thule)",
+      "lat": 77.47,
+      "lon": -69.227,
+      "mlat_centered_dipole": 86.813458,
+      "mlon_centered_dipole": 13.594646,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.996795,
+        "val_2022": 0.992352,
+        "test_2023_2024": 0.996409,
+        "overall_2012_2024": 0.996394,
+        "by_year": {
+          "2012": 0.999886,
+          "2013": 0.998174,
+          "2014": 0.999886,
+          "2015": 0.975685,
+          "2016": 0.999431,
+          "2017": 0.998174,
+          "2018": 0.999543,
+          "2019": 0.998288,
+          "2020": 0.999089,
+          "2021": 0.999772,
+          "2022": 0.992352,
+          "2023": 0.996347,
+          "2024": 0.996471
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 1197,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113565,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "THL Qaanaaq (Thule)\nDTU Space, National Space Institute, Technical University of Denmark (Denmark (DK))\nIf these data are used in a publication kindly acknowledge:\nRemote Sensing and Geomagnetism, Danish Meteorological Institute\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 557.6,
+          "Y": 621.0,
+          "Z": 564.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "TSU": {
+      "name": "Tsumeb",
+      "lat": -19.202,
+      "lon": 17.584,
+      "mlat_centered_dipole": -18.976724,
+      "mlon_centered_dipole": 87.000126,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.934609,
+        "val_2022": 0.931164,
+        "test_2023_2024": 0.929834,
+        "overall_2012_2024": 0.933609,
+        "by_year": {
+          "2012": 0.824454,
+          "2013": 0.799543,
+          "2014": 0.965982,
+          "2015": 0.986187,
+          "2016": 0.962432,
+          "2017": 0.948402,
+          "2018": 0.921689,
+          "2019": 0.996119,
+          "2020": 0.952983,
+          "2021": 0.98847,
+          "2022": 0.931164,
+          "2023": 0.934817,
+          "2024": 0.924863
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 22332,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 106409,
+          "median_abs_diff_nT": 0.0267,
+          "p999_abs_diff_nT": 0.9084,
+          "max_abs_diff_nT": 1.1713,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "TSU Tsumeb\nSouth African National Space Agency (South Africa (ZA))\nIf these data are used in a publication kindly acknowledge:\nSouth African National Space Agency (SANSA) Space Science (SSS). Permission must be obtained for commercial use.\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 176.0,
+          "Y": 71.4,
+          "Z": 34.4
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "TUC": {
+      "name": "Tucson",
+      "lat": 32.17,
+      "lon": -110.73,
+      "mlat_centered_dipole": 39.3649,
+      "mlon_centered_dipole": -42.44089,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.988788,
+        "val_2022": 0.994292,
+        "test_2023_2024": 0.492761,
+        "overall_2012_2024": 0.912859,
+        "by_year": {
+          "2012": 0.99852,
+          "2013": 0.994406,
+          "2014": 0.965639,
+          "2015": 0.999087,
+          "2016": 0.988616,
+          "2017": 0.994178,
+          "2018": 0.998858,
+          "2019": 0.967352,
+          "2020": 0.996699,
+          "2021": 0.984475,
+          "2022": 0.994292,
+          "2023": 0.986872,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 3366,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 104044,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "TUC Tucson\nUnited States Geological Survey (United States of America (US))\nIf these data are used in a publication kindly acknowledge:\nU.S. Geological Survey\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 116.2,
+          "Y": 110.2,
+          "Z": 32.1
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "UPS": {
+      "name": "Uppsala (Fiby)",
+      "lat": 59.903,
+      "lon": 17.353,
+      "mlat_centered_dipole": 58.593031,
+      "mlon_centered_dipole": 105.783592,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 1.0,
+        "val_2022": 1.0,
+        "test_2023_2024": 1.0,
+        "overall_2012_2024": 1.0,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 1.0,
+          "2014": 1.0,
+          "2015": 1.0,
+          "2016": 1.0,
+          "2017": 1.0,
+          "2018": 1.0,
+          "2019": 1.0,
+          "2020": 1.0,
+          "2021": 1.0,
+          "2022": 1.0,
+          "2023": 1.0,
+          "2024": 1.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 0,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 113976,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "UPS Uppsala (Fiby)\nGeological Survey of Sweden (Sweden (SE))\nIf these data are used in a publication kindly acknowledge:\nGeological Survey of Sweden (SGU)\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 794.6,
+          "Y": 235.9,
+          "Z": 382.8
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "VIC": {
+      "name": "Victoria",
+      "lat": 48.52,
+      "lon": -123.42,
+      "mlat_centered_dipole": 53.866087,
+      "mlon_centered_dipole": -60.426683,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.983005,
+        "val_2022": 0.992808,
+        "test_2023_2024": 0.968194,
+        "overall_2012_2024": 0.981479,
+        "by_year": {
+          "2012": 0.993511,
+          "2013": 0.956507,
+          "2014": 0.988813,
+          "2015": 0.964954,
+          "2016": 0.998179,
+          "2017": 0.992352,
+          "2018": 0.985046,
+          "2019": 0.988699,
+          "2020": 0.987705,
+          "2021": 0.974201,
+          "2022": 0.992808,
+          "2023": 0.940525,
+          "2024": 0.995788
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 156,
+        "orientations": {
+          "XYZF": 156
+        },
+        "data_qualities": {
+          "Definitive": 156
+        },
+        "timestamp_stats": {
+          "minute_00": 113976,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 6323,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 111865,
+          "median_abs_diff_nT": 0.0251,
+          "p999_abs_diff_nT": 0.05,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "VIC Victoria\nGeological Survey of Canada (Canada (CA))\nIf these data are used in a publication kindly acknowledge:\nGeological Survey of Canada\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 523.5,
+          "Y": 346.4,
+          "Z": 385.1
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "VNA": {
+      "name": "Neumayer Station III",
+      "lat": -70.683,
+      "lon": -8.282,
+      "mlat_centered_dipole": -65.179905,
+      "mlon_centered_dipole": 45.288908,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.987567,
+        "val_2022": 0.986644,
+        "test_2023_2024": 0.0,
+        "overall_2012_2024": 0.835483,
+        "by_year": {
+          "2012": 0.99112,
+          "2013": 0.992922,
+          "2014": 0.991553,
+          "2015": 0.98105,
+          "2016": 0.991348,
+          "2017": 0.982648,
+          "2018": 0.99258,
+          "2019": 0.987557,
+          "2020": 0.986794,
+          "2021": 0.978082,
+          "2022": 0.986644,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 132,
+        "orientations": {
+          "XYZF": 132
+        },
+        "data_qualities": {
+          "Definitive": 132
+        },
+        "timestamp_stats": {
+          "minute_00": 96432,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 3484,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 95225,
+          "median_abs_diff_nT": 0.0303,
+          "p999_abs_diff_nT": 8.6037,
+          "max_abs_diff_nT": 68.9764,
+          "count_gt_50nT": 2
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "VNA Neumayer Station III\nAlfred-Wegener-Institute, Helmholtz Centre for Polar and Marine Research (Germany (DE)); GFZ Helmholtz Centre for Geosciences (Germany (DE))\nIf these data are used in a publication kindly acknowledge:\nAlfred-Wegener-Institute  for Polar Marine Research Bremerhaven, Germany\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 726.0,
+          "Y": 552.7,
+          "Z": 866.0
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "VSS": {
+      "name": "Vassouras",
+      "lat": -22.4,
+      "lon": -43.65,
+      "mlat_centered_dipole": -14.108785,
+      "mlon_centered_dipole": 27.555178,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 0.9652,
+        "val_2022": 0.998973,
+        "test_2023_2024": 0.498746,
+        "overall_2012_2024": 0.895996,
+        "by_year": {
+          "2012": 0.769809,
+          "2013": 0.971804,
+          "2014": 0.984018,
+          "2015": 0.974543,
+          "2016": 0.992259,
+          "2017": 0.991895,
+          "2018": 0.992009,
+          "2019": 0.987671,
+          "2020": 0.991462,
+          "2021": 0.996918,
+          "2022": 0.998973,
+          "2023": 0.998858,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 144,
+        "orientations": {
+          "XYZF": 144
+        },
+        "data_qualities": {
+          "Definitive": 144
+        },
+        "timestamp_stats": {
+          "minute_00": 105192,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 8931,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": null,
+        "f_consistency": {
+          "n_checked": 102122,
+          "median_abs_diff_nT": 0.0266,
+          "p999_abs_diff_nT": 0.9431,
+          "max_abs_diff_nT": 1.1701,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "VSS Vassouras\nObservatorio Nacional (Brazil (BR)); GFZ Helmholtz Centre for Geosciences (Germany (DE))\nIf these data are used in a publication kindly acknowledge:\nCNPq - Observatorio Nacional, Rio de Janeiro, Brazil\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 158.5,
+          "Y": 95.4,
+          "Z": 58.5
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": []
+      },
+      "official_discontinuities_2012_2024": []
+    },
+    "WMQ": {
+      "name": "Urumqi",
+      "lat": 43.81,
+      "lon": 87.71,
+      "mlat_centered_dipole": 34.876071,
+      "mlon_centered_dipole": 162.829167,
+      "qd_2018_coords": null,
+      "coverage": {
+        "train_2012_2021": 1.0,
+        "val_2022": 1.0,
+        "test_2023_2024": 0.0,
+        "overall_2012_2024": 0.846073,
+        "by_year": {
+          "2012": 1.0,
+          "2013": 1.0,
+          "2014": 1.0,
+          "2015": 1.0,
+          "2016": 1.0,
+          "2017": 1.0,
+          "2018": 1.0,
+          "2019": 1.0,
+          "2020": 1.0,
+          "2021": 1.0,
+          "2022": 1.0,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "parse_info": {
+        "csv_files_parsed": 132,
+        "orientations": {
+          "XYZF": 96,
+          "HDZF": 36
+        },
+        "data_qualities": {
+          "Definitive": 132
+        },
+        "timestamp_stats": {
+          "minute_00": 96432,
+          "minute_30_floored": 0,
+          "other_minute": 0,
+          "unparseable": 0,
+          "out_of_range": 0
+        },
+        "sentinel_component_count": 0,
+        "duplicate_exact": 0,
+        "duplicate_conflict": 0,
+        "hdzf_d_deg_range": [
+          2.712,
+          3.085
+        ],
+        "f_consistency": {
+          "n_checked": 26304,
+          "median_abs_diff_nT": 0.025,
+          "p999_abs_diff_nT": 0.0499,
+          "max_abs_diff_nT": 0.05,
+          "count_gt_50nT": 0
+        },
+        "data_usage_headers": [
+          "For commercial applications of these data please contact the relevant institute directly."
+        ],
+        "ack_text": "WMQ Urumqi\nChina Earthquake Administration (China (CN))\nIf these data are used in a publication kindly acknowledge:\nState Seismological Bureau, Beijing, China\nFor commercial applications of these data please contact the relevant institute directly.\nWDC for Geomagnetism, Edinburgh\nBritish Geological Survey\nThe observatory contact person would highly appreciate a reprint."
+      },
+      "jump_audit": {
+        "max_abs_dB_1h_nT": {
+          "X": 410.03,
+          "Y": 116.4,
+          "Z": 391.5
+        },
+        "count_jumps_gt_1000nT": 0,
+        "sample_jumps_gt_1000nT": [],
+        "isolated_spikes": [],
+        "quiet_baseline_step_candidates": [
+          {
+            "component": "X",
+            "time_utc": "2020-01-01T00",
+            "delta_1h_nT": -410.03,
+            "median_24h_shift_nT": -410.18,
+            "dst_nT": -4.0
+          },
+          {
+            "component": "Z",
+            "time_utc": "2020-01-01T00",
+            "delta_1h_nT": 391.5,
+            "median_24h_shift_nT": 390.05,
+            "dst_nT": -4.0
+          }
+        ]
+      },
+      "official_discontinuities_2012_2024": []
+    }
+  }
+}

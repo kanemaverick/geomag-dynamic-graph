@@ -1,0 +1,6 @@
+Python 3.9.6 NumPy 2.0.2 draws SHA256 fb21e9f6a561e302d46a360343e77f0530b99b484a95ebfd73a1f39e2c7f12ec
+ae PASS all ensemble metrics, graph ledgers, opportunities, paired CIs; max G closure error 1.6981971384666394e-11
+{'target': 'ae', 'events': 181, 'eligible': 181, 'dynamic_early': 6, 'identity_early': 6, 'both': 5, 'dynamic_only': 1, 'identity_only': 1, 'neither': 174}
+dst PASS all ensemble metrics, graph ledgers, opportunities, paired CIs; max G closure error 1.9512169657787126e-14
+{'target': 'dst', 'events': 28, 'eligible': 28, 'dynamic_early': 5, 'identity_early': 6, 'both': 4, 'dynamic_only': 1, 'identity_only': 2, 'neither': 21}
+PASS wrote aggregate tables and relative SHA-256 manifest

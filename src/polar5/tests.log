@@ -1,0 +1,17 @@
+test_catalog_intervals (test_network.TestNetwork.test_catalog_intervals) ... ok
+test_control_spacing (test_network.TestNetwork.test_control_spacing) ... ok
+test_day_bootstrap (test_network.TestNetwork.test_day_bootstrap) ... ok
+test_did (test_network.TestNetwork.test_did) ... ok
+test_exact_pair_support (test_network.TestNetwork.test_exact_pair_support) ... ok
+test_last_completed_slot (test_network.TestNetwork.test_last_completed_slot) ... ok
+test_no_future_data (test_network.TestNetwork.test_no_future_data) ... network 0 / 29 unique windows
+network 0 / 29 unique windows
+ok
+test_region_edges_and_fallback (test_network.TestNetwork.test_region_edges_and_fallback) ... ok
+test_threshold_and_no_pairs (test_network.TestNetwork.test_threshold_and_no_pairs) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.123s
+
+OK
+

@@ -1,0 +1,39 @@
+SOPHIE {'scope': '2006-2008', 'rows': 20998, 'phase2': 7812, 'flag0': 6594, 'after_phase1': 4304, 'since_any180': 2086, 'boundary': 0, 'unknown': 0, 'no_quiet': 0, 'spacing': 51, 'matched': 2035, 'matched_days': 981}
+network 0 / 114301 unique windows
+network 25600 / 114301 unique windows
+network 51200 / 114301 unique windows
+network 76800 / 114301 unique windows
+network 102400 / 114301 unique windows
+{'python': '3.13.7', 'numpy': '2.3.3', 'threads': 1, 'block': 64, 'platform': 'Windows', 'hourly_sha256': '630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2', 'five_sha256': '46fbc3b51ab1cbc9cc5d6f6f5ae796013cebc3772f41ee08f85d9d21d9ecb26c', 'unique_windows': 114301, 'windows_evaluated': 118030, 'elapsed_seconds': 67.43, 'peak_working_set_bytes': 472190976}
+
+complete {'all': 2035, 'night': 1680, 'night_any_pair': 2023, 'day': 1579, 'day_any_pair': 2023}
+summary all all pairs 2035 days 981
+summary all 2006 pairs 674 days 322
+summary all 2007 pairs 707 days 342
+summary all 2008 pairs 654 days 317
+summary night all pairs 1680 days 934
+summary night 2006 pairs 546 days 304
+summary night 2007 pairs 590 days 328
+summary night 2008 pairs 544 days 302
+summary night_any_pair all pairs 2023 days 981
+summary night_any_pair 2006 pairs 668 days 322
+summary night_any_pair 2007 pairs 705 days 342
+summary night_any_pair 2008 pairs 650 days 317
+summary day all pairs 1579 days 895
+summary day 2006 pairs 509 days 292
+summary day 2007 pairs 576 days 314
+summary day 2008 pairs 494 days 289
+summary day_any_pair all pairs 2023 days 979
+summary day_any_pair 2006 pairs 669 days 322
+summary day_any_pair 2007 pairs 706 days 342
+summary day_any_pair 2008 pairs 648 days 315
+
+Night minus day on common events 1224 811
+common pair block 0 / 114301
+common pair block 32000 / 114301
+common pair block 64000 / 114301
+common pair block 96000 / 114301
+[{'region': 'all', 'n': 2035, 'days': 981, 'lag_arms': 118030, 'possible_different': 114968, 'distinct_masks': 114968, 'original_dN_mean_den': '769.359544184', 'original_N_mean_den': '853.107023638', 'common_min_den': 253, 'common_mean_den': '769.359544184', 'common_max_den': 1035}, {'region': 'night', 'n': 1680, 'days': 934, 'lag_arms': 97440, 'possible_different': 74483, 'distinct_masks': 74483, 'original_dN_mean_den': '260.691933498', 'original_N_mean_den': '285.898121921', 'common_min_den': 45, 'common_mean_den': '260.691933498', 'common_max_den': 820}, {'region': 'day', 'n': 1579, 'days': 895, 'lag_arms': 91582, 'possible_different': 70099, 'distinct_masks': 70099, 'original_dN_mean_den': '246.067032823', 'original_N_mean_den': '271.16980411', 'common_min_den': 45, 'common_mean_den': '246.067032823', 'common_max_den': 820}]
+
+{'signals_checked': 238, 'pair_checks': 542164, 'finite': 179442, 'undefined': 362722, 'max_r_error': 6.661338147750939e-16, 'all_catalog_pairs_checked': 2035, 'month_boundary_windows': 3, 'checked_cached_lags': 116, 'pre_dN_bootstrap': {'all': [-0.0025212377555172243, -0.0054036009118184885, 0.00048592966745483995], 'night_minus_day': [-0.00797654383228834, -0.015194646280585315, -0.0008941030053121879]}}
+

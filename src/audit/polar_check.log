@@ -1,0 +1,18 @@
+PASS dst 18 fits, 531 epochs, split, selection, feature list, input/source hashes
+PASS dst persistence time alignment and 2007/08 extrema 
+PASS dst confirmed events 28 pre-reconstruction support 0 eligible 25363 complete events 28 first 23 ready flags checked for prefix compatibility only
+PASS dst dynamic triggers/issues/hits/false/early 33 23 13 10 5
+dst dynamic minus nograph_station_gru nT -0.004289 [-0.015851, 0.007633]
+dst dynamic minus gnn_identity nT -0.011853 [-0.038280, 0.005635]
+dst dynamic minus gnn_static_qd nT -0.024220 [-0.031316, -0.016856]
+dst dynamic minus gnn_dynamic_perm nT -0.007312 [-0.018514, 0.003632]
+PASS ae 18 fits, 378 epochs, split, selection, feature list, input/source hashes
+PASS ae persistence time alignment and 2007/08 extrema + 2007/08 AE hashes against three sources
+PASS ae confirmed events 181 pre-reconstruction support 0 eligible 18794 complete events 176 first 23 ready flags checked for prefix compatibility only
+PASS ae dynamic triggers/issues/hits/false/early 49 48 41 7 6
+ae dynamic minus nograph_station_gru nT -1.227333 [-1.489510, -0.972593]
+ae dynamic minus gnn_identity nT -1.263402 [-1.505150, -1.025254]
+ae dynamic minus gnn_static_qd nT 0.149156 [-0.066394, 0.357804]
+ae dynamic minus gnn_dynamic_perm nT -0.527662 [-0.695881, -0.360709]
+PASS 768 metrics, 256 mean3, 896 paired intervals, 64 gates and 7224 ledger rows
+Sources polar/outputs and tables, basdata/omni_yearly, aecheck/scalar. No targets saved.

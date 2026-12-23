@@ -1,0 +1,38 @@
+Darwin arm64 Python 3.9.6 NumPy 2.0.2 pandas 2.3.3
+PASS 覆盖 2012 87672h≈96.098%, 2022 8760h≈82.734%, 2023 17544h≈70.166%, QC mask=19911
+  ← data/hourly_qc_report.json, data/selected_stations.json, data/station_summary_qc.csv, data/yearly_coverage_qc.csv, model/final_test/missingness_audit.json, physics/manifest.json, physics/station_influence/manifest.json, risk/input_hashes.json 
+PASS 亚暴 488/522 配对，260 个事件日, pre ΔH/H=-0.001717/+0.018107, post ΔH/H=-0.005248/+0.032126, latepost ΔH/H=-0.007681/+0.027180, strictpost ΔH/H=-0.010353/+0.021372
+  ← substorm/results/events_and_controls_utc.csv, substorm/results/paired_H_vs_dH_comparison.csv, substorm/results/per_event_table.csv, substorm/results/superposed_curves_1min.csv 
+PASS 脉冲 36/37 有效, main_dN_r07 Δ=+0.07183 上升 35, cm_removed_r07 Δ=+0.04965 上升 35
+  ← pulse/event-times.csv, pulse/pulse_per_event_results.csv, pulse/pulse_summary_metrics.csv 
+PASS 短窗 11个测试事件 335窗，动态−单位 RMSE 窗等权/事件等权 5min +0.1500/+0.1003, 10min +0.2488/+0.0829, 15min +0.4215/+0.2143
+  ← pulse/event-times.csv, short/event_audit.csv, short/event_error_sums.csv, short/metrics_by_seed.csv, short/metrics_summary.csv 
+PASS 2025资料 15/68站，覆盖21.75497%，台账 -100 6+左删失1, -50 32+左删失1
+  ← data/selected_stations.json, extdata/reports/crossings.csv, extdata/reports/hourly_coverage.csv, extdata/reports/stations.csv, extdata/reports/summary.json 
+PASS 切分和验证 27行训练摘录，原始验证最小 4.954777，QC seed42 验证 4.971100，四图同参 91387，三切分 [87610, 8698, 17482]
+  ← data/hourly_qc_report.json, data/selected_stations.json, model/autoresearch/loop-261223-0054/qc_val_comparison.json, model/autoresearch/loop-261223-0054/results.tsv, model/final_test/metadata.json, model/final_test/metrics_per_seed.csv, model/logs/frozen_training.csv, model/logs/iter6_verify.json, model/logs/provenance.json, model/logs/qc_verify.json, physics/controls_dst50_nonoverlap.csv 
+PASS 小时表 连续 2020–24 小时，逐行复算总边和跨纬密度
+  ← physics/hourly_topology_2020_2024.csv.gz 
+PASS 越线 -100nT 17→17; -50nT 50→49; −1h≤−30 46/50; quiet 同UTC 49/49 DiD=+0.0531423 [+0.028806,+0.079869] p=9.999e-05; at_risk 同UTC 3/49 DiD=+0.0177641 [-0.009804,+0.045518] p=0.21748; 5月最低 -406 [05-11 02,+1h) UTC
+  ← physics/controls_at_risk_dst50_nonoverlap.csv, physics/controls_dst50_nonoverlap.csv, physics/events_dst100.csv, physics/events_dst50.csv, physics/may2024_hourly.csv, physics/summary_statistics.csv + 小时表
+PASS 站点 S2 417 边，跨纬 19，删 LRV 后 0，6664 对×站记录
+  ← data/station_summary_qc.csv, physics/snapshot_edges.csv, physics/station_influence/loso_station_influence.csv, physics/station_influence/pair_station_deletion.csv, physics/station_influence/s2_station_deletion.csv + 越线配对
+PASS 概率 val_2022 阳性 63/7999，logreg C−B ΔAP=-0.018307, test_2023_2024 阳性 149/15093，logreg C−B ΔAP=-0.023743
+  ← physics/forecast_features.csv.gz, risk/input_hashes.json, risk/metrics_summary.csv, risk/predictions_test_2023_2024.csv.gz, risk/predictions_val_2022.csv.gz + 小时表
+PASS 密度跃变 quiet +0.046756，at_risk +0.018974，测试发报 128 命中 11 虚警 117
+  ← jumps/alert_summary.csv, jumps/alerts.csv, jumps/pair_peaks.csv, jumps/paired_ci.csv, jumps/thresholds.csv, jumps/train_eligible_runs.csv, physics/controls_at_risk_dst50_nonoverlap.csv, physics/controls_dst50_nonoverlap.csv, physics/forecast_features.csv.gz + 小时表
+PASS 预测 9×3×17482 行 UTC 及三时效标签，环电流回退 421 行
+  ← data/selected_stations.json, model/final_test/metadata.json, model/final_test/predictions_test.csv.gz + 小时表
+PASS 误差 种子分数均值/集成分数 persistence 8.09105/8.09105, obrien_mcpherron_2000 7.31418/7.31418, ridge_dst_sw 6.72645/6.72645, mlp_dst_sw 6.78111/6.75640, nograph_station_gru 6.62862/6.58084, gnn_identity 6.68754/6.63821, gnn_static_geo 6.62188/6.58207, gnn_dynamic_perm 6.65903/6.61194, gnn_dynamic_obs 6.65564/6.61178，最大绝对偏差 RMSE/MAE/r 3.1e-05/2.6e-05/6e-10
+  ← model/final_test/metrics_by_year_2023_2024.csv, model/final_test/metrics_ex_may2024.csv, model/final_test/metrics_per_seed.csv, model/final_test/metrics_summary.csv, model/recheck/ensemble_metrics.csv + 预测
+PASS 极值 按目标小时筛选，实测动态图集成 1/2/3h 最低值差/同步差 nT -6.192/-6.192, +2.433/+94.303, +20.251/+133.773
+  ← model/final_test/may2024_underestimation.csv, model/recheck/may2024_ensemble_minima.csv + 预测
+PASS 配对区间 56 个配对区间，集成三时效均值差(nT) 动态 −nograph_station_gru +0.030944 [-0.014369,+0.077348], −gnn_identity -0.026435 [-0.059588,+0.003675], −gnn_static_geo +0.029709 [+0.006146,+0.057779], −gnn_dynamic_perm -0.000157 [-0.028002,+0.030832]
+  ← model/final_test/bootstrap_paired_ci.csv + 预测
+PASS 解释 49 事件 × 2 时次，读出权重最高站遮蔽变化相对全站均值 +0.728609 nT
+  ← model/interpretation/event_pre12h_group_attention.csv, model/interpretation/interpretation_summary.json, model/interpretation/occlusion_per_timestamp.csv, model/interpretation/region_enrichment_summary.csv, physics/controls_dst50_nonoverlap.csv + 预测
+  WARN 冷却汇总 8 行零报警却写 FAR=0，应按未定义处理。
+PASS 报警 冷却72组及24h合并36组，动态图集成 -50 资格15070 触发47 发报39 中33 漏17 虚6 起点提前0h 24, -100 资格16864 触发13 发报12 中10 漏7 虚2 起点提前0h 10
+  ← model/final_test/warning_at_risk_3h_cooldown_ledger.csv, model/final_test/warning_at_risk_3h_cooldown_summary.csv, model/final_test/warning_audit_frozen_24h_summary.csv + 预测及小时表
+SKIP QC增强（未提供 --qc）
+本次已执行的检查均通过。 未训练。

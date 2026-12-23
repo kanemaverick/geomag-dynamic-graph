@@ -1,0 +1,38 @@
+{
+  "frozen_design_tag": "frozen-design-v1",
+  "frozen_commit": "0f27041",
+  "num_params": 91387,
+  "seed": 42,
+  "n_train": 87610,
+  "n_val": 8698,
+  "original_hourly_npz": {
+    "sha256": "448a6209b5d61e772548abbdf796d4522139c316475aeb483bcefb800f8efd6c",
+    "best_epoch": 8,
+    "val_rmse_h1": 3.0528,
+    "val_rmse_h2": 5.1151,
+    "val_rmse_h3": 6.6964,
+    "val_rmse_mean3": 4.954777
+  },
+  "qc_hourly_npz": {
+    "sha256": "495486a4c548f1b5881b793fb3b936ff25e82c915d1c1ddd1bb22d6417e23c89",
+    "qc_diff_note": "Masks 19,911 station-hours of MOS baseline-step period; train-only standardization freshly refit; zero retuning.",
+    "best_epoch": 7,
+    "val_rmse_h1": 3.046238,
+    "val_rmse_h2": 5.128889,
+    "val_rmse_h3": 6.738173,
+    "val_rmse_mean3": 4.971100,
+    "val_swap_graph_sensitivity": {
+      "dynamic_perm_delta_rmse": 0.005467,
+      "dynamic_perm_max_abs_diff_nT": 9.380608,
+      "static_geo_delta_rmse": 0.003516,
+      "identity_delta_rmse": -0.003857,
+      "identity_max_abs_diff_nT": 9.362450
+    }
+  },
+  "delta_qc_minus_original": {
+    "val_rmse_h1": -0.006562,
+    "val_rmse_h2": 0.013789,
+    "val_rmse_h3": 0.041773,
+    "val_rmse_mean3": 0.016323
+  }
+}

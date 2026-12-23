@@ -1,0 +1,53 @@
+{
+  "terminology_note": "Station-level readout attention weights extracted from NonlinearMaskedReadout (AttentionPool) softmax over valid stations; NOT GAT edge weights and NOT physical causality.",
+  "seeds_averaged_first": [
+    42,
+    123,
+    456
+  ],
+  "checkpoint_verification": {
+    "42": {
+      "reproduced_test_rmse_mean3": 6.671426296234131,
+      "main_test_rmse_mean3": 6.671426296234131,
+      "abs_diff_nT": 0.0
+    },
+    "123": {
+      "reproduced_test_rmse_mean3": 6.65863561630249,
+      "main_test_rmse_mean3": 6.65863561630249,
+      "abs_diff_nT": 0.0
+    },
+    "456": {
+      "reproduced_test_rmse_mean3": 6.636826038360596,
+      "main_test_rmse_mean3": 6.636826038360596,
+      "abs_diff_nT": 0.0
+    }
+  },
+  "n_paired_events": 49,
+  "leads_aggregated_h": [
+    1,
+    2
+  ],
+  "occlusion_summary": {
+    "n_events": 49,
+    "top1_shift_mean_nT": 0.8605127297531889,
+    "all_valid_mean_shift_nT": 0.13190378831243332,
+    "bottom1_shift_mean_nT": 0.039611667238427704,
+    "paired_top1_minus_all_mean_nT": 0.7286089376584456,
+    "paired_top1_minus_all_ci95": [
+      0.5916428356001401,
+      0.8731555249777204
+    ],
+    "paired_top1_minus_all_wilcoxon_p": 1.0658141036401503e-14,
+    "per_event_spearman_rho_mean": 0.5485963996628029,
+    "per_event_spearman_rho_median": 0.552925481227368,
+    "pooled_station_hour_spearman_rho": 0.49672925522901573,
+    "pooled_station_hour_spearman_p": 1.9110861596285757e-293,
+    "pooled_station_hour_pearson_r": 0.4886494665451181,
+    "pooled_station_hour_pearson_p": 1.2296993049381459e-282,
+    "n_pooled_station_hours": 4733
+  },
+  "saved_figures": [
+    "fig_readout_attention_polar_and_occlusion.pdf",
+    "fig_readout_attention_polar_and_occlusion.png"
+  ]
+}

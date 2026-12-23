@@ -1,0 +1,7 @@
+2026-12-22T18:21:10Z
+Tested from the evidence scripts against the 99 cached GET responses in a fresh work directory.
+PASS optional train-only reference reproduced
+PASS 99 public response receipts validated again
+PASS archive byte-for-byte equal including container metadata and 12 array hashes
+PASS all 14 regenerated audit files and verification output byte-for-byte equal
+PASS relative document links and public package screening

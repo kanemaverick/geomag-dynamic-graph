@@ -1,0 +1,264 @@
+{
+  "file_array_hash_method": "C-order ndarray.tobytes(), SHA256. Values = dtype, shape, exact digest, optional NaN-replaced digest.",
+  "remote_qc_file": "495486a4c548f1b5881b793fb3b936ff25e82c915d1c1ddd1bb22d6417e23c89",
+  "local_qc_file": "38f557e8b96798c68cb6e76bd4c40f37dd16cde8a8b5b44164f3eef08916c9df",
+  "controls_file": "becfd135fead30a06468764e4adb87674be8edf8debbc5f19fed37ef5e5f4282",
+  "snapshot_at_handoff": {
+    "remote": {
+      "arrays": {
+        "time": [
+          "datetime64[h]",
+          [
+            113976
+          ],
+          "a11269c4b2043ea1477c705848e7e63983d9700439960b003f68c3fe2fad1a56",
+          null
+        ],
+        "codes": [
+          "<U3",
+          [
+            68
+          ],
+          "af083973e228c484f5e34c5517bb9b210a2e172c3043eaef46949bb0b943e291",
+          null
+        ],
+        "lat": [
+          "float64",
+          [
+            68
+          ],
+          "0b14c7b0077719c94b3c24f945933008084911fcbdfb1b58c7e7bd56182642a0",
+          "0b14c7b0077719c94b3c24f945933008084911fcbdfb1b58c7e7bd56182642a0"
+        ],
+        "lon": [
+          "float64",
+          [
+            68
+          ],
+          "9db077ae7298748c8226e1e026ef6b8824dd2421dc95bc88557bef755b95f079",
+          "9db077ae7298748c8226e1e026ef6b8824dd2421dc95bc88557bef755b95f079"
+        ],
+        "mlat": [
+          "float64",
+          [
+            68
+          ],
+          "7718cb6988824c536570ff7e58a107cf53bb4d44c94ceb18165f1cefb591df9e",
+          "7718cb6988824c536570ff7e58a107cf53bb4d44c94ceb18165f1cefb591df9e"
+        ],
+        "mlon": [
+          "float64",
+          [
+            68
+          ],
+          "5eafde5aacb6a2e78aab7cdb645891a055758235ecad369616f1d9343ecb3a5d",
+          "5eafde5aacb6a2e78aab7cdb645891a055758235ecad369616f1d9343ecb3a5d"
+        ],
+        "B": [
+          "float64",
+          [
+            113976,
+            68,
+            3
+          ],
+          "064fb493a66a64f7c072248ca241f22120285a8ed83e792a3e8b58b460b394e2",
+          "4e7db26f383131951002bb5303d19cd1fb2a298fd23edaa6a8db36f7c9c53c6a"
+        ],
+        "dst": [
+          "float64",
+          [
+            113976
+          ],
+          "2787bc27e74633d4eed94063f8d4ccb8dbd2d6cdfac927dc356a733acd7e0e56",
+          "2787bc27e74633d4eed94063f8d4ccb8dbd2d6cdfac927dc356a733acd7e0e56"
+        ],
+        "bz": [
+          "float64",
+          [
+            113976
+          ],
+          "95772d986574e1c450fda17c5662039a1208969d280376e4e8d5b03e7c980e3f",
+          "a4f5ca98babaf577853908b79dc16cfaae2702166b8fa0a6e71e8f2ad95a13d2"
+        ],
+        "speed": [
+          "float64",
+          [
+            113976
+          ],
+          "c514b97bb30a5e21b10fc4b52e711af11e29a7426ceacbf53eef6c967a9b4261",
+          "1066ee9b4201f185578bddde082b73671a23cb935fbba781d365a8bd87779344"
+        ],
+        "density": [
+          "float64",
+          [
+            113976
+          ],
+          "f70b1cae8ca6f07ff662acd1a7ef5e3cefcf0f7399dfc9041cfb306e69c37639",
+          "83a437b62555c621abaa571f6d164b1129046ccb558a87872c403f59cd4effe2"
+        ],
+        "pressure": [
+          "float64",
+          [
+            113976
+          ],
+          "005129563f2e84835cdb24e7b3dec8a8c809fe5467a71034645bfa8fb635690e",
+          "c5b1e3493c731c3304bd675213d89c2e61b629e1e9c92e8a57081472117063c5"
+        ]
+      },
+      "sources": {
+        "scripts/export_evidence.py": "58e594a4450972b2690134ce05391f31b16af46e9753713031e3b672dd2e6392",
+        "scripts/run_ablation.py": "a464d69786f31eb4cb8d87da366cc2385a59eb824638a9f0860acb4d994ae7e8",
+        "scripts/run_guard.py": "d9ea9f9beb88f418cd93470b8e8905918543affe9de12a7b698811b793f9be9d",
+        "scripts/run_interpretation.py": "57793333f0d928244af318d09717cd769c693ce8c8abaf501856d98b8003780a",
+        "scripts/run_verify.py": "e848077347b75a53d5599d241e7d7303f4e54d20b555e12a9a487610791bd3b8",
+        "scripts/run_warning_audit.py": "e611096d8c82bd9e62c34031470a7fb3a956d88211239d35f69cf8509f906f70",
+        "src/__init__.py": "a5582be20d8e29be7ce5794e9894f01520d6d0b7fa15f0efe445c6fa7df4b276",
+        "src/config.py": "3b297cea9fb90fb3dd153e1b35c9d25a8eb2600439e1ee63da4b32cc9d315769",
+        "src/dataset.py": "331486ecdbd8ff31ac6fb73736ef3b0b1a53c90e3f56f72bc04c4835b579adb5",
+        "src/evaluate.py": "4598687c79a6e446a7ea5acecd91c48a0c0844ec4ee892cabe6c957c9c526432",
+        "src/models.py": "4283219129813e0d7ffe5eab5173be369a980ec3c49e94bc568a3c0094168a6f",
+        "src/plotting.py": "e8697ef95e1f61aa96bbce996464d7af58e787eb7a2a4c58d2e40774c1c765b4",
+        "src/train.py": "1ff31646dfbe8ceab25341b6d5321584f9b06896a215d80448ab58c1577bf6ec"
+      },
+      "numpy": "1.26.3"
+    },
+    "local": {
+      "arrays": {
+        "time": [
+          "datetime64[h]",
+          [
+            113976
+          ],
+          "a11269c4b2043ea1477c705848e7e63983d9700439960b003f68c3fe2fad1a56",
+          null
+        ],
+        "codes": [
+          "<U3",
+          [
+            68
+          ],
+          "af083973e228c484f5e34c5517bb9b210a2e172c3043eaef46949bb0b943e291",
+          null
+        ],
+        "lat": [
+          "float64",
+          [
+            68
+          ],
+          "0b14c7b0077719c94b3c24f945933008084911fcbdfb1b58c7e7bd56182642a0",
+          "0b14c7b0077719c94b3c24f945933008084911fcbdfb1b58c7e7bd56182642a0"
+        ],
+        "lon": [
+          "float64",
+          [
+            68
+          ],
+          "9db077ae7298748c8226e1e026ef6b8824dd2421dc95bc88557bef755b95f079",
+          "9db077ae7298748c8226e1e026ef6b8824dd2421dc95bc88557bef755b95f079"
+        ],
+        "mlat": [
+          "float64",
+          [
+            68
+          ],
+          "7718cb6988824c536570ff7e58a107cf53bb4d44c94ceb18165f1cefb591df9e",
+          "7718cb6988824c536570ff7e58a107cf53bb4d44c94ceb18165f1cefb591df9e"
+        ],
+        "mlon": [
+          "float64",
+          [
+            68
+          ],
+          "5eafde5aacb6a2e78aab7cdb645891a055758235ecad369616f1d9343ecb3a5d",
+          "5eafde5aacb6a2e78aab7cdb645891a055758235ecad369616f1d9343ecb3a5d"
+        ],
+        "B": [
+          "float64",
+          [
+            113976,
+            68,
+            3
+          ],
+          "064fb493a66a64f7c072248ca241f22120285a8ed83e792a3e8b58b460b394e2",
+          "4e7db26f383131951002bb5303d19cd1fb2a298fd23edaa6a8db36f7c9c53c6a"
+        ],
+        "dst": [
+          "float64",
+          [
+            113976
+          ],
+          "2787bc27e74633d4eed94063f8d4ccb8dbd2d6cdfac927dc356a733acd7e0e56",
+          "2787bc27e74633d4eed94063f8d4ccb8dbd2d6cdfac927dc356a733acd7e0e56"
+        ],
+        "bz": [
+          "float64",
+          [
+            113976
+          ],
+          "95772d986574e1c450fda17c5662039a1208969d280376e4e8d5b03e7c980e3f",
+          "a4f5ca98babaf577853908b79dc16cfaae2702166b8fa0a6e71e8f2ad95a13d2"
+        ],
+        "speed": [
+          "float64",
+          [
+            113976
+          ],
+          "c514b97bb30a5e21b10fc4b52e711af11e29a7426ceacbf53eef6c967a9b4261",
+          "1066ee9b4201f185578bddde082b73671a23cb935fbba781d365a8bd87779344"
+        ],
+        "density": [
+          "float64",
+          [
+            113976
+          ],
+          "f70b1cae8ca6f07ff662acd1a7ef5e3cefcf0f7399dfc9041cfb306e69c37639",
+          "83a437b62555c621abaa571f6d164b1129046ccb558a87872c403f59cd4effe2"
+        ],
+        "pressure": [
+          "float64",
+          [
+            113976
+          ],
+          "005129563f2e84835cdb24e7b3dec8a8c809fe5467a71034645bfa8fb635690e",
+          "c5b1e3493c731c3304bd675213d89c2e61b629e1e9c92e8a57081472117063c5"
+        ]
+      },
+      "sources": {
+        "scripts/export_evidence.py": "eccc653d9360ed3dd64e2e5aa8e61dec5b134c8988dee3231ecc03c6fd81de62",
+        "scripts/run_ablation.py": "a464d69786f31eb4cb8d87da366cc2385a59eb824638a9f0860acb4d994ae7e8",
+        "scripts/run_guard.py": "d9ea9f9beb88f418cd93470b8e8905918543affe9de12a7b698811b793f9be9d",
+        "scripts/run_interpretation.py": "57793333f0d928244af318d09717cd769c693ce8c8abaf501856d98b8003780a",
+        "scripts/run_verify.py": "e848077347b75a53d5599d241e7d7303f4e54d20b555e12a9a487610791bd3b8",
+        "scripts/run_warning_audit.py": "e611096d8c82bd9e62c34031470a7fb3a956d88211239d35f69cf8509f906f70",
+        "src/__init__.py": "a5582be20d8e29be7ce5794e9894f01520d6d0b7fa15f0efe445c6fa7df4b276",
+        "src/config.py": "3b297cea9fb90fb3dd153e1b35c9d25a8eb2600439e1ee63da4b32cc9d315769",
+        "src/dataset.py": "331486ecdbd8ff31ac6fb73736ef3b0b1a53c90e3f56f72bc04c4835b579adb5",
+        "src/evaluate.py": "4598687c79a6e446a7ea5acecd91c48a0c0844ec4ee892cabe6c957c9c526432",
+        "src/models.py": "4283219129813e0d7ffe5eab5173be369a980ec3c49e94bc568a3c0094168a6f",
+        "src/plotting.py": "e8697ef95e1f61aa96bbce996464d7af58e787eb7a2a4c58d2e40774c1c765b4",
+        "src/train.py": "1ff31646dfbe8ceab25341b6d5321584f9b06896a215d80448ab58c1577bf6ec"
+      },
+      "numpy": "2.5.5"
+    }
+  },
+  "all_12_arrays_identical": true,
+  "replayed_sources_match_git": {
+    "b43b747": "b43b747d0d768b2f265924b031489e8a8abc96c6",
+    "69bbc9e": "69bbc9e71c55d3d8c0f722dfec7aeffb7ba34582",
+    "f06978b": "f06978b44238177a3c8bf30969b73a4069d98ca0",
+    "a062590": "a062590d75da3654b499bc1f6661857f36ca6f68",
+    "78ef7b3": "78ef7b390bbe835b2a48bdfabce11bdc72d61a5c",
+    "d2c1587": "d2c158728a551cd6f22fe7bbb8f79e9a5981a53c",
+    "0e57781": "0e57781f6825e804252d7a5c95aec225fb90db85"
+  },
+  "freeze": "0f27041abf483b8c10539a7a6aad69876b90eab4",
+  "delivery": "b5918cec2479eaeb975bb42d54f1ecd7f3b19488",
+  "superseded_figures": {
+    "fig4_autoresearch_trajectory.png": "a9120f80c48cb804d5e745befe259e47f72b9dc130a726f479f7afe49d4dce7c",
+    "fig4_autoresearch_trajectory.pdf": "656f21c57dc61eaef57f2dc69922e396163b6b2a4ea5e44e9b625f7382c5fa3f",
+    "fig2_may2024_storm.png": "1619f8b7f1c6cda2706dc0a80815a41da51f657d4de9ee0f42b99aed1ffcb3ac",
+    "fig2_may2024_storm.pdf": "ad82beda1cf0cb7143cf19f86d8bd89125c4a1181e2734b83c7287a6c0c2b4e6",
+    "fig_readout_attention_polar_and_occlusion.pdf": "9dde10629c8533ece101fea2859a56b0a74644236340e041e6c3f70ad57e0968",
+    "fig_readout_attention_polar_and_occlusion.png": "b53ff5183d000373cc45f1b58f24bb097e582430fd06262e72b69a52e81970b1"
+  }
+}

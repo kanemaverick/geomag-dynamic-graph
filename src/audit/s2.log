@@ -1,0 +1,5 @@
+PASS r_full pairs,positive,negative,HL,HL+,HL- 903 417 244 180 19 82
+PASS full positive edges max_abs_dr 3.33e-16
+PASS r_drop_last pairs,positive,negative,HL,HL+,HL- 903 111 8 180 18 0
+Sources physics/snapshot_{nodes,edges}.csv, physics/station_influence/s1_s4_lrv_l1o_polarity.csv
+Recomputed from hourly_qc.npz at 2024-05-10 18:00:00+00:00

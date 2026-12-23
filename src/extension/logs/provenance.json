@@ -1,0 +1,11 @@
+{
+  "delivery": "91c7350182db0b3117629f3294801c7fd215f8d7",
+  "frozen_training_version": "4ed12dcdbbc4e2c3750cf1a4cabe9ef2b0a5563d",
+  "frozen_baseline": "0f27041abf483b8c10539a7a6aad69876b90eab4",
+  "primary_manifest": "a4e1481e5909fb974708e9321781936c7675250a2f9d5ed716d07bc09defc1ba",
+  "plan_sha256": "9c7a768f155bd322946dfccb5110a60c06be7f749e67ee06feb103c6d38d9f79",
+  "local_qc": "38f557e8b96798c68cb6e76bd4c40f37dd16cde8a8b5b44164f3eef08916c9df",
+  "local_ext": "a92c707479a2c5828e55dc85920d62753c9a8e0be840c0c47223376becda47c8",
+  "input_predictions": "4fc8e07a47663c18a8b1a7b82158b497aea0790996b07ebd22bc2f45b4d74879",
+  "received_zip": "909afa9908363a55d5dfc62dbb5fa397cef9a067eb5ee264c12a67a715f4f0f3"
+}

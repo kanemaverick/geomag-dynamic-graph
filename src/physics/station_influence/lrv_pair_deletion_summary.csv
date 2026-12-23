@@ -1,0 +1,3 @@
+control_type,station_deleted,n_pairs,n_pairs_orig_did_rho_hl_positive,mean_orig_did_rho_hl,mean_did_rho_hl_after_delete,median_abs_pair_change,max_abs_pair_change,pair_event_id_of_max_change,n_pairs_sign_flip,max_abs_pair_change_any_non_LRV_station,non_LRV_station_with_max_pair_change
+quiet,LRV,49,27,0.016809526276699387,0.013898725272744139,0.008220171641224263,0.05904117933723197,37,5,0.053305053458562235,FCC
+at_risk,LRV,49,22,-0.0009136155131011001,-0.005434743734423952,0.00976430976430976,0.06494341563786009,37,3,0.06644547325102883,MAW

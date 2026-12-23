@@ -1,0 +1,17 @@
+{
+  "min_global_stations": 23,
+  "zero_denominators_by_region": [
+    0,
+    43,
+    31
+  ],
+  "lag_station_instances": 8026040,
+  "mlt_estimated": 2801468,
+  "active_fallback": {
+    "dN": 8418,
+    "N": 32678
+  },
+  "main_pairs": 2035,
+  "nboot": 5000,
+  "seed": 20261223
+}

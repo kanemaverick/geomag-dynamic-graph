@@ -1,0 +1,76 @@
+# Selected successful CPU outputs in execution order. Host paths omitted.
+# Preliminary pinned endpoint checks were discontinued. All counts and SHA-256 below are for Best Available.
+# WDC annual transfer aborted once for 2004 after HTTP 200 and curl 56. Partial 11557852 bytes discarded. One new request.
+# The first metadata validator matched the suffix .html in licenseURL in a valid HAPI JSON response.
+# Updated check for actual HTML markup, verified HTTP 200 and status 1200.
+kyoto_2006.wdc 14051040 448d8af3861fc4a9d029935cf271581ce2b2e83509078fe5d53df584bf72fa76
+kyoto_2007.wdc 14051040 0afe4fd532529dd7201f46931ced6831fc56ee0eb3f79042ed088e5b3c4eab00
+kyoto_2008.wdc 14089536 3db16c3e3c09e4644e465b7b74e954b9283b9c630f5e1e83c426097e94f35d79
+kyoto_1997.wdc 14051040 81689de28190742289e51ef2f1f56e14655cd1101c2c858eb721be2390dde110
+kyoto_1998.wdc 14051040 b75912606ea5832c8c96ecc8217e44fa774c4a2d0525ccd2f7313af1723997a2
+kyoto_1999.wdc 14051040 8f437aea3c2f117879e0ed7ecbe07adcf7d37d0e4f6c18be69b7d21a392a9eab
+kyoto_2000.wdc 14089536 28fe859daea33bcb3a8bde7d5a0dcb8093f83b014ce9ffc44937f20bb6a79d3b
+kyoto_2001.wdc 14051040 39683e08c9ddffbe630ca03e07760be65a0f4ff74acbb183b89b2aab78660256
+kyoto_2002.wdc 14051040 4f6710792c9916aad1c05f0c3f3c84e71db5c6ae792dfdb4c26dbd167ce7b6bb
+kyoto_2003.wdc 14051040 3d9f4fa6bbecf203c87067bf0fcfc02304462a45bcf3ed2408d1e44e20d3bb86
+kyoto_2004.wdc 14089536 8b58c0fda00bb8f435eb740f1d6a2bcdc178e5ce6c4da9ddee8ab3ea1c399056
+kyoto_2005.wdc 14051040 a847742de44f7eafb42edd0d1a5881a047ad7a17f5bb0553a989fe9de8199a74
+hour_ae.info 1700 2bee6cae88cb1407181a45828741a5eaa9de188d2a68d6cb4c1886479de1fd3d
+min_ae.info 1732 004dde46cd6d39f4481c49cedc2d91dec1bbe97990b542dba11f40740b85ee50
+min_ae_final.info 1661 ad41f0d15b030ad0f50354578bd19c1f78340cf34b2556c45af02a6d12647ddd
+1997 {'period': '1997', 'index': 'AE', 'hours': 8760, 'omni_missing': 0, 'kyoto_hour_missing': 0, 'kyoto_minute_missing': 0, 'hours_lt60': 0, 'hours_empty': 0, 'compared': 8760, 'exact': 8760, 'unequal': 0, 'omni_minus_kyoto_p1': 0, 'omni_minus_kyoto_m1': 0, 'abs_gt_1': 0, 'max_abs_nT': 0.0, 'mae_nT': 0.0, 'mean_signed_nT': 0.0, 'rmse_nT': 0.0, 'recalc_missing_mismatch': 0, 'recalc_hour_diff': 0, 'half_ties': 150, 'half_ties_mismatched': 0, 'differs_from_even': 70, 'max_abs_vs_unrounded_nT': 0.5, 'abs_gt1_vs_unrounded': 0}
+1998 {'period': '1998', 'index': 'AE', 'hours': 8760, 'omni_missing': 0, 'kyoto_hour_missing': 0, 'kyoto_minute_missing': 0, 'hours_lt60': 0, 'hours_empty': 0, 'compared': 8760, 'exact': 8760, 'unequal': 0, 'omni_minus_kyoto_p1': 0, 'omni_minus_kyoto_m1': 0, 'abs_gt_1': 0, 'max_abs_nT': 0.0, 'mae_nT': 0.0, 'mean_signed_nT': 0.0, 'rmse_nT': 0.0, 'recalc_missing_mismatch': 0, 'recalc_hour_diff': 0, 'half_ties': 129, 'half_ties_mismatched': 0, 'differs_from_even': 74, 'max_abs_vs_unrounded_nT': 0.5, 'abs_gt1_vs_unrounded': 0}
+1999 {'period': '1999', 'index': 'AE', 'hours': 8760, 'omni_missing': 0, 'kyoto_hour_missing': 0, 'kyoto_minute_missing': 0, 'hours_lt60': 0, 'hours_empty': 0, 'compared': 8760, 'exact': 8760, 'unequal': 0, 'omni_minus_kyoto_p1': 0, 'omni_minus_kyoto_m1': 0, 'abs_gt_1': 0, 'max_abs_nT': 0.0, 'mae_nT': 0.0, 'mean_signed_nT': 0.0, 'rmse_nT': 0.0, 'recalc_missing_mismatch': 0, 'recalc_hour_diff': 0, 'half_ties': 153, 'half_ties_mismatched': 0, 'differs_from_even': 89, 'max_abs_vs_unrounded_nT': 0.5, 'abs_gt1_vs_unrounded': 0}
+2000 {'period': '2000', 'index': 'AE', 'hours': 8784, 'omni_missing': 0, 'kyoto_hour_missing': 0, 'kyoto_minute_missing': 0, 'hours_lt60': 0, 'hours_empty': 0, 'compared': 8784, 'exact': 8784, 'unequal': 0, 'omni_minus_kyoto_p1': 0, 'omni_minus_kyoto_m1': 0, 'abs_gt_1': 0, 'max_abs_nT': 0.0, 'mae_nT': 0.0, 'mean_signed_nT': 0.0, 'rmse_nT': 0.0, 'recalc_missing_mismatch': 0, 'recalc_hour_diff': 0, 'half_ties': 139, 'half_ties_mismatched': 0, 'differs_from_even': 81, 'max_abs_vs_unrounded_nT': 0.5, 'abs_gt1_vs_unrounded': 0}
+2001 {'period': '2001', 'index': 'AE', 'hours': 8760, 'omni_missing': 0, 'kyoto_hour_missing': 0, 'kyoto_minute_missing': 0, 'hours_lt60': 0, 'hours_empty': 0, 'compared': 8760, 'exact': 8760, 'unequal': 0, 'omni_minus_kyoto_p1': 0, 'omni_minus_kyoto_m1': 0, 'abs_gt_1': 0, 'max_abs_nT': 0.0, 'mae_nT': 0.0, 'mean_signed_nT': 0.0, 'rmse_nT': 0.0, 'recalc_missing_mismatch': 0, 'recalc_hour_diff': 0, 'half_ties': 162, 'half_ties_mismatched': 0, 'differs_from_even': 69, 'max_abs_vs_unrounded_nT': 0.5, 'abs_gt1_vs_unrounded': 0}
+2002 {'period': '2002', 'index': 'AE', 'hours': 8760, 'omni_missing': 0, 'kyoto_hour_missing': 0, 'kyoto_minute_missing': 0, 'hours_lt60': 0, 'hours_empty': 0, 'compared': 8760, 'exact': 8760, 'unequal': 0, 'omni_minus_kyoto_p1': 0, 'omni_minus_kyoto_m1': 0, 'abs_gt_1': 0, 'max_abs_nT': 0.0, 'mae_nT': 0.0, 'mean_signed_nT': 0.0, 'rmse_nT': 0.0, 'recalc_missing_mismatch': 0, 'recalc_hour_diff': 0, 'half_ties': 148, 'half_ties_mismatched': 0, 'differs_from_even': 72, 'max_abs_vs_unrounded_nT': 0.5, 'abs_gt1_vs_unrounded': 0}
+2003 {'period': '2003', 'index': 'AE', 'hours': 8760, 'omni_missing': 0, 'kyoto_hour_missing': 0, 'kyoto_minute_missing': 0, 'hours_lt60': 0, 'hours_empty': 0, 'compared': 8760, 'exact': 8760, 'unequal': 0, 'omni_minus_kyoto_p1': 0, 'omni_minus_kyoto_m1': 0, 'abs_gt_1': 0, 'max_abs_nT': 0.0, 'mae_nT': 0.0, 'mean_signed_nT': 0.0, 'rmse_nT': 0.0, 'recalc_missing_mismatch': 0, 'recalc_hour_diff': 0, 'half_ties': 127, 'half_ties_mismatched': 0, 'differs_from_even': 57, 'max_abs_vs_unrounded_nT': 0.5, 'abs_gt1_vs_unrounded': 0}
+2004 {'period': '2004', 'index': 'AE', 'hours': 8784, 'omni_missing': 0, 'kyoto_hour_missing': 0, 'kyoto_minute_missing': 0, 'hours_lt60': 0, 'hours_empty': 0, 'compared': 8784, 'exact': 8784, 'unequal': 0, 'omni_minus_kyoto_p1': 0, 'omni_minus_kyoto_m1': 0, 'abs_gt_1': 0, 'max_abs_nT': 0.0, 'mae_nT': 0.0, 'mean_signed_nT': 0.0, 'rmse_nT': 0.0, 'recalc_missing_mismatch': 0, 'recalc_hour_diff': 0, 'half_ties': 155, 'half_ties_mismatched': 0, 'differs_from_even': 83, 'max_abs_vs_unrounded_nT': 0.5, 'abs_gt1_vs_unrounded': 0}
+2005 {'period': '2005', 'index': 'AE', 'hours': 8760, 'omni_missing': 0, 'kyoto_hour_missing': 0, 'kyoto_minute_missing': 0, 'hours_lt60': 0, 'hours_empty': 0, 'compared': 8760, 'exact': 8760, 'unequal': 0, 'omni_minus_kyoto_p1': 0, 'omni_minus_kyoto_m1': 0, 'abs_gt_1': 0, 'max_abs_nT': 0.0, 'mae_nT': 0.0, 'mean_signed_nT': 0.0, 'rmse_nT': 0.0, 'recalc_missing_mismatch': 0, 'recalc_hour_diff': 0, 'half_ties': 132, 'half_ties_mismatched': 0, 'differs_from_even': 64, 'max_abs_vs_unrounded_nT': 0.5, 'abs_gt1_vs_unrounded': 0}
+2006 {'period': '2006', 'index': 'AE', 'hours': 8760, 'omni_missing': 0, 'kyoto_hour_missing': 0, 'kyoto_minute_missing': 0, 'hours_lt60': 0, 'hours_empty': 0, 'compared': 8760, 'exact': 8760, 'unequal': 0, 'omni_minus_kyoto_p1': 0, 'omni_minus_kyoto_m1': 0, 'abs_gt_1': 0, 'max_abs_nT': 0.0, 'mae_nT': 0.0, 'mean_signed_nT': 0.0, 'rmse_nT': 0.0, 'recalc_missing_mismatch': 0, 'recalc_hour_diff': 0, 'half_ties': 135, 'half_ties_mismatched': 0, 'differs_from_even': 77, 'max_abs_vs_unrounded_nT': 0.5, 'abs_gt1_vs_unrounded': 0}
+2007 {'period': '2007', 'index': 'AE', 'hours': 8760, 'omni_missing': 0, 'kyoto_hour_missing': 0, 'kyoto_minute_missing': 0, 'hours_lt60': 0, 'hours_empty': 0, 'compared': 8760, 'exact': 8760, 'unequal': 0, 'omni_minus_kyoto_p1': 0, 'omni_minus_kyoto_m1': 0, 'abs_gt_1': 0, 'max_abs_nT': 0.0, 'mae_nT': 0.0, 'mean_signed_nT': 0.0, 'rmse_nT': 0.0, 'recalc_missing_mismatch': 0, 'recalc_hour_diff': 0, 'half_ties': 146, 'half_ties_mismatched': 0, 'differs_from_even': 78, 'max_abs_vs_unrounded_nT': 0.5, 'abs_gt1_vs_unrounded': 0}
+2008 {'period': '2008', 'index': 'AE', 'hours': 8784, 'omni_missing': 0, 'kyoto_hour_missing': 0, 'kyoto_minute_missing': 0, 'hours_lt60': 0, 'hours_empty': 0, 'compared': 8784, 'exact': 8784, 'unequal': 0, 'omni_minus_kyoto_p1': 0, 'omni_minus_kyoto_m1': 0, 'abs_gt_1': 0, 'max_abs_nT': 0.0, 'mae_nT': 0.0, 'mean_signed_nT': 0.0, 'rmse_nT': 0.0, 'recalc_missing_mismatch': 0, 'recalc_hour_diff': 0, 'half_ties': 138, 'half_ties_mismatched': 0, 'differs_from_even': 66, 'max_abs_vs_unrounded_nT': 0.5, 'abs_gt1_vs_unrounded': 0}
+PASS: input hashes, time axes and frozen OMNI2 values verified. See comparison.csv for discrepancies.
+codes_2006.csv 13140000 ed11f4e9e25d7fabbe4dcdfa26b4284ca25e315eba710af9e00a8c056da83ef1
+2006 {'10': 525600}
+codes_2007.csv 13140000 3e97acf874b86b4cf24e414476690ca3e5c2ba469949999d0ed16bfb0545444d
+2007 {'10': 525600}
+codes_2008.csv 13176000 ea397fcb5621fd5f61f439e5e97256202a0516c4a690099641cb485798d04b38
+2008 {'10': 527040}
+codes_1997.csv 13140000 0b4012f287d32e85eb99df8328f96631a9e5edec10988221f1aa12e937f4718f
+1997 {'10': 525600}
+codes_1998.csv 13140000 d3369cf0d920b6e4c2eccd2505b7098cfcac8e86501ee3b1fe33977f8a9e65e9
+1998 {'10': 525600}
+codes_1999.csv 13140000 be9791b9ad695787be1ede14a9193ba76ed0f56d1401ca4fa61dbb8f65470bb9
+1999 {'10': 525600}
+codes_2000.csv 13176000 1e7093d3254218ec0fdff96a59f0d7dc7c40d094053e7c742a8fb5fd5493633c
+2000 {'10': 527040}
+codes_2001.csv 13140000 da702656913139b866e73c32e2ec5bb797628f25000c5c7b11c1028e9b037216
+2001 {'10': 525600}
+codes_2002.csv 13140000 fc2a388db69508a7aa1829c2e6ccee0f82a115de26f8142b998fec852c5d6091
+2002 {'10': 525600}
+codes_2003.csv 13140000 feca67d2d5e1e6b81148d8fa7efcb61199a1f88146ca5bc5d57eeb19b9713604
+2003 {'10': 525600}
+codes_2004.csv 13176000 2763d51d9eab11bfaac264edaf0d8d2b0859d15e12c8ccea9f4d8f436e20df93
+2004 {'10': 527040}
+codes_2005.csv 13140000 d760e8c5b704d977c64067e49bdee801548a53a55f6bf98edda07e4c97927d7e
+2005 {'10': 525600}
+Independent AE totals {'hours': 105192, 'complete_triplets': 105192, 'different_nasa_published': 0, 'different_nasa_reduced': 0, 'different_published_reduced': 0}
+test_labels (__main__.TestAudit.test_labels) ... ok
+test_metrics (__main__.TestAudit.test_metrics) ... ok
+test_shift (__main__.TestAudit.test_shift) ... ok
+test_signed_round (__main__.TestAudit.test_signed_round) ... ok
+test_version (__main__.TestAudit.test_version) ... ok
+test_wdc_missing (__main__.TestAudit.test_wdc_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.096s
+
+OK
+2006 {'hours': 26304, 'minutes': 1578240, 'minute_ae_differs_from_au_minus_al': 0, 'hourly_ae_differs_from_rounded_mean_of_minute_differences': 0, 'hourly_ae_differs_from_difference_of_hourly_values': 6538, 'hourly_delta_p1': 3206, 'hourly_delta_m1': 3332, 'hourly_abs_gt_1': 0}
+1997 {'hours': 105192, 'minutes': 6311520, 'minute_ae_differs_from_au_minus_al': 0, 'hourly_ae_differs_from_rounded_mean_of_minute_differences': 0, 'hourly_ae_differs_from_difference_of_hourly_values': 26112, 'hourly_delta_p1': 12696, 'hourly_delta_m1': 13416, 'hourly_abs_gt_1': 0}
+all_1997_2008 AE matched 105192 ties 1714 ties-to-even discrepancies 880 hourly AU-AL discrepancies 26112
+train_1997_2004 AE matched 70128 ties 1163 ties-to-even discrepancies 595 hourly AU-AL discrepancies 17437
+validation_2005 AE matched 8760 ties 132 ties-to-even discrepancies 64 hourly AU-AL discrepancies 2137
+test_2006_2008 AE matched 26304 ties 419 ties-to-even discrepancies 221 hourly AU-AL discrepancies 6538
+PASS 144 calendar months, 12 years, four periods, three indices and annual AE hashes.

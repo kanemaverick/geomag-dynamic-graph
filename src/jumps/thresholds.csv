@@ -1,0 +1,5 @@
+signal,train_hours,q,method,threshold,train_ge_count
+jump,80430,0.99,linear,0.05344809823261385,805
+density,80430,0.99,linear,0.2730173493877896,805
+residual_jump,80430,0.99,linear,0.028961823130450842,805
+amplitude,80430,0.99,linear,13.525638395736562,805

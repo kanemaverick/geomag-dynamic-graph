@@ -1,0 +1,15 @@
+{
+  "model": "gnn_dynamic_perm",
+  "seed": 42,
+  "num_params": 91387,
+  "best_epoch": 8,
+  "val_rmse_mean3": 4.9438323974609375,
+  "val_rmse_h": [
+    3.042660713195801,
+    5.101735591888428,
+    6.687101364135742
+  ],
+  "train_seconds": 90.36177489999682,
+  "sha256": "679f5d09b27b7f430b1b70f214bc39db333068f2624d1837835f472970f6783e",
+  "init_sha256": "7015110055b9dce2e0f7310c1be5fdaa82eba2249278e1b54f6b848ff5b27fce"
+}

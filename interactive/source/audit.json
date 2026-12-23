@@ -1,0 +1,41 @@
+{
+  "numpy": "2.0.2",
+  "source_sha256": {
+    "study/data/hourly_qc.npz": "38f557e8b96798c68cb6e76bd4c40f37dd16cde8a8b5b44164f3eef08916c9df",
+    "evidence/data/ne_110m_land.geojson": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9",
+    "review/plots/may_forecast.csv": "bbc23d69aedb0bd0bc4a663cf839d571903700fdc43daf800bac0a5254bed832",
+    "evidence/physics/hourly_topology_2020_2024.csv.gz": "08f92efc39d4a27bb8121174f6986487a9f59726225c66e1db9de967095cd3ef",
+    "evidence/physics/snapshot_summary.csv": "84d5f6356bffa1101f493e07f6cca2c563fcebdf3c506ad06a79fe939dc65824",
+    "evidence/physics/snapshot_nodes.csv": "53980cee4cea6c0f37bd4e24c592a542889dc14ec98ad03a9bd7f68c36c75fa4",
+    "evidence/physics/snapshot_edges.csv": "7d5744944b60d315eead17bc98484401c69e98a0a9350979602907772a91db9e"
+  },
+  "derived_sha256": "d7d8f95c3758c9f994c5124a5c45aa4a72a7933852080a4e2437f4e192cfe3ad",
+  "n_frames": 144,
+  "n_models": 9,
+  "n_metrics": 27,
+  "max_abs_error": 1.1102230246251565e-16,
+  "unique_sites": 43,
+  "edge_instances": 15706,
+  "snapshots": [
+    {
+      "snapshot": "S1",
+      "edges": 66,
+      "max_abs_r_error": 3.3306690738754696e-16
+    },
+    {
+      "snapshot": "S2",
+      "edges": 417,
+      "max_abs_r_error": 4.440892098500626e-16
+    },
+    {
+      "snapshot": "S3",
+      "edges": 218,
+      "max_abs_r_error": 3.3306690738754696e-16
+    },
+    {
+      "snapshot": "S4",
+      "edges": 133,
+      "max_abs_r_error": 4.440892098500626e-16
+    }
+  ]
+}

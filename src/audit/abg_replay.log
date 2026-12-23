@@ -1,0 +1,10 @@
+CPU only, threads 1, Python 3.12.13 NumPy 2.5.5 pandas 3.1.2 torch 2.6.0
+ABG XYZ complete 2023, 2024 8759 0
+paired CPU windows 336
+paired CPU windows 3696
+paired CPU windows 7056
+paired CPU windows 10416
+paired CPU windows 13776
+paired CPU windows 17136
+paired CPU windows 17482
+PASS all paired forecasts and independent masks, elapsed 48.23 s

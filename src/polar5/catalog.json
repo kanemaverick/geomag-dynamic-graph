@@ -1,0 +1,34 @@
+{
+  "md5": "82f9fcf273a8d0300492ee3ee7dee848",
+  "sha256": "24c3ad808d8f5b8d5c8d85a449495bff98ab6bffb5e5190b8c64f3a82a7e7bea",
+  "n_rows": 235122,
+  "star_rows": 5,
+  "time_reversals": 1,
+  "duplicate_times": 2,
+  "star_intervals": [
+    [
+      "2022-07-06T23:51Z",
+      "2022-07-07T00:15Z"
+    ],
+    [
+      "2022-07-07T00:15Z",
+      "2022-07-07T00:36Z"
+    ],
+    [
+      "2022-07-07T00:36Z",
+      "2022-07-07T12:30Z"
+    ]
+  ],
+  "unknown_after_last_phase_start": "2022-12-31T21:52Z",
+  "star_intervals_in_period": 0,
+  "min_control_separation_min": 180,
+  "matched": 2035,
+  "median_control_distance_days": 2.0,
+  "first_70_slot_offsets_min": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

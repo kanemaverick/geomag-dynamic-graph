@@ -1,0 +1,45 @@
+{
+  "verified_utc": "2026-12-22T18:46:25.831396+00:00",
+  "sha256": "46fbc3b51ab1cbc9cc5d6f6f5ae796013cebc3772f41ee08f85d9d21d9ecb26c",
+  "bytes": 345951998,
+  "hourly_sha256": "630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2",
+  "first_utc": "2006-01-01T00:00",
+  "last_utc": "2008-12-31T23:55",
+  "time_reference": "UTC 5-minute interval start (BAS label minus 2 min)",
+  "arrays": {
+    "time": {
+      "dtype": "datetime64[m]",
+      "shape": [
+        315648
+      ]
+    },
+    "N": {
+      "dtype": "float64",
+      "shape": [
+        315648,
+        68
+      ]
+    },
+    "mlt": {
+      "dtype": "float64",
+      "shape": [
+        315648,
+        68
+      ]
+    },
+    "code": {
+      "dtype": "<U3",
+      "shape": [
+        68
+      ]
+    }
+  },
+  "N": "nT, -theta, QD bin equivalent",
+  "mlt": "hours, QD bin centroid longitude / 15",
+  "station_hours_tested": 1788672,
+  "exact_counts_and_masks": true,
+  "valid_slots": 13975036,
+  "included_below_hour_threshold": 321651,
+  "max_hourly_N_error_nT": 0.0,
+  "max_hourly_mlt_error_h": 8.696694842465857e-15
+}

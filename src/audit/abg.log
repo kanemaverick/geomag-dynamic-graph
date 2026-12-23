@@ -1,0 +1,9 @@
+PASS QC fingerprint, UTC labels, targets, extension nodes, inactive controls: 8779
+max |CPU-GPU| seed, ensemble nT 0.018795927734402085 0.005624342447921056
+PASS abg_summary.csv 3 rows
+2023 drop - CPU, nT 0.000202904 [-0.001358096, 0.001878296]
+2024 drop - CPU, nT 0.000000366 [0.000000000, 0.000001333]
+all drop - CPU, nT 0.000086236 [-0.000579082, 0.000852670]
+PASS abg_rmse.csv 48 rows
+PASS abg_boundary.csv 60 rows
+PASS abg_alerts.csv 3 rows

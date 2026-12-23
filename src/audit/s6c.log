@@ -1,0 +1,30 @@
+PASS s6c.csv 9
+PASS s6c_events.csv 50
+Sources jumps/events,alerts,thresholds; lead/lead_events,ledger,cooldown_hours; window/eligible
+model gnn_dynamic_obs
+threshold_nT -50
+protocol cooldown3
+events 50
+eligible_hours 15070
+jump_issued 128
+model_issued 39
+same_release_hour 7
+same_release_false 1
+jump_hits 11
+model_hits 33
+both 10
+jump_only 1
+model_only 23
+neither 16
+jump_earlier 4
+same_lead 6
+model_earlier 0
+delta_m2 0
+delta_m1 0
+delta_0 6
+delta_p1 4
+delta_p2 0
+mean_jump_minus_model_h 0.4
+jump_pre_start 6
+model_pre_start 9
+both_pre_start 3

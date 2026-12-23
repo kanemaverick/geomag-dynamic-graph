@@ -1,0 +1,27 @@
+{
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "anchors_utc": [
+    "2023-01-01T00:00:00Z",
+    "2023-01-03T11:00:00Z",
+    "2024-12-31T20:00:00Z"
+  ],
+  "history_fields": [
+    "time_start_utc",
+    "dst_t"
+  ],
+  "history_start_utc": "2023-01-02T12:00:00Z",
+  "history_last_utc": "2023-01-03T10:00:00Z",
+  "block_hours": 168,
+  "blocks": 105,
+  "draws": 5000,
+  "seed": 20261223,
+  "draws_le_int64_sha256": "2ed90a4a86034e7dd683cfe8db7ebfa5926044b9e24ac9dd3061f9da9067b2fd",
+  "source_sha256": {
+    "model/final_test/predictions_test.csv.gz": "4fc8e07a47663c18a8b1a7b82158b497aea0790996b07ebd22bc2f45b4d74879",
+    "model/final_test/warning_at_risk_3h_cooldown_summary.csv": "7f59e840825fd08a575b717d39cfd0cba5170f17e95d3695039d02bdd7b78bd2",
+    "model/final_test/warning_at_risk_3h_cooldown_ledger.csv": "0c034e9a74f5b4b2cffe9135d4975946bd5011fa54b8c52339c0359ad54fa556",
+    "model/recheck/ensemble_metrics.csv": "8c29e8f9c057fa37bebd7e5ed1c4337e067b5d8e7a34fd555f5193bbb4ddb117",
+    "risk/predictions_test_2023_2024.csv.gz": "a25e4871e04a186de74a26035b91d3d381ee597996e5dcd6711bb07a54eb62e0"
+  }
+}

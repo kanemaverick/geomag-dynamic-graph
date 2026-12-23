@@ -1,0 +1,15 @@
+{
+  "model": "mlp_dst_sw",
+  "seed": 456,
+  "num_params": 38346,
+  "best_epoch": 19,
+  "val_rmse_mean3": 5.06663179397583,
+  "val_rmse_h": [
+    3.1346700191497803,
+    5.247496128082275,
+    6.817729473114014
+  ],
+  "train_seconds": 41.814553900039755,
+  "sha256": "eebf46b13245702249845573421184a585c79bbf35a2570026c16700ad127c48",
+  "init_sha256": "5105ed45ae5351f4116258fe7ca4b7ec736c5af51ec44e8ecedd08da0de453a3"
+}

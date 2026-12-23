@@ -1,0 +1,351 @@
+{
+  "freeze_utc": "2026-12-22T17:47:21.421991+00:00",
+  "freeze_bj": "2026-12-23T01:47:21.422001+08:00",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.12.1+cpu",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3"
+  },
+  "threads": 2,
+  "peak_or_final_rss_mb": 1007.48,
+  "data_source": "<WORKDIR>/data",
+  "expected_main_zip_sha256": "65fc95aa01d666a5de29459c2112d1d1f2c0d81a1f19d6cdaecd32981a7ac364",
+  "event_times_csv_sha256": "58deb31c14c0d8a73d1cc7f88ca7801c871e56b5a33ab1fd56a9707b4690e763",
+  "seeds": [
+    42,
+    1024,
+    2026
+  ],
+  "hyperparameters": {
+    "lookback_diffs": 15,
+    "horizons": [
+      5,
+      10,
+      15
+    ],
+    "max_nodes": 84,
+    "node_conv_dim": 16,
+    "hidden_dim": 24,
+    "num_mp_layers": 2,
+    "dropout": 0.15,
+    "batch_size": 32,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "max_epochs": 150,
+    "patience": 25,
+    "knn_k": 6,
+    "dyn_min_common": 12,
+    "dyn_r_thresh": 0.7
+  },
+  "split_window_counts": {
+    "train": 528,
+    "val": 241,
+    "test": 335
+  },
+  "station_count_stats": {
+    "train": {
+      "min": 61,
+      "median": 72.0,
+      "mean": 70.32765151515152,
+      "max": 84
+    },
+    "val": {
+      "min": 51,
+      "median": 66.0,
+      "mean": 65.0954356846473,
+      "max": 70
+    },
+    "test": {
+      "min": 59,
+      "median": 63.0,
+      "mean": 62.32537313432836,
+      "max": 65
+    },
+    "all": {
+      "min": 51,
+      "median": 66.0,
+      "mean": 66.7572463768116,
+      "max": 84
+    }
+  },
+  "graph_density_stats": {
+    "n_edges_dynamic": {
+      "edges_min": 48,
+      "edges_median": 180.5,
+      "edges_mean": 217.606884057971,
+      "edges_max": 1033,
+      "avg_deg_min": 1.3333333333333333,
+      "avg_deg_median": 5.376024590163935,
+      "avg_deg_mean": 6.497949039387713,
+      "avg_deg_max": 27.546666666666667
+    },
+    "n_edges_magknn": {
+      "edges_min": 193,
+      "edges_median": 252.0,
+      "edges_mean": 255.9701086956522,
+      "edges_max": 324,
+      "avg_deg_min": 7.4603174603174605,
+      "avg_deg_median": 7.6716417910447765,
+      "avg_deg_mean": 7.664696427141297,
+      "avg_deg_max": 7.885714285714286
+    }
+  },
+  "scaler_train_only": {
+    "node_diff_mean": [
+      0.31409880714023375,
+      0.0369216267217882,
+      -0.1332140653473501
+    ],
+    "node_diff_std": [
+      15.364859626338575,
+      11.636289945833825,
+      10.304246837276848
+    ],
+    "mlat_mean": 68.59406323216547,
+    "mlat_std": 5.704131520360559,
+    "global_median": [
+      -4.0,
+      3.4,
+      388.2,
+      1.9,
+      6.3
+    ],
+    "global_level_mean": [
+      -7.3731060606060606,
+      4.765193181818192,
+      412.4392171717212,
+      2.542117424242392,
+      7.015578282828495
+    ],
+    "global_level_std": [
+      21.106070718171946,
+      4.375558390115173,
+      88.03496893248021,
+      2.195583784646671,
+      3.9173813169974103
+    ],
+    "global_diff_mean": [
+      0.6539141414141414,
+      0.06255758221275463,
+      0.6593589104799871,
+      0.06522338481979736,
+      0.16550739079887064
+    ],
+    "global_diff_std": [
+      2.3033895385639136,
+      1.1321244692990167,
+      18.69448744082604,
+      1.10244616543139,
+      1.846923402480185
+    ],
+    "magknn_theta0": 0.07802150513521904
+  },
+  "gnn_param_counts": {
+    "gnn_identity": 11244,
+    "gnn_magknn": 11244,
+    "gnn_shuffled": 11244,
+    "gnn_dynamic": 11244
+  },
+  "graph_effect_checks_val": [
+    {
+      "seed": 42,
+      "max_abs_diff_dyn_vs_id": 1.8933753967285156,
+      "rms_diff_dyn_vs_id": 0.2486299583770169,
+      "max_abs_diff_dyn_vs_shuf": 2.0477428436279297,
+      "rms_diff_dyn_vs_shuf": 0.3210180367248244,
+      "max_abs_diff_dyn_vs_knn": 1.138376235961914
+    },
+    {
+      "seed": 1024,
+      "max_abs_diff_dyn_vs_id": 1.2007369995117188,
+      "rms_diff_dyn_vs_id": 0.2259533733821601,
+      "max_abs_diff_dyn_vs_shuf": 2.1730127334594727,
+      "rms_diff_dyn_vs_shuf": 0.5906419767611859,
+      "max_abs_diff_dyn_vs_knn": 0.9373741149902344
+    },
+    {
+      "seed": 2026,
+      "max_abs_diff_dyn_vs_id": 8.719127655029297,
+      "rms_diff_dyn_vs_id": 1.9487690823556258,
+      "max_abs_diff_dyn_vs_shuf": 11.543228149414062,
+      "rms_diff_dyn_vs_shuf": 2.1842016850087598,
+      "max_abs_diff_dyn_vs_knn": 10.21222972869873
+    }
+  ],
+  "training_log": [
+    {
+      "model": "persistence",
+      "seed": 0,
+      "n_params": 0,
+      "notes": "y_hat(t+h) = SYM-H(t)"
+    },
+    {
+      "model": "global_ridge",
+      "seed": 0,
+      "n_params": 678,
+      "best_alpha": 1000.0,
+      "best_val_mse": 166.4440756243826,
+      "val_mses": {
+        "0.1": 305.8795239927044,
+        "1.0": 262.5725697543037,
+        "10.0": 245.05482320684933,
+        "100.0": 184.82872847068612,
+        "1000.0": 166.4440756243826,
+        "10000.0": 176.9389565400811
+      }
+    },
+    {
+      "model": "global_mlp",
+      "seed": 42,
+      "n_params": 4755,
+      "epochs_run": 47,
+      "best_epoch": 22,
+      "best_val_mse": 131.18133544921875,
+      "best_val_rmse_overall": 11.453442078659966,
+      "train_seconds": 3.248
+    },
+    {
+      "model": "gnn_identity",
+      "seed": 42,
+      "n_params": 11244,
+      "epochs_run": 59,
+      "best_epoch": 34,
+      "best_val_mse": 125.4679183959961,
+      "best_val_rmse_overall": 11.20124628762336,
+      "train_seconds": 28.275
+    },
+    {
+      "model": "gnn_magknn",
+      "seed": 42,
+      "n_params": 11244,
+      "epochs_run": 54,
+      "best_epoch": 29,
+      "best_val_mse": 129.62242126464844,
+      "best_val_rmse_overall": 11.385184287689349,
+      "train_seconds": 25.687
+    },
+    {
+      "model": "gnn_shuffled",
+      "seed": 42,
+      "n_params": 11244,
+      "epochs_run": 82,
+      "best_epoch": 57,
+      "best_val_mse": 123.77709197998047,
+      "best_val_rmse_overall": 11.125515357949961,
+      "train_seconds": 38.822
+    },
+    {
+      "model": "gnn_dynamic",
+      "seed": 42,
+      "n_params": 11244,
+      "epochs_run": 44,
+      "best_epoch": 19,
+      "best_val_mse": 133.6149444580078,
+      "best_val_rmse_overall": 11.559193071231565,
+      "train_seconds": 20.353
+    },
+    {
+      "model": "global_mlp",
+      "seed": 1024,
+      "n_params": 4755,
+      "epochs_run": 50,
+      "best_epoch": 25,
+      "best_val_mse": 139.80984497070312,
+      "best_val_rmse_overall": 11.824121319180682,
+      "train_seconds": 3.681
+    },
+    {
+      "model": "gnn_identity",
+      "seed": 1024,
+      "n_params": 11244,
+      "epochs_run": 70,
+      "best_epoch": 45,
+      "best_val_mse": 115.3285140991211,
+      "best_val_rmse_overall": 10.739111420369987,
+      "train_seconds": 32.386
+    },
+    {
+      "model": "gnn_magknn",
+      "seed": 1024,
+      "n_params": 11244,
+      "epochs_run": 111,
+      "best_epoch": 86,
+      "best_val_mse": 109.49919891357422,
+      "best_val_rmse_overall": 10.46418649076813,
+      "train_seconds": 51.909
+    },
+    {
+      "model": "gnn_shuffled",
+      "seed": 1024,
+      "n_params": 11244,
+      "epochs_run": 69,
+      "best_epoch": 44,
+      "best_val_mse": 114.57234191894531,
+      "best_val_rmse_overall": 10.703847061638415,
+      "train_seconds": 32.908
+    },
+    {
+      "model": "gnn_dynamic",
+      "seed": 1024,
+      "n_params": 11244,
+      "epochs_run": 46,
+      "best_epoch": 21,
+      "best_val_mse": 119.93036651611328,
+      "best_val_rmse_overall": 10.951272369734637,
+      "train_seconds": 21.645
+    },
+    {
+      "model": "global_mlp",
+      "seed": 2026,
+      "n_params": 4755,
+      "epochs_run": 39,
+      "best_epoch": 14,
+      "best_val_mse": 140.13360595703125,
+      "best_val_rmse_overall": 11.837804101987464,
+      "train_seconds": 2.677
+    },
+    {
+      "model": "gnn_identity",
+      "seed": 2026,
+      "n_params": 11244,
+      "epochs_run": 50,
+      "best_epoch": 25,
+      "best_val_mse": 126.62115478515625,
+      "best_val_rmse_overall": 11.252606577373806,
+      "train_seconds": 23.346
+    },
+    {
+      "model": "gnn_magknn",
+      "seed": 2026,
+      "n_params": 11244,
+      "epochs_run": 50,
+      "best_epoch": 25,
+      "best_val_mse": 117.53890228271484,
+      "best_val_rmse_overall": 10.841535974331075,
+      "train_seconds": 23.659
+    },
+    {
+      "model": "gnn_shuffled",
+      "seed": 2026,
+      "n_params": 11244,
+      "epochs_run": 50,
+      "best_epoch": 25,
+      "best_val_mse": 117.27406311035156,
+      "best_val_rmse_overall": 10.829314988047562,
+      "train_seconds": 23.376
+    },
+    {
+      "model": "gnn_dynamic",
+      "seed": 2026,
+      "n_params": 11244,
+      "epochs_run": 62,
+      "best_epoch": 37,
+      "best_val_mse": 115.2906265258789,
+      "best_val_rmse_overall": 10.737347276021154,
+      "train_seconds": 29.76
+    }
+  ],
+  "supermag_acknowledgment_clean": "For the ground magnetometer data we gratefully acknowledge: Intermagnet;\nUSGS;\nCARISMA;\nCANMOS, Geomagnetism Unit of the Geological Survey of Canada;\nThe S-RAMP Database;\nThe SPIDR database;\nAARI;\nThe MACCS program;\nGIMA;\nMEASURE, UCLA IGPP and Florida Institute of Technology;\nSAMBA;\n210 Chain;\nSAMNET;\nIMAGE;\nFinnish Meteorological Institute;\nSodankylä Geophysical Observatory;\nUiT the Arctic University of Norway, Tromsø Geophysical Observatory;\nGFZ German Research Centre For Geosciences;\nInstitute of Geophysics, Polish Academy of Sciences;\nPolar Geophysical Institute;\nGeological Survey of Sweden;\nSwedish Institute of Space Physics;\nAUTUMN;\nDTU Space;\nSouth Pole and McMurdo Magnetometer;\nICESTAR;\nRAPIDMAG;\nBritish Artarctic Survey;\nMcMac;\nBGS;\nPushkov Institute of Terrestrial Magnetism, Ionosphere and Radio Wave Propagation (IZMIRAN);\nMFGI;\nIGFPAS;\nUniversity of L’Aquila;\nBCMT;\nData obtained in cooperation with Geoscience Australia;\nAALPIP;\nSuperMAG;\nData obtained in cooperation with the Australian Bureau of Meteorology.\n\n********************************************************\n*              THESE ARE NOT FINAL DATA                *\n* DESPITE EXTENSIVE CLEANING NUMEROUS BUGS STILL EXIST *\n*        CHECK DATA QUALITY BEFORE PUBLICATION         *\n********************************************************"
+}

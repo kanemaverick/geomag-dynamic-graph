@@ -1,0 +1,19 @@
+[
+  {
+    "file": "ow_data.html",
+    "url": "https://omniweb.gsfc.nasa.gov/html/ow_data.html",
+    "http": 200,
+    "kind": "documentation",
+    "bytes": 76750,
+    "sha256": "af5d2ec29a8ca90d60572f34e6e5ad7951093beb8c313bb9bb4922b317da0d87",
+    "utc": "2026-12-22T18:09:13+00:00",
+    "last_modified": "",
+    "retries": ""
+  },
+  {
+    "file": "omni2.text",
+    "bytes": 18021,
+    "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2.text",
+    "sha256": "be4aca7bdf030a3eb6ed584fb6960913e3be909d5627b2a69fe93a4765962d7f"
+  }
+]

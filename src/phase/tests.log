@@ -1,0 +1,12 @@
+test_asymmetric_shift_and_zero_included (__main__.PhaseTest) ... ok
+test_exhaustive_independent_station_shifts (__main__.PhaseTest) ... ok
+test_in_phase_and_opposite (__main__.PhaseTest) ... ok
+test_masked_denominator_and_pair_direction (__main__.PhaseTest) ... ok
+test_partial_constant_and_nearly_constant_stations (__main__.PhaseTest) ... ok
+test_bootstrap_independent_draw_layout_and_sorted_percentiles (__main__.ReplayTest) ... ok
+test_rational_endpoint_and_pair_arithmetic (__main__.ReplayTest) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.097s
+
+OK

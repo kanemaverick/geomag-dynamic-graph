@@ -1,0 +1,102 @@
+{
+  "trailing_window_length_min": 30,
+  "signal_definition": "dH(t) = H(t) - H(t-1 min), where H(t) = sqrt(X(t)^2 + Y(t)^2)",
+  "windows": {
+    "baseline": {
+      "evaluation_lags": [
+        -55,
+        -35
+      ],
+      "dH_samples_span": [
+        -84,
+        -35
+      ],
+      "H_samples_span": [
+        -85,
+        -35
+      ],
+      "post_onset_fraction_range": [
+        0.0,
+        0.0
+      ]
+    },
+    "pre_onset": {
+      "evaluation_lags": [
+        -15,
+        -5
+      ],
+      "dH_samples_span": [
+        -44,
+        -5
+      ],
+      "H_samples_span": [
+        -45,
+        -5
+      ],
+      "post_onset_fraction_range": [
+        0.0,
+        0.0
+      ],
+      "overlap_with_baseline_dH_samples": "[-44, -35] (10 min overlap at lag=-15, decreasing to 0 min overlap for lags >= -5)"
+    },
+    "post_onset": {
+      "evaluation_lags": [
+        5,
+        15
+      ],
+      "dH_samples_span": [
+        -24,
+        15
+      ],
+      "H_samples_span": [
+        -25,
+        15
+      ],
+      "post_onset_fraction_range": [
+        0.2,
+        0.5333
+      ],
+      "overlap_with_pre_onset_dH_samples": "[-24, -5] (up to 20 min shared with pre-onset trailing window)"
+    },
+    "late_post_supplementary": {
+      "evaluation_lags": [
+        20,
+        35
+      ],
+      "dH_samples_span": [
+        -9,
+        35
+      ],
+      "H_samples_span": [
+        -10,
+        35
+      ],
+      "post_onset_fraction_range": [
+        0.7,
+        1.0
+      ],
+      "note": "Still touches pre-onset minutes down to -9 min (dH) / -10 min (H) at lag=+20; not strictly post-onset."
+    },
+    "strict_post_supplementary": {
+      "evaluation_lags": [
+        31,
+        45
+      ],
+      "dH_samples_span": [
+        2,
+        45
+      ],
+      "H_samples_span": [
+        1,
+        45
+      ],
+      "post_onset_fraction_range": [
+        1.0,
+        1.0
+      ],
+      "note": "100% strictly post-onset for both dH ([+2,+45]) and H ([+1,+45]); zero overlap with pre-onset or onset minute 0."
+    }
+  },
+  "sml_median_abs_change_nT": 143.0,
+  "elapsed_s": 67.66
+}

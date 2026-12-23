@@ -1,0 +1,19 @@
+PASS 21 runs, 383 epochs, archived validation rule <- extension/tables/training_{epochs,summary}.csv
+PASS authorized 2025 time and Dst, 59 h boundary aggregates <- extdata/reports/summary.json and hourly_2025.npz
+PASS year boundary: last 24 h maximum disturbance -23.0 nT; Jan 1 confirmations are not forecastable <- risk/predictions_test_2023_2024.csv.gz, extdata/reports/crossings.csv, audit/year_start.csv, persistence errors
+PASS full_2324 releases 2023-01-03T12 2024-12-31T21 17482 mean nodes 47.3749 zero positive 0 negative present 17226
+PASS 27 series, 1416042 component values, 3 ridge float deltas <- model/final_test/predictions_test.csv.gz
+  -50 hits/all/eligible 33 50 50 false/alerts 13 46 first alert end 2023-01-04T05:00Z
+  -100 hits/all/eligible 10 17 17 false/alerts 5 15 first alert end 2023-02-27T15:00Z
+PASS masked_2324 releases 2023-01-03T12 2024-12-31T21 17482 mean nodes 14.8183 zero positive 6 negative present 9948
+  -50 hits/all/eligible 22 50 50 false/alerts 13 35 first alert end 2023-01-04T07:00Z
+  -100 hits/all/eligible 5 17 17 false/alerts 5 10 first alert end 2023-02-27T16:00Z
+PASS year_2025 releases 2025-01-03T12 2025-12-31T21 8698 mean nodes 14.7704 zero positive 3 negative present 4639
+  -50 hits/all/eligible 15 33 32 false/alerts 13 28 first alert end 2025-01-04T07:00Z
+  -100 hits/all/eligible 3 7 6 false/alerts 0 3 first alert end 2025-06-01T10:00Z
+PASS 528 RMSE/MAE/r/bias rows, 1056 alert rows, 264 ensemble ledgers, original lead L <- extension/results/inference, extension/tables, lead/lead_events.csv
+PASS 176 paired contrasts (48 h, UTC year strata, 2000 draws) <- extension/tables/bootstrap.csv
+Overlap -50 both/full-only/masked-only 22 11 0
+Overlap -100 both/full-only/masked-only 5 5 0
+PASS mask_events.csv 1474
+PASS mask_overlap.csv 44

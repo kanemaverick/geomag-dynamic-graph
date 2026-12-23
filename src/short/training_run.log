@@ -1,0 +1,86 @@
+=== Short-Term SYM-H GNN Experiment ===
+Start time (UTC): 2026-12-22T17:41:06.635183+00:00
+Start time (CST/BJ): 2026-12-23T01:41:06.635195+08:00
+OS: Windows-11-10.0.26200-SP0
+Python: 3.13.5 | PyTorch: 2.12.1+cpu | NumPy: 2.1.3 | Pandas: 2.2.3
+Threads: 2 | CODEX_MEMORY_CLASS=heavy | RSS=242.0 MB (cap: 2048 MB)
+Data source: <WORKDIR>/data
+Seeds: [42, 1024, 2026]
+Loaded 37 events strictly on UTC common minutes.
+Causal windows built: train=528, val=241, test=335 (total=1104)
+Active stations per window (causal, <= 84): {'train': {'min': 61, 'median': 72.0, 'mean': 70.32765151515152, 'max': 84}, 'val': {'min': 51, 'median': 66.0, 'mean': 65.0954356846473, 'max': 70}, 'test': {'min': 59, 'median': 63.0, 'mean': 62.32537313432836, 'max': 65}, 'all': {'min': 51, 'median': 66.0, 'mean': 66.7572463768116, 'max': 84}}
+Graph density summary: {"n_edges_dynamic": {"edges_min": 48, "edges_median": 180.5, "edges_mean": 217.606884057971, "edges_max": 1033, "avg_deg_min": 1.3333333333333333, "avg_deg_median": 5.376024590163935, "avg_deg_mean": 6.497949039387713, "avg_deg_max": 27.546666666666667}, "n_edges_magknn": {"edges_min": 193, "edges_median": 252.0, "edges_mean": 255.9701086956522, "edges_max": 324, "avg_deg_min": 7.4603174603174605, "avg_deg_median": 7.6716417910447765, "avg_deg_mean": 7.664696427141297, "avg_deg_max": 7.885714285714286}}
+Global Ridge: best_alpha=1000.0, val_mses={0.1: 305.8795239927044, 1.0: 262.5725697543037, 10.0: 245.05482320684933, 100.0: 184.82872847068612, 1000.0: 166.4440756243826, 10000.0: 176.9389565400811}
+Trained global_mlp     | seed=  42 | params= 4755 | best_ep= 22/ 47 | val_rmse=11.453 nT | 3.25s | RSS=732.4 MB
+Trained gnn_identity   | seed=  42 | params=11244 | best_ep= 34/ 59 | val_rmse=11.201 nT | 28.27s | RSS=815.5 MB
+Trained gnn_magknn     | seed=  42 | params=11244 | best_ep= 29/ 54 | val_rmse=11.385 nT | 25.69s | RSS=815.5 MB
+Trained gnn_shuffled   | seed=  42 | params=11244 | best_ep= 57/ 82 | val_rmse=11.126 nT | 38.82s | RSS=812.6 MB
+Trained gnn_dynamic    | seed=  42 | params=11244 | best_ep= 19/ 44 | val_rmse=11.559 nT | 20.35s | RSS=809.7 MB
+Trained global_mlp     | seed=1024 | params= 4755 | best_ep= 25/ 50 | val_rmse=11.824 nT | 3.68s | RSS=839.7 MB
+Trained gnn_identity   | seed=1024 | params=11244 | best_ep= 45/ 70 | val_rmse=10.739 nT | 32.39s | RSS=842.3 MB
+Trained gnn_magknn     | seed=1024 | params=11244 | best_ep= 86/111 | val_rmse=10.464 nT | 51.91s | RSS=842.4 MB
+Trained gnn_shuffled   | seed=1024 | params=11244 | best_ep= 44/ 69 | val_rmse=10.704 nT | 32.91s | RSS=842.5 MB
+Trained gnn_dynamic    | seed=1024 | params=11244 | best_ep= 21/ 46 | val_rmse=10.951 nT | 21.64s | RSS=842.6 MB
+Trained global_mlp     | seed=2026 | params= 4755 | best_ep= 14/ 39 | val_rmse=11.838 nT | 2.68s | RSS=872.4 MB
+Trained gnn_identity   | seed=2026 | params=11244 | best_ep= 25/ 50 | val_rmse=11.253 nT | 23.35s | RSS=875.3 MB
+Trained gnn_magknn     | seed=2026 | params=11244 | best_ep= 25/ 50 | val_rmse=10.842 nT | 23.66s | RSS=875.7 MB
+Trained gnn_shuffled   | seed=2026 | params=11244 | best_ep= 25/ 50 | val_rmse=10.829 nT | 23.38s | RSS=876.4 MB
+Trained gnn_dynamic    | seed=2026 | params=11244 | best_ep= 37/ 62 | val_rmse=10.737 nT | 29.76s | RSS=876.4 MB
+Verified identical GNN parameter counts across all 4 variants: {'gnn_identity': 11244, 'gnn_magknn': 11244, 'gnn_shuffled': 11244, 'gnn_dynamic': 11244}
+=== ALL MODELS FROZEN AT UTC=2026-12-22T17:47:21.421991+00:00 / CST(BJ)=2026-12-23T01:47:21.422001+08:00 ===
+Graph-effect check on frozen gnn_dynamic weights (val): [{"seed": 42, "max_abs_diff_dyn_vs_id": 1.8933753967285156, "rms_diff_dyn_vs_id": 0.2486299583770169, "max_abs_diff_dyn_vs_shuf": 2.0477428436279297, "rms_diff_dyn_vs_shuf": 0.3210180367248244, "max_abs_diff_dyn_vs_knn": 1.138376235961914}, {"seed": 1024, "max_abs_diff_dyn_vs_id": 1.2007369995117188, "rms_diff_dyn_vs_id": 0.2259533733821601, "max_abs_diff_dyn_vs_shuf": 2.1730127334594727, "rms_diff_dyn_vs_shuf": 0.5906419767611859, "max_abs_diff_dyn_vs_knn": 0.9373741149902344}, {"seed": 2026, "max_abs_diff_dyn_vs_id": 8.719127655029297, "rms_diff_dyn_vs_id": 1.9487690823556258, "max_abs_diff_dyn_vs_shuf": 11.543228149414062, "rms_diff_dyn_vs_shuf": 2.1842016850087598, "max_abs_diff_dyn_vs_knn": 10.21222972869873}]
+
+=== HELD-OUT TEST SUMMARY (11 events, 335 windows, phase=all) ===
+ horizon        model  rmse_mean  rmse_std  mae_mean   r_mean  event_rmse_mean
+       5   gnn_magknn   8.913853  0.079850  6.244293 0.926760         8.149396
+       5 gnn_identity   9.016616  0.107664  6.326899 0.924767         8.230070
+       5 gnn_shuffled   9.029931  0.102476  6.178960 0.924740         8.208573
+       5  gnn_dynamic   9.166611  0.074517  6.354382 0.922324         8.330337
+       5   global_mlp   9.197764  0.136557  6.389499 0.922360         8.404723
+       5 global_ridge   9.493945  0.000000  6.192389 0.915971         8.607954
+       5  persistence  10.392592  0.000000  6.256716 0.907332         9.670418
+      10   gnn_magknn  11.120164  0.122299  8.196240 0.890274         9.975630
+      10 gnn_identity  11.284352  0.201549  8.370706 0.885902        10.192121
+      10   global_mlp  11.440466  0.432631  8.473948 0.885006        10.296423
+      10  gnn_dynamic  11.533127  0.158225  8.455039 0.881643        10.275027
+      10 gnn_shuffled  11.788256  0.398981  8.523231 0.876141        10.511424
+      10 global_ridge  12.633361  0.000000  9.258262 0.854372        11.312520
+      10  persistence  14.969621  0.000000 10.394030 0.827455        13.896016
+      15 gnn_identity  11.390463  0.092856  8.181263 0.887572         9.961244
+      15   global_mlp  11.472185  0.677329  8.273248 0.890593         9.999498
+      15   gnn_magknn  11.542177  0.532887  8.290051 0.887387        10.018942
+      15  gnn_dynamic  11.811958  0.186550  8.472225 0.881533        10.175563
+      15 gnn_shuffled  12.153379  0.530737  8.538513 0.873845        10.382833
+      15 global_ridge  13.633295  0.000000 10.193720 0.834101        11.849233
+      15  persistence  17.632822  0.000000 13.459701 0.789301        16.395142
+
+=== PAIRED EVENT BOOTSTRAP: dynamic_minus_identity (TEST, 11 events) ===
+            comparison  horizon  n_events  n_improved  equal_weight_mean_diff  boot_ci_low_95  boot_ci_high_95
+dynamic_minus_identity        5        11           2                0.100267       -0.081651         0.282952
+dynamic_minus_identity       10        11           5                0.082906       -0.319211         0.518096
+dynamic_minus_identity       15        11           6                0.214319       -0.336978         0.866389
+dynamic_minus_shuffled        5        11           3                0.121764       -0.023831         0.290933
+dynamic_minus_shuffled       10        11           8               -0.236397       -0.592679         0.116747
+dynamic_minus_shuffled       15        11           5               -0.207270       -0.701796         0.241865
+ magknn_minus_identity        5        11           7               -0.080674       -0.331131         0.155232
+ magknn_minus_identity       10        11           6               -0.216490       -0.701049         0.188694
+ magknn_minus_identity       15        11           5                0.057698       -0.288719         0.420096
+
+Finished cleanly. Outputs saved to: <WORKDIR>/outputs
+[TEST 2] Strict UTC alignment, horizons, and chronological event splits ...
+  PASS: 1104 windows aligned; splits 18/8/11 strictly disjoint by event & year.
+[TEST 3] Vectorized masked Pearson r exactness vs naive np.corrcoef ...
+  PASS: Vectorized masked Pearson r matches naive pairwise np.corrcoef to < 1e-12.
+[TEST 4] Missingness masking & training-only scaler isolation ...
+  PASS: Scaler isolated strictly to train; synthetic missingness properly masked & imputed.
+[TEST 5] Shuffled graph P A P^T spectral/degree invariants & unchanged features ...
+  PASS: Shuffled graph P A P^T preserves degree multiset, edge count, and padded zeros.
+[TEST 6] Future-perturbation invariance, parameter identity, & graph-effect checks (PyTorch) ...
+  PASS: Param count=11244 identical across all 4 GNNs; future-perturbation max_diff=0.0; graph-effect max_abs_diff: dyn-id=0.0486, dyn-shf=0.0421, dyn-knn=0.0416.
+[TEST 7] Unified sample alignment in <WORKDIR>/outputs/predictions_all_seeds.csv ...
+  PASS: split=train has identical 1584 (event_id, utc, horizon) rows across all models & seeds.
+  PASS: split=val has identical 723 (event_id, utc, horizon) rows across all models & seeds.
+  PASS: split=test has identical 1005 (event_id, utc, horizon) rows across all models & seeds.
+
+ALL VERIFICATION TESTS PASSED.
+Saved figure to <WORKDIR>/outputs/fig_event_diff_dynamic_vs_identity.pdf and <WORKDIR>/outputs/fig_event_diff_dynamic_vs_identity.png

@@ -1,0 +1,35 @@
+{
+  "version": "2.1.0",
+  "source": "loop",
+  "mode": "classic",
+  "fork_mode": "no-fork",
+  "timestamp": "2026-12-23T01:22:00+08:00",
+  "status": "BOUNDED",
+  "results_tsv": "autoresearch/loop-261223-0054/results.tsv",
+  "config": {
+    "goal": "Minimize validation 3-horizon arithmetic mean RMSE (nT) of StationGNN (dynamic_obs, 12 dH from 13 pts, overlap>=10, r>=0.7) on 2022 validation set without touching 2023-2024 test set.",
+    "scope": "src/config.py, src/models.py, src/dataset.py, src/train.py",
+    "metric": "Validation 3-horizon arithmetic mean RMSE (nT)",
+    "direction": "lower_is_better",
+    "verify": "python scripts/run_verify.py --data ../../data/hourly.npz --device cuda",
+    "guard": "python scripts/run_guard.py --data ../../data/hourly.npz"
+  },
+  "summary": {
+    "iterations_total": 6,
+    "kept": 2,
+    "discarded": 4,
+    "baseline_metric": 5.008139,
+    "best_metric": 4.954777,
+    "improvement_nT": -0.053362,
+    "improvement_pct": -1.0655,
+    "incumbent_commit": "f06978b"
+  },
+  "findings": [
+    "Iteration 1 (69bbc9e, KEEP): Switching loss from MSE to horizon-balanced RMSE improved Val 3h-mean RMSE from 5.008139 to 4.996883 (-0.011256 nT) by preventing h=3 squared error from dominating h=1 and h=2 gradients.",
+    "Iteration 2 (f06978b, KEEP): Stronger regularization (dropout 0.15->0.25, weight_decay 1e-4->1e-3, lr 1.5e-3->8e-4, patience 7->9) improved Val 3h-mean RMSE from 4.996883 to 4.954777 (-0.042106 nT) across all three horizons (h1=3.0528, h2=5.1151, h3=6.6964).",
+    "Iteration 3 (a062590, DISCARD/NEGATIVE): Adding a learned sigmoid message gate + off-diagonal A_tilde degree scalar (+18.8k params) degraded Val 3h-mean RMSE to 4.961147 (+0.006370 nT) due to h2/h3 overfitting.",
+    "Iteration 4 (78ef7b3, DISCARD/NEGATIVE): Replacing the per-station 12h GRU encoder with a causal 2-layer 1D TCN degraded Val 3h-mean RMSE to 4.962459 (+0.007682 nT), confirming 12h recurrent temporal memory outperforms a 5h local TCN receptive field at h=2,3.",
+    "Iteration 5 (d2c1587, DISCARD/NEGATIVE): Lowering graph_self_loop from 1.0 to 0.25 degraded Val 3h-mean RMSE to 4.963978 (+0.009201 nT), indicating self-anchoring stabilizes sparse r>=0.7 message passing.",
+    "Iteration 6 (0e57781, DISCARD/NEGATIVE): Reducing hidden_dim from 48 to 32 degraded Val 3h-mean RMSE to 4.996640 (+0.041863 nT) across all horizons due to insufficient spatio-temporal representation capacity."
+  ]
+}

@@ -1,0 +1,9 @@
+# metric_direction: lower_is_better
+iteration	timestamp	commit	metric	delta	guard	guard-metric	status	description
+0	2026-12-23T00:56:17+08:00	b43b747	5.008139	0.000000	PASS	-	baseline	initial StationGNN baseline (12 dH overlap>=10 r>=0.7, GRU, 2-layer interaction MP, MSE loss)
+1	2026-12-23T01:01:10+08:00	69bbc9e	4.996883	-0.011256	PASS	-	keep	switch loss_type from mse to horizon-balanced rmse (h1: 3.096->3.066, h2: 5.177->5.162)
+2	2026-12-23T01:08:45+08:00	f06978b	4.954777	-0.042106	PASS	-	keep	stronger regularization (dropout 0.25, wd 1e-3) and lower lr 8e-4 (h1:3.053 h2:5.115 h3:6.696)
+3	2026-12-23T01:11:49+08:00	a062590	4.961147	+0.006370	PASS	-	discard	add sigmoid message gate and A_tilde off-diag degree (+18.8k params slightly overfit h2/h3; reverted)
+4	2026-12-23T01:15:15+08:00	78ef7b3	4.962459	+0.007682	PASS	-	discard	replace GRU with causal 2-layer 1D TCN (5h receptive field worse at h2/h3 vs 12h GRU; reverted)
+5	2026-12-23T01:18:37+08:00	d2c1587	4.963978	+0.009201	PASS	-	discard	reduce graph_self_loop 1.0->0.25 (weaker self-anchoring hurt h2/h3; reverted)
+6	2026-12-23T01:21:35+08:00	0e57781	4.996640	+0.041863	PASS	-	discard	reduce hidden_dim 48->32 (underfit spatial-temporal capacity across all horizons; reverted)

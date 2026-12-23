@@ -1,0 +1,12 @@
+test_eligibility (test_replay.ReplayChecks.test_eligibility) ... ok
+test_issue_threshold_and_cooldown (test_replay.ReplayChecks.test_issue_threshold_and_cooldown) ... ok
+test_strict_target_edges (test_replay.ReplayChecks.test_strict_target_edges) ... ok
+test_three_ticks_per_event (test_replay.ReplayChecks.test_three_ticks_per_event) ... ok
+test_tied_groups_and_weights (test_replay.ReplayChecks.test_tied_groups_and_weights) ... ok
+test_year_frame (test_replay.ReplayChecks.test_year_frame) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.066s
+
+OK
+

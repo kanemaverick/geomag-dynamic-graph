@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>2024 年 5 月磁暴 · 全球地磁台站回放</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<div class="sheet">
+<header>
+  <h1>2024 年 5 月磁暴 <span>·</span> 全球地磁台站回放</h1>
+  <div class="tools">
+    <button id="help" aria-haspopup="dialog" title="读图与来源"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M11 11h1v5m-1 0h2M12 7v.8"/></svg><span>读图与来源</span></button>
+    <button id="screen" title="全屏" aria-label="全屏" hidden><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+  </div>
+</header>
+<main>
+  <section class="transport" aria-label="回放控制">
+    <div class="clock">
+      <div class="controls">
+        <button id="back" title="上一小时（←）" aria-label="上一小时"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+        <button id="play" title="播放（空格）" aria-label="播放"><svg viewBox="0 0 24 24"><path id="glyph" d="M7 4 20 12 7 20Z"/></svg></button>
+        <button id="next" title="下一小时（→）" aria-label="下一小时"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+      <div class="when"><span>验证末时</span><time id="time"></time><span>UTC</span></div>
+    </div>
+    <div class="presets" role="group" aria-label="跳到关键时刻">
+      <button data-go="41"><b>10 日 18 时</b>相关增强</button>
+      <button data-go="43"><b>10 日 20 时</b>首次越线</button>
+      <button data-go="50"><b>11 日 03 时</b>实测谷值</button>
+      <button data-go="53" id="forecastKey"><b id="peakTime">11 日 06 时</b>预测谷值</button>
+    </div>
+  </section>
+  <div class="instrument">
+    <figure class="world">
+      <figcaption class="mapHead">
+        <h2>验证时刻的正相关网络</h2>
+        <div class="metrics">
+          <span>有效站 <b id="active"></b></span>
+          <span>正边 <b id="edges"></b> / <span id="pairs"></span></span>
+          <span>密度 <b id="density"></b></span>
+        </div>
+      </figcaption>
+      <div class="mapbox">
+        <svg id="map" viewBox="0 0 1080 540" role="group" aria-label="按地理经纬度定位的全球地磁台站正相关图">
+          <path id="land" fill-rule="evenodd"/>
+          <g id="grid"></g><g id="links"></g><g id="dots"></g><g id="annotation" pointer-events="none"></g>
+        </svg>
+      </div>
+      <div class="stationline">
+        <label class="picker sitepicker">
+          <select id="station" aria-label="台站选择，选择后突出邻边"></select>
+        </label>
+        <div id="stationInfo">点击台站查看邻边与度</div>
+        <button id="clear" hidden>清除</button>
+        <span class="edgekey"><i></i>r ≥ 0.70 · 无向相关</span>
+      </div>
+    </figure>
+    <aside aria-label="预报与实测读数">
+      <section class="readout">
+        <div class="readhead">
+          <h2>Dst 预报核对 <span class="unit">nT</span></h2>
+          <div class="horizons" role="group" aria-label="预报时效">
+            <button data-h="1" aria-pressed="false">1 h</button><button data-h="2" aria-pressed="false">2 h</button><button data-h="3" aria-pressed="true">3 h</button>
+          </div>
+        </div>
+        <div class="modelrow">
+          <label class="picker"><select id="model" aria-label="选择预报模型"></select></label>
+          <div>发布末时 <time id="issued"></time></div>
+        </div>
+        <dl class="numbers">
+          <div><dt><i class="obsmark"></i>实测</dt><dd id="obs"></dd></div>
+          <div><dt><i class="predmark"></i>预测</dt><dd id="pred"></dd></div>
+          <div><dt>预测 − 实测</dt><dd id="err"></dd></div>
+        </dl>
+      </section>
+      <section class="detail">
+        <div class="zoomhead"><h2>主相放大</h2><span id="lag"></span></div>
+        <div class="plot" id="zoom"><svg role="img" aria-label="5 月 10 日 09 时至 11 日 14 时的主相放大图，点击选时"></svg></div>
+        <div class="troughs">
+          <button data-go="50" id="obsmin"><span><i class="obsmark"></i>实测谷值</span><span>11 日 03:00</span><strong>−406 nT</strong></button>
+          <button data-go="53" id="predmin"><span><i class="predmark"></i>预测谷值</span><span id="predMinAt"></span><strong id="predMin"></strong></button>
+        </div>
+      </section>
+    </aside>
+    <figure class="entire">
+      <figcaption class="charthead">
+        <h2>Dst 全程 <span class="unit">nT</span></h2>
+        <div class="legend"><span><i class="line obsline"></i>实测</span><span><i class="line predline"></i><span id="lineName"></span></span></div>
+        <div class="instructions">点按或拖动曲线选时 <kbd>←</kbd><kbd>→</kbd> 逐小时</div>
+        <span id="position"></span>
+      </figcaption>
+      <div id="whole" class="plot">
+        <svg role="img" aria-label="144 个逐小时实测值与所选模型预测，按验证末时对齐"></svg>
+        <input type="range" id="timeline" min="0" max="143" value="41" step="1" aria-label="验证末时（UTC），左右键移动一小时">
+      </div>
+    </figure>
+  </div>
+  <p class="sr" id="spoken" role="status"></p>
+</main>
+<footer><span>历史回放 · 2024 年 5 月 9 日 01 时至 15 日 00 时（UTC）</span><span>地图显示验证末时的观测相关，预测仅用发布时已有数据</span></footer>
+</div>
+<dialog id="notes" aria-labelledby="notesTitle">
+  <div class="notetop"><h2 id="notesTitle">读图与来源</h2><button id="closeHelp" aria-label="关闭"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+  <div class="notebody">
+    <h3>对齐同一个小时</h3>
+    <p>所有时刻均为 UTC 小时末。图上每一点对应刚结束的一小时。时效为 h 小时时，预测发布末时比验证末时早 h 小时。曲线连接不同发布时刻的滚动预报，误差为预测减实测。图中正边按验证时刻的观测重建，不能把它当作提前 h 小时已知的输入图。</p>
+    <h3>两个可复查的时刻</h3>
+    <p>10 日 18 时，43 站有 417 条强正边，密度 46.2%。其中 19 条高低磁纬间的正边均连到冰岛 LRV 站。两小时后 Dst 从 19 时的 −33 降至 −131 nT，首次达到 −50 和 −100 nT 两条阈值。</p>
+    <button class="example" id="lrv">查看 10 日 18 时的 LRV 邻边</button>
+    <p>11 日 03 时，Dst 实测谷值为 −406 nT。实测动态图的 3 h 预测为 −272.2 nT，同一时刻偏高 133.8 nT。该预报曲线到 06 时才降至 −385.7 nT。只比较谷值会忽略这 3 小时的错位。</p>
+    <button class="example" id="trough">对照 11 日 03 时的 3 h 预报</button>
+    <h3>网络与预报</h3>
+    <p>取 H = √(X² + Y²) 的逐小时后向差分 ΔH。每帧覆盖截至验证末时的 12 个 ΔH。站点和站对分别需至少 10 个有效值和共同有效值，各自及共同样本上的总体方差均须大于 10⁻¹²。对每对站按共同有效时刻计算 Pearson r，只画 r ≥ 0.70 的无向正边。正边数除以有效无序站对数得到密度。点面积随度增大，度为与该站相连的正边数。</p>
+    <p>点位按地理经纬度等距圆柱投影绘制，跨日界线的连线按较短经度方向分段。连线仅表示同步相关，不能据此判定扰动的传播路径、方向或因果。预测使用论文冻结输出，重复训练的模型先逐时取集成均值，再在这 144 个时刻中找谷值。单位图仅保留自连接。</p>
+    <h3>资料与使用边界</h3>
+    <p>地面观测来自 WDC Edinburgh（英国地质调查局）及各供数台站，未使用 SuperMAG 台站序列。感谢各运营机构与 INTERMAGNET。Dst 采用 WDC Kyoto 暂定值，指数及太阳风资料来自 NASA SPDF OMNI2。陆地轮廓为 Natural Earth 1:110m Land，公有领域。</p>
+    <p>本图仅供非商业研究和教学。历史回放假设小时末即可取得当时观测，未模拟发布延迟或版本修订，个例不能验证实时预警能力。文件内置派生网络和固定预报，不含原始台站序列。离线运行，无网络请求。</p>
+    <p>可用 ← 和 → 逐小时移动，Home / End 到达首末时刻，空格播放或暂停，Esc 取消台站选择。台站菜单可用键盘操作。</p>
+  </div>
+</dialog>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>/*JS*/</script>
+</body>
+</html>

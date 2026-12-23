@@ -1,0 +1,4 @@
+97fc101bf3b1d0ac79cca031ea96660b92a97aee 2026-12-23T04:28:07+08:00 Record measured paired contrasts and warning denominators
+b5ffa8f4a332cd8f0f3d6b6d99db0684334af66b 2026-12-23T03:06:12+08:00 Document split boundaries, alert definitions, CUDA replay and independent audit
+ae744a4775b8b1363989ff13b51efcfabc08d9c2 2026-12-23T03:04:50+08:00 Fix scoring, boundary guards and derived evidence format before holdout
+0b8647865d559592b2a17356ac5e3d32d03d5750 2026-12-23T02:59:47+08:00 Lock polar replay with target isolation and epoch logging

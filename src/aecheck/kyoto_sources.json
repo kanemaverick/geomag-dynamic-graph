@@ -1,0 +1,137 @@
+[
+  {
+    "name": "kyoto_2006.wdc",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/data?id=min_ae&time.min=2006-01-01T00:00:00Z&time.max=2007-01-01T00:00:00Z&format=wdc",
+    "started_utc": "2026-12-22T19:44:56.510697+00:00",
+    "finished_utc": "2026-12-22T19:45:08.253796+00:00",
+    "response": "200 text/plain; charset=utf-8",
+    "bytes": 14051040,
+    "sha256": "448d8af3861fc4a9d029935cf271581ce2b2e83509078fe5d53df584bf72fa76"
+  },
+  {
+    "name": "kyoto_2007.wdc",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/data?id=min_ae&time.min=2007-01-01T00:00:00Z&time.max=2008-01-01T00:00:00Z&format=wdc",
+    "started_utc": "2026-12-22T19:45:12.268379+00:00",
+    "finished_utc": "2026-12-22T19:45:24.009582+00:00",
+    "response": "200 text/plain; charset=utf-8",
+    "bytes": 14051040,
+    "sha256": "0afe4fd532529dd7201f46931ced6831fc56ee0eb3f79042ed088e5b3c4eab00"
+  },
+  {
+    "name": "kyoto_2008.wdc",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/data?id=min_ae&time.min=2008-01-01T00:00:00Z&time.max=2009-01-01T00:00:00Z&format=wdc",
+    "started_utc": "2026-12-22T19:45:28.025011+00:00",
+    "finished_utc": "2026-12-22T19:45:39.883376+00:00",
+    "response": "200 text/plain; charset=utf-8",
+    "bytes": 14089536,
+    "sha256": "3db16c3e3c09e4644e465b7b74e954b9283b9c630f5e1e83c426097e94f35d79"
+  },
+  {
+    "name": "kyoto_1997.wdc",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/data?id=min_ae&time.min=1997-01-01T00:00:00Z&time.max=1998-01-01T00:00:00Z&format=wdc",
+    "started_utc": "2026-12-22T19:45:43.898373+00:00",
+    "finished_utc": "2026-12-22T19:45:55.701407+00:00",
+    "response": "200 text/plain; charset=utf-8",
+    "bytes": 14051040,
+    "sha256": "81689de28190742289e51ef2f1f56e14655cd1101c2c858eb721be2390dde110"
+  },
+  {
+    "name": "kyoto_1998.wdc",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/data?id=min_ae&time.min=1998-01-01T00:00:00Z&time.max=1999-01-01T00:00:00Z&format=wdc",
+    "started_utc": "2026-12-22T19:45:59.718185+00:00",
+    "finished_utc": "2026-12-22T19:46:12.773449+00:00",
+    "response": "200 text/plain; charset=utf-8",
+    "bytes": 14051040,
+    "sha256": "b75912606ea5832c8c96ecc8217e44fa774c4a2d0525ccd2f7313af1723997a2"
+  },
+  {
+    "name": "kyoto_1999.wdc",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/data?id=min_ae&time.min=1999-01-01T00:00:00Z&time.max=2000-01-01T00:00:00Z&format=wdc",
+    "started_utc": "2026-12-22T19:46:16.788283+00:00",
+    "finished_utc": "2026-12-22T19:46:29.064458+00:00",
+    "response": "200 text/plain; charset=utf-8",
+    "bytes": 14051040,
+    "sha256": "8f437aea3c2f117879e0ed7ecbe07adcf7d37d0e4f6c18be69b7d21a392a9eab"
+  },
+  {
+    "name": "kyoto_2000.wdc",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/data?id=min_ae&time.min=2000-01-01T00:00:00Z&time.max=2001-01-01T00:00:00Z&format=wdc",
+    "started_utc": "2026-12-22T19:46:33.082954+00:00",
+    "finished_utc": "2026-12-22T19:46:45.186031+00:00",
+    "response": "200 text/plain; charset=utf-8",
+    "bytes": 14089536,
+    "sha256": "28fe859daea33bcb3a8bde7d5a0dcb8093f83b014ce9ffc44937f20bb6a79d3b"
+  },
+  {
+    "name": "kyoto_2001.wdc",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/data?id=min_ae&time.min=2001-01-01T00:00:00Z&time.max=2002-01-01T00:00:00Z&format=wdc",
+    "started_utc": "2026-12-22T19:46:49.202916+00:00",
+    "finished_utc": "2026-12-22T19:47:01.502414+00:00",
+    "response": "200 text/plain; charset=utf-8",
+    "bytes": 14051040,
+    "sha256": "39683e08c9ddffbe630ca03e07760be65a0f4ff74acbb183b89b2aab78660256"
+  },
+  {
+    "name": "kyoto_2002.wdc",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/data?id=min_ae&time.min=2002-01-01T00:00:00Z&time.max=2003-01-01T00:00:00Z&format=wdc",
+    "started_utc": "2026-12-22T19:47:05.517359+00:00",
+    "finished_utc": "2026-12-22T19:47:17.651339+00:00",
+    "response": "200 text/plain; charset=utf-8",
+    "bytes": 14051040,
+    "sha256": "4f6710792c9916aad1c05f0c3f3c84e71db5c6ae792dfdb4c26dbd167ce7b6bb"
+  },
+  {
+    "name": "kyoto_2003.wdc",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/data?id=min_ae&time.min=2003-01-01T00:00:00Z&time.max=2004-01-01T00:00:00Z&format=wdc",
+    "started_utc": "2026-12-22T19:47:21.666061+00:00",
+    "finished_utc": "2026-12-22T19:47:33.839889+00:00",
+    "response": "200 text/plain; charset=utf-8",
+    "bytes": 14051040,
+    "sha256": "3d9f4fa6bbecf203c87067bf0fcfc02304462a45bcf3ed2408d1e44e20d3bb86"
+  },
+  {
+    "name": "kyoto_2004.wdc",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/data?id=min_ae&time.min=2004-01-01T00:00:00Z&time.max=2005-01-01T00:00:00Z&format=wdc",
+    "started_utc": "2026-12-22T19:48:31.912827+00:00",
+    "finished_utc": "2026-12-22T19:48:43.645109+00:00",
+    "response": "200 text/plain; charset=utf-8",
+    "bytes": 14089536,
+    "sha256": "8b58c0fda00bb8f435eb740f1d6a2bcdc178e5ce6c4da9ddee8ab3ea1c399056"
+  },
+  {
+    "name": "kyoto_2005.wdc",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/data?id=min_ae&time.min=2005-01-01T00:00:00Z&time.max=2006-01-01T00:00:00Z&format=wdc",
+    "started_utc": "2026-12-22T19:48:47.660458+00:00",
+    "finished_utc": "2026-12-22T19:48:59.939899+00:00",
+    "response": "200 text/plain; charset=utf-8",
+    "bytes": 14051040,
+    "sha256": "a847742de44f7eafb42edd0d1a5881a047ad7a17f5bb0553a989fe9de8199a74"
+  },
+  {
+    "name": "hour_ae.info",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/info?id=hour_ae",
+    "started_utc": "2026-12-22T19:49:27.411666+00:00",
+    "finished_utc": "2026-12-22T19:49:28.430187+00:00",
+    "response": "200 application/json",
+    "bytes": 1700,
+    "sha256": "2bee6cae88cb1407181a45828741a5eaa9de188d2a68d6cb4c1886479de1fd3d"
+  },
+  {
+    "name": "min_ae.info",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/info?id=min_ae",
+    "started_utc": "2026-12-22T19:49:32.432074+00:00",
+    "finished_utc": "2026-12-22T19:49:33.453127+00:00",
+    "response": "200 application/json",
+    "bytes": 1732,
+    "sha256": "004dde46cd6d39f4481c49cedc2d91dec1bbe97990b542dba11f40740b85ee50"
+  },
+  {
+    "name": "min_ae_final.info",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/info?id=min_ae_final",
+    "started_utc": "2026-12-22T19:49:37.455497+00:00",
+    "finished_utc": "2026-12-22T19:49:38.465139+00:00",
+    "response": "200 application/json",
+    "bytes": 1661,
+    "sha256": "ad41f0d15b030ad0f50354578bd19c1f78340cf34b2556c45af02a6d12647ddd"
+  }
+]

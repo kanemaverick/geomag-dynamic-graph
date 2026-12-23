@@ -1,0 +1,25 @@
+obs_code,name,geog_lat_deg,geog_lon_deg,igrf13_dipole_mlat_deg,igrf13_dipole_mlon_deg,lat_band,institutes,acknowledgement_short,in_prompt_list,units,data_quality,completeness_2022_pct
+THL,Qaanaaq (Thule),77.47,-69.227,86.813,13.595,High-lat (>=60N),"DTU Space, National Space Institute, Technical University of Denmark","Remote Sensing and Geomagnetism, Danish Meteorological Institute",False,nT,Definitive,99.2704
+RES,Resolute Bay,74.69,-94.895,82.524,-50.108,High-lat (>=60N),,Geological Survey of Canada,False,nT,Definitive,99.9132
+HRN,Hornsund,77.0,15.55,74.237,124.14,High-lat (>=60N),Institute of Geophysics Polish Academy of Sciences,Institute of Geophysics Polish Academy of Sciences,False,nT,Definitive,99.1806
+GDH,Qeqertarsuaq (Godhavn),69.252,-53.533,77.764,33.245,High-lat (>=60N),"DTU Space, National Space Institute, Technical University of Denmark","Remote Sensing and Geomagnetism, Danish Meteorological Institute",False,nT,Definitive,99.8944
+BJN,Bear Island,74.5,19.2,71.664,121.893,High-lat (>=60N),,"University of Tromso, The Auroral Observatory, Norway",False,nT,Definitive,98.876
+BRW,Barrow,71.32,-156.62,70.069,-110.887,High-lat (>=60N),United States Geological Survey,U.S. Geological Survey,True,nT,Definitive,98.6912
+YKC,Yellowknife,62.48,-114.482,68.628,-57.687,High-lat (>=60N),Geological Survey of Canada,Geological Survey of Canada,True,nT,Definitive,98.5887
+FCC,Fort Churchill,58.759,-94.088,67.285,-29.357,High-lat (>=60N),Geological Survey of Canada,Geological Survey of Canada,True,nT,Definitive,92.5557
+KIR,Kiruna,67.8428,20.4201,65.554,114.491,High-lat (>=60N),,"Swedish Institute of Space Physics, Kiruna",False,nT,Definitive,99.9728
+CMO,College,64.87,-147.86,65.633,-95.685,High-lat (>=60N),United States Geological Survey,U.S. Geological Survey,True,nT,Definitive,99.6613
+LRV,Leirvogur,64.183,-21.7,68.893,69.976,High-lat (>=60N),,"Science Institute, University of Iceland",False,nT,Definitive,99.9987
+LYC,Lycksele,64.612,18.748,62.813,110.265,High-lat (>=60N),Geological Survey of Sweden,Geological Survey of Sweden (SGU),False,nT,Definitive,99.9951
+SIT,Sitka,57.06,-135.33,60.319,-77.256,High-lat (>=60N),United States Geological Survey,U.S. Geological Survey,True,nT,Definitive,98.6868
+LER,Lerwick,60.138,-1.183,61.811,88.29,High-lat (>=60N),British Geological Survey,British Geological Survey,True,nT,Definitive,100.0
+NUR,Nurmijarvi,60.51,24.66,58.043,112.713,Sub-auroral (50-60N),Finnish Meteorological Institute,"Nurmijarvi Geophysical Observatory, Finnish Meteorological Institute",True,nT,Definitive,98.5371
+UPS,Uppsala (Fiby),59.903,17.353,58.593,105.784,Sub-auroral (50-60N),Geological Survey of Sweden,Geological Survey of Sweden (SGU),True,nT,Definitive,100.0
+OTT,Ottawa,45.403,-75.552,54.799,-3.499,Sub-auroral (50-60N),Geological Survey of Canada,Geological Survey of Canada,True,nT,Definitive,99.4608
+SHU,Shumagin,55.35,-160.46,54.604,-101.228,Sub-auroral (50-60N),United States Geological Survey,U.S. Geological Survey,False,nT,Definitive,39.9618
+ESK,Eskdalemuir,55.314,-3.206,57.548,83.321,Sub-auroral (50-60N),British Geological Survey,British Geological Survey,True,nT,Definitive,100.0
+NVS,Novosibirsk (Klyuchi),54.85,83.23,46.113,160.185,Mid-lat (<50N),"The Trofimuk Institute of Petroleum Geology and Geophysics, Siberian Branch of the Russian Academy of Sciences",,False,nT,Definitive,99.816
+BOU,Boulder,40.14,-105.233,47.846,-37.801,Mid-lat (<50N),United States Geological Survey,U.S. Geological Survey,False,nT,Definitive,97.9722
+NGK,Niemegk,52.07,12.68,51.839,97.431,Sub-auroral (50-60N),GFZ Helmholtz Centre for Geosciences,"GFZ, Potsdam, Germany",False,nT,Definitive,99.9994
+CLF,Chambon-la-Foret,48.025,2.26,49.627,85.583,Mid-lat (<50N),Institut de Physique du Globe de Paris,Institute de Physique du Globe de Paris,False,nT,Definitive,99.9692
+MMB,Memambetsu,43.91,144.19,36.154,-147.633,Mid-lat (<50N),Japan Meterological Agency,"Kakioka Magnetic Observatory, Japan Meteorological Agency http://www.kakioka-jma.go.jp/en/index.html",False,nT,Definitive,100.0

@@ -1,0 +1,9 @@
+PASS schema, 12 array SHA256, station order, frozen coordinates, 8760 UTC starts, archive integrity
+PASS 99 public responses, size and SHA256
+PASS OMNI fixed-width fields, 8760 dates and hours in source order, fills, all 365 Kyoto version flags, all hourly Dst
+PASS independent WDC CSV reconstruction of 131400 rows, 180 definitive months, 53 empty station blocks, no additional masks
+PASS sentinel tests, strict QC1/QC2 inequalities, 60-degree cutoff, partial component preservation
+PASS 32/6 confirmed onsets, two left-censored threshold entries, quiet period, gap and eligibility tests
+PASS all station and OMNI gap runs, hourly masks, 8698 issues, 4209 comparable minute-mean hours over 15 sites
+PASS all 8748 complete 12-difference windows by direct common-point Pearson, no invalid-pair windows, three eligible hours without positive edges
+PASS all checks

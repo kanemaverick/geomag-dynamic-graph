@@ -1,0 +1,16 @@
+{
+  "all_events": 725,
+  "legal_events": 725,
+  "covered_events": 549,
+  "opportunities": {
+    "0": 176,
+    "3": 536,
+    "1": 7,
+    "2": 6
+  },
+  "unknown_removed": 0,
+  "unscored_legal": 28973,
+  "all_legal_positive_ticks": 2175,
+  "seed": 20261223,
+  "nboot": 5000
+}

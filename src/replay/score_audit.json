@@ -1,0 +1,29 @@
+{
+  "year": 2005,
+  "nc_sha256": "334a5ab113c27a3417155ae2702b60c07a87e5da6aaae89dea9864ba5d72aae1",
+  "polar_sha256": "630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2",
+  "plan_sha256": "bf9d9bf64f7c67cb06d1d49775a1b906c5d8aaafc1c8fc94e329967681f99f26",
+  "first_legal": "2005-01-01T01:55Z",
+  "last_legal": "2005-12-31T23:40Z",
+  "legal": 105094,
+  "eligible": 76121,
+  "missing_ref_on_score": 0,
+  "scalar": {
+    "signals_checked": 24,
+    "pair_checks": 54672,
+    "finite": 23609,
+    "undefined": 31063,
+    "max_r_error": 6.661338147750939e-16
+  },
+  "perturb": {
+    "checked": 22,
+    "valid": 19,
+    "missing": 3,
+    "max_change": 0.0
+  },
+  "threads": 1,
+  "elapsed_seconds": 87.63,
+  "python": "3.13.7",
+  "numpy": "2.3.3",
+  "netCDF4": "1.7.2"
+}

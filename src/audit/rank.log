@@ -1,0 +1,14 @@
+Source hourly_qc.npz, 13 consecutive UTC labels 05..17, 12 differences ending 18Z
+PASS 43 station identities and 903 pair updates, sign & signed class, max abs error 4.44e-16
+Source audit/s2_signed.csv, audit/s2_factors.csv, physics/snapshot_nodes.csv
+R 11 first_share 0.40349070 effective_dim 4.31513850
+R 12 first_share 0.78424508 effective_dim 1.59697809
+all positive old/full/retained/new/rank1/joint 111 417 81 336 429 328
+all negative old/full/retained/new/rank1/joint 8 244 0 244 261 244
+all both old/full/retained/new/rank1/joint 119 661 81 580 690 572
+low_high positive old/full/retained/new/rank1/joint 18 19 1 18 19 18
+low_high negative old/full/retained/new/rank1/joint 0 82 0 82 95 82
+low_high both old/full/retained/new/rank1/joint 18 101 1 100 114 100
+PASS s2_factors.csv 43
+PASS s2_partition.csv 21
+PASS s2_spectrum.csv 2

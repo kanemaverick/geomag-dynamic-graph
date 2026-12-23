@@ -1,0 +1,2386 @@
+{
+  "selection_policy": {
+    "source": "World Data Centre for Geomagnetism (Edinburgh), British Geological Survey",
+    "train_period_only": "2012-2021 (120 months); 2022-2024 strictly excluded from selection",
+    "excluded_dst_stations": [
+      "HER",
+      "HON",
+      "KAK",
+      "SJG"
+    ],
+    "min_train_months": 90,
+    "min_late_train_months_2020_2021": 6,
+    "target_n_stations": 68,
+    "eligible_candidate_count": 112,
+    "occupied_grid_cells": 32,
+    "total_grid_cells": 36,
+    "algorithm": "Step 1: select highest training-coverage station in each non-empty 6x6 (lat x lon) cell; Step 2: greedily maximize min(great_circle_dist_deg, 30) * train_cov^2 until N=68."
+  },
+  "geomagnetic_coordinate_model": {
+    "type": "Centered Dipole (MAG)",
+    "reference": "IGRF-13 epoch 2020.0 (Alken et al., 2021, Earth, Planets and Space 73:49); Laundal & Richmond (2017, Space Sci. Rev. 206:27-59)",
+    "g10_nT": -29404.8,
+    "g11_nT": -1450.9,
+    "h11_nT": 4652.5,
+    "north_dipole_pole_lat_deg": 80.589469,
+    "north_dipole_pole_lon_deg": -72.67971,
+    "mlt_definition": "MLT = (12 + (mlon_station - mlon_subsolar(t)) / 15) mod 24, where mlon_subsolar(t) rotates the geographic subsolar unit vector with the same R_GEO_to_MAG matrix."
+  },
+  "n_selected": 68,
+  "codes": [
+    "ABG",
+    "ABK",
+    "AIA",
+    "ASC",
+    "ASP",
+    "BDV",
+    "BMT",
+    "BOU",
+    "BRW",
+    "BSL",
+    "CBB",
+    "CBI",
+    "CKI",
+    "CLF",
+    "CNB",
+    "CSY",
+    "CTA",
+    "ESK",
+    "EYR",
+    "FCC",
+    "FRD",
+    "FRN",
+    "FUQ",
+    "GAN",
+    "GDH",
+    "GNG",
+    "GUA",
+    "GUI",
+    "HBK",
+    "HRN",
+    "HUA",
+    "IQA",
+    "IRT",
+    "IZN",
+    "KDU",
+    "KEP",
+    "KNY",
+    "KNZ",
+    "KOU",
+    "LRM",
+    "LRV",
+    "LSA",
+    "MAW",
+    "MCQ",
+    "MEA",
+    "MMB",
+    "MOS",
+    "NVS",
+    "PET",
+    "PIL",
+    "PPT",
+    "PST",
+    "SBA",
+    "SBL",
+    "SFS",
+    "SHE",
+    "SHU",
+    "SIT",
+    "TAM",
+    "TDC",
+    "THL",
+    "TSU",
+    "TUC",
+    "UPS",
+    "VIC",
+    "VNA",
+    "VSS",
+    "WMQ"
+  ],
+  "stations": [
+    {
+      "code": "ABG",
+      "name": "Alibag",
+      "lat": 18.638,
+      "lon": 72.872,
+      "elevation_m": 7.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 10.808313,
+      "mlon": 146.92904,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Indian Institute of Geomagnetism, Bombay",
+      "institutes": [
+        {
+          "name": "Indian Institute of Geomagnetism",
+          "abbreviation": "IIG",
+          "country": "India (IN)"
+        }
+      ],
+      "selection_stage": "cell_seed_3_4"
+    },
+    {
+      "code": "ABK",
+      "name": "Abisko",
+      "lat": 68.358,
+      "lon": 18.823,
+      "elevation_m": 380.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 66.264848,
+      "mlon": 113.658776,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Geological Survey of Sweden (SGU)",
+      "institutes": [
+        {
+          "name": "Geological Survey of Sweden",
+          "abbreviation": "SGU",
+          "country": "Sweden (SE)"
+        }
+      ],
+      "selection_stage": "cell_seed_5_3"
+    },
+    {
+      "code": "AIA",
+      "name": "Faraday Islands (Argentine Island) - Akademik Vernadsky base",
+      "lat": -65.245,
+      "lon": -64.258,
+      "elevation_m": 10.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -55.909865,
+      "mlon": 6.281687,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "1) British Antarctic Survey (Before Feb 96) _x000D_\r\n2) Ukrainian Antartic Center,Institute of Geophysics_x000D_\r\n Academy of Sciences of the Ukraine (After Feb 96)",
+      "institutes": [
+        {
+          "name": "National Antarctic Scientific Center of Ukraine",
+          "abbreviation": "NASC",
+          "country": "Ukraine (UA)"
+        }
+      ],
+      "selection_stage": "cell_seed_0_1"
+    },
+    {
+      "code": "ASC",
+      "name": "Ascension Island",
+      "lat": -7.95,
+      "lon": -14.38,
+      "elevation_m": 177.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -2.94367,
+      "mlon": 57.537696,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "British Geological Survey",
+      "institutes": [
+        {
+          "name": "British Geological Survey",
+          "abbreviation": "BGS",
+          "country": "United Kingdom of Great Britain and N Ireland (GB)"
+        }
+      ],
+      "selection_stage": "cell_seed_2_2"
+    },
+    {
+      "code": "ASP",
+      "name": "Alice Springs",
+      "lat": -23.762,
+      "lon": 133.883,
+      "elevation_m": 557.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -32.097807,
+      "mlon": -151.110844,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Australian Geological Survey Organisation",
+      "institutes": [
+        {
+          "name": "Geoscience Australia",
+          "abbreviation": "GA",
+          "country": "Australia (AU)"
+        }
+      ],
+      "selection_stage": "cell_seed_2_5"
+    },
+    {
+      "code": "BDV",
+      "name": "Budkov",
+      "lat": 49.08,
+      "lon": 14.02,
+      "elevation_m": 496.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 48.731016,
+      "mlon": 97.522362,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Geophysical Institute, Academy of Sciences of the Czech Republic, Prague",
+      "institutes": [
+        {
+          "name": "Geophysical Institute, Academy of Sciences of the Czech Republic",
+          "abbreviation": "ASCR",
+          "country": "Czechia (CZ)"
+        }
+      ],
+      "selection_stage": "cell_seed_4_3"
+    },
+    {
+      "code": "BMT",
+      "name": "Beijing Ming Tombs",
+      "lat": 40.3,
+      "lon": 116.2,
+      "elevation_m": 183.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 30.989309,
+      "mlon": -172.106768,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Chinese Academy of Sciences, Institute of Geophysics, Beijing, China",
+      "institutes": [],
+      "selection_stage": "cell_seed_4_4"
+    },
+    {
+      "code": "BOU",
+      "name": "Boulder",
+      "lat": 40.14,
+      "lon": -105.233,
+      "elevation_m": 1682.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 47.845721,
+      "mlon": -37.801071,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "U.S. Geological Survey",
+      "institutes": [
+        {
+          "name": "United States Geological Survey",
+          "abbreviation": "USGS",
+          "country": "United States of America (US)"
+        }
+      ],
+      "selection_stage": "cell_seed_4_1"
+    },
+    {
+      "code": "BRW",
+      "name": "Barrow",
+      "lat": 71.32,
+      "lon": -156.62,
+      "elevation_m": 12.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 70.068603,
+      "mlon": -110.887125,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "U.S. Geological Survey",
+      "institutes": [
+        {
+          "name": "United States Geological Survey",
+          "abbreviation": "USGS",
+          "country": "United States of America (US)"
+        }
+      ],
+      "selection_stage": "cell_seed_5_0"
+    },
+    {
+      "code": "BSL",
+      "name": "Stennis Space Center (Bay St. Louis)",
+      "lat": 30.35,
+      "lon": -89.64,
+      "elevation_m": 8.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 39.304637,
+      "mlon": -18.985165,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "U.S. Geological Survey",
+      "institutes": [
+        {
+          "name": "United States Geological Survey",
+          "abbreviation": "USGS",
+          "country": "United States of America (US)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "CBB",
+      "name": "Cambridge Bay",
+      "lat": 69.123,
+      "lon": -105.031,
+      "elevation_m": 20.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 76.167075,
+      "mlon": -52.89898,
+      "train_months_2012_2021": 108,
+      "train_month_coverage": 0.9,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 0,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Geological Survey of Canada",
+      "institutes": [
+        {
+          "name": "Geological Survey of Canada",
+          "abbreviation": "GSC",
+          "country": "Canada (CA)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "CBI",
+      "name": "Chichijima",
+      "lat": 27.096,
+      "lon": 142.185,
+      "elevation_m": 155.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 19.263867,
+      "mlon": -147.378716,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": false,
+      "acknowledgement": "Kakioka Magnetic Observatory, Japan Meteorological Agency_x000D_\r\nhttp://www.kakioka-jma.go.jp/en/index.html",
+      "institutes": [],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "CKI",
+      "name": "Cocos (Keeling) Islands",
+      "lat": -12.1875,
+      "lon": 96.8336,
+      "elevation_m": 2.7,
+      "geodetic_datum": "WGS 84",
+      "mlat": -21.433625,
+      "mlon": 168.981684,
+      "train_months_2012_2021": 108,
+      "train_month_coverage": 0.9,
+      "train_months_by_year": {
+        "2012": 0,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": null,
+      "institutes": [
+        {
+          "name": "Geoscience Australia",
+          "abbreviation": "GA",
+          "country": "Australia (AU)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "CLF",
+      "name": "Chambon-la-Foret",
+      "lat": 48.025,
+      "lon": 2.26,
+      "elevation_m": 145.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 49.627196,
+      "mlon": 85.583316,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Institute de Physique du Globe de Paris",
+      "institutes": [
+        {
+          "name": "Institut de Physique du Globe de Paris",
+          "abbreviation": "IPGP",
+          "country": "France (FR)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "CNB",
+      "name": "Canberra",
+      "lat": -35.32,
+      "lon": 149.36,
+      "elevation_m": 859.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -42.024171,
+      "mlon": -132.649106,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Australian Geological Survey Organisation",
+      "institutes": [
+        {
+          "name": "Geoscience Australia",
+          "abbreviation": "GA",
+          "country": "Australia (AU)"
+        }
+      ],
+      "selection_stage": "cell_seed_1_5"
+    },
+    {
+      "code": "CSY",
+      "name": "Casey Station",
+      "lat": -66.283,
+      "lon": 110.533,
+      "elevation_m": 41.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -75.669585,
+      "mlon": -174.774709,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Antarctic Division, Tasmania, Australia",
+      "institutes": [
+        {
+          "name": "Geoscience Australia",
+          "abbreviation": "GA",
+          "country": "Australia (AU)"
+        }
+      ],
+      "selection_stage": "cell_seed_0_4"
+    },
+    {
+      "code": "CTA",
+      "name": "Charters Towers",
+      "lat": -20.09,
+      "lon": 146.264,
+      "elevation_m": 370.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -27.27781,
+      "mlon": -138.381256,
+      "train_months_2012_2021": 112,
+      "train_month_coverage": 0.933333,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 11,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 9,
+        "2020": 8,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Australian Geological Survey Organisation",
+      "institutes": [
+        {
+          "name": "Geoscience Australia",
+          "abbreviation": "GA",
+          "country": "Australia (AU)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "ESK",
+      "name": "Eskdalemuir",
+      "lat": 55.314,
+      "lon": -3.206,
+      "elevation_m": 245.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 57.548205,
+      "mlon": 83.321385,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "British Geological Survey",
+      "institutes": [
+        {
+          "name": "British Geological Survey",
+          "abbreviation": "BGS",
+          "country": "United Kingdom of Great Britain and N Ireland (GB)"
+        }
+      ],
+      "selection_stage": "cell_seed_5_2"
+    },
+    {
+      "code": "EYR",
+      "name": "Eyrewell",
+      "lat": -43.474,
+      "lon": 172.393,
+      "elevation_m": 102.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -46.783819,
+      "mlon": -106.043245,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Institute of Geological  Nuclear Sciences Ltd, Wellington, New Zealand",
+      "institutes": [
+        {
+          "name": "Institute of Geological and Nuclear Sciences Limited",
+          "abbreviation": "GNS",
+          "country": "New Zealand (NZ)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "FCC",
+      "name": "Fort Churchill",
+      "lat": 58.759,
+      "lon": -94.088,
+      "elevation_m": 15.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 67.285022,
+      "mlon": -29.357104,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Geological Survey of Canada",
+      "institutes": [
+        {
+          "name": "Geological Survey of Canada",
+          "abbreviation": "GSC",
+          "country": "Canada (CA)"
+        }
+      ],
+      "selection_stage": "cell_seed_5_1"
+    },
+    {
+      "code": "FRD",
+      "name": "Fredericksburg",
+      "lat": 38.21,
+      "lon": -77.367,
+      "elevation_m": 69.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 47.584019,
+      "mlon": -5.462506,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "U.S. Geological Survey",
+      "institutes": [
+        {
+          "name": "United States Geological Survey",
+          "abbreviation": "USGS",
+          "country": "United States of America (US)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "FRN",
+      "name": "Fresno",
+      "lat": 37.09,
+      "lon": -119.72,
+      "elevation_m": 331.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 43.144239,
+      "mlon": -53.138971,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "U.S. Geological Survey",
+      "institutes": [
+        {
+          "name": "United States Geological Survey",
+          "abbreviation": "USGS",
+          "country": "United States of America (US)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "FUQ",
+      "name": "Fuquene",
+      "lat": 5.47,
+      "lon": -73.737,
+      "elevation_m": 2543.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 14.878888,
+      "mlon": -1.088992,
+      "train_months_2012_2021": 94,
+      "train_month_coverage": 0.783333,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 11,
+        "2017": 10,
+        "2018": 8,
+        "2019": 11,
+        "2020": 6,
+        "2021": 0
+      },
+      "intermagnet": false,
+      "acknowledgement": "Instituto Geografico 'Agustin Codazzi', Bogota, Colombia",
+      "institutes": [],
+      "selection_stage": "cell_seed_3_1"
+    },
+    {
+      "code": "GAN",
+      "name": "Gan International Airport",
+      "lat": -0.6946,
+      "lon": 73.15374,
+      "elevation_m": 2.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -8.466841,
+      "mlon": 145.406741,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": null,
+      "institutes": [
+        {
+          "name": "ETH Zürich, Institut für Geophysik",
+          "abbreviation": "ETH",
+          "country": "Switzerland (CH)"
+        }
+      ],
+      "selection_stage": "cell_seed_2_4"
+    },
+    {
+      "code": "GDH",
+      "name": "Qeqertarsuaq (Godhavn)",
+      "lat": 69.252,
+      "lon": -53.533,
+      "elevation_m": 24.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 77.763769,
+      "mlon": 33.245392,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Remote Sensing and Geomagnetism, Danish Meteorological Institute",
+      "institutes": [
+        {
+          "name": "DTU Space, National Space Institute, Technical University of Denmark",
+          "abbreviation": "DTU",
+          "country": "Denmark (DK)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "GNG",
+      "name": "Gingin",
+      "lat": -31.356,
+      "lon": 115.715,
+      "elevation_m": 50.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -40.653455,
+      "mlon": -170.541802,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": null,
+      "institutes": [
+        {
+          "name": "Geoscience Australia",
+          "abbreviation": "GA",
+          "country": "Australia (AU)"
+        }
+      ],
+      "selection_stage": "cell_seed_1_4"
+    },
+    {
+      "code": "GUA",
+      "name": "Guam",
+      "lat": 13.59,
+      "lon": 144.87,
+      "elevation_m": 140.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 6.073666,
+      "mlon": -143.435297,
+      "train_months_2012_2021": 108,
+      "train_month_coverage": 0.9,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 0
+      },
+      "intermagnet": true,
+      "acknowledgement": "U.S. Geological Survey",
+      "institutes": [
+        {
+          "name": "United States Geological Survey",
+          "abbreviation": "USGS",
+          "country": "United States of America (US)"
+        }
+      ],
+      "selection_stage": "cell_seed_3_5"
+    },
+    {
+      "code": "GUI",
+      "name": "Guimar",
+      "lat": 28.321,
+      "lon": -16.441,
+      "elevation_m": 868.2,
+      "geodetic_datum": "WGS 84",
+      "mlat": 33.231042,
+      "mlon": 61.036511,
+      "train_months_2012_2021": 115,
+      "train_month_coverage": 0.958333,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 9,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 10,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Instituto Geografico Nacional_x000D_\r\nServicio de Geomagnetismo_x000D_\r\nSpain",
+      "institutes": [
+        {
+          "name": "Instituto Geografico Nacional",
+          "abbreviation": "IGNS",
+          "country": "Spain (ES)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "HBK",
+      "name": "Hartebeesthoek",
+      "lat": -25.88,
+      "lon": 27.71,
+      "elevation_m": 1555.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -27.202942,
+      "mlon": 95.7239,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "South African National Space Agency (SANSA) Space Science (SSS). Permission must be obtained for commercial use.",
+      "institutes": [
+        {
+          "name": "South African National Space Agency",
+          "abbreviation": "SANSA",
+          "country": "South Africa (ZA)"
+        }
+      ],
+      "selection_stage": "cell_seed_1_3"
+    },
+    {
+      "code": "HRN",
+      "name": "Hornsund",
+      "lat": 77.0,
+      "lon": 15.55,
+      "elevation_m": 15.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 74.236947,
+      "mlon": 124.140207,
+      "train_months_2012_2021": 119,
+      "train_month_coverage": 0.991667,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 11,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Institute of Geophysics Polish Academy of Sciences",
+      "institutes": [
+        {
+          "name": "Institute of Geophysics Polish Academy of Sciences",
+          "abbreviation": "PAS",
+          "country": "Poland (PL)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "HUA",
+      "name": "Huancayo",
+      "lat": -12.05,
+      "lon": -75.33,
+      "elevation_m": 3313.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -2.649279,
+      "mlon": -2.594628,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Instituto Geofisico del Peru",
+      "institutes": [
+        {
+          "name": "Instituto Geofisico del Perú",
+          "abbreviation": "IGP",
+          "country": "Peru (PE)"
+        }
+      ],
+      "selection_stage": "cell_seed_2_1"
+    },
+    {
+      "code": "IQA",
+      "name": "Iqaluit",
+      "lat": 63.753,
+      "lon": -68.518,
+      "elevation_m": 67.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 73.125855,
+      "mlon": 6.347982,
+      "train_months_2012_2021": 106,
+      "train_month_coverage": 0.883333,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 10,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 0
+      },
+      "intermagnet": true,
+      "acknowledgement": "Geological Survey of Canada",
+      "institutes": [
+        {
+          "name": "Geological Survey of Canada",
+          "abbreviation": "GSC",
+          "country": "Canada (CA)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "IRT",
+      "name": "Irkutsk (Patrony)",
+      "lat": 52.17,
+      "lon": 104.45,
+      "elevation_m": 478.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 42.769287,
+      "mlon": 177.602234,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Institute of Solar-Terrestrial Physics_x000D_\r\nIrkutsk,Russia",
+      "institutes": [],
+      "selection_stage": "cell_seed_5_4"
+    },
+    {
+      "code": "IZN",
+      "name": "Iznik",
+      "lat": 40.5,
+      "lon": 29.72,
+      "elevation_m": 256.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 37.880021,
+      "mlon": 109.792986,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Iznik  Geomagnetic Observatory, Bogazici University Kandilli Observatory and E.R.I",
+      "institutes": [
+        {
+          "name": "Earthquake Research Institute",
+          "abbreviation": "KEORI",
+          "country": "Turkey (TR)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "KDU",
+      "name": "Kakadu",
+      "lat": -12.69,
+      "lon": 132.47,
+      "elevation_m": 14.6,
+      "geodetic_datum": "WGS 84",
+      "mlat": -21.168446,
+      "mlon": -153.601966,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Australian Geological Survey Organisation",
+      "institutes": [
+        {
+          "name": "Geoscience Australia",
+          "abbreviation": "GA",
+          "country": "Australia (AU)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "KEP",
+      "name": "King Edward Point",
+      "lat": -54.2821,
+      "lon": -36.4929,
+      "elevation_m": 7.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -46.380205,
+      "mlon": 29.975957,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "British Geological Survey",
+      "institutes": [
+        {
+          "name": "British Geological Survey",
+          "abbreviation": "BGS",
+          "country": "United Kingdom of Great Britain and N Ireland (GB)"
+        }
+      ],
+      "selection_stage": "cell_seed_0_2"
+    },
+    {
+      "code": "KNY",
+      "name": "Kanoya",
+      "lat": 31.42,
+      "lon": 130.88,
+      "elevation_m": 107.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 22.7301,
+      "mlon": -158.295656,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Kakioka Magnetic Observatory, Japan Meteorological Agency_x000D_\r\nhttp://www.kakioka-jma.go.jp/en/index.html",
+      "institutes": [
+        {
+          "name": "Japan Meterological Agency",
+          "abbreviation": "JMA",
+          "country": "Japan (JP)"
+        }
+      ],
+      "selection_stage": "cell_seed_4_5"
+    },
+    {
+      "code": "KNZ",
+      "name": "Kanozan",
+      "lat": 35.256,
+      "lon": 139.956,
+      "elevation_m": 342.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 27.195339,
+      "mlon": -150.322894,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": false,
+      "acknowledgement": "GeoSpatial Information Authority of Japan_x000D_\r\nhttp://www.gsi.go.jp/ENGLISH/index.html",
+      "institutes": [],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "KOU",
+      "name": "Kourou",
+      "lat": 5.21,
+      "lon": -52.73,
+      "elevation_m": 10.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 14.042702,
+      "mlon": 20.502781,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Institute de Physique du Globe de Paris",
+      "institutes": [
+        {
+          "name": "Institut de Physique du Globe de Paris",
+          "abbreviation": "IPGP",
+          "country": "France (FR)"
+        }
+      ],
+      "selection_stage": "cell_seed_3_2"
+    },
+    {
+      "code": "LRM",
+      "name": "Learmonth",
+      "lat": -22.22,
+      "lon": 114.1,
+      "elevation_m": 4.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -31.559334,
+      "mlon": -172.631254,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Australian Geological Survey Organisation",
+      "institutes": [
+        {
+          "name": "Geoscience Australia",
+          "abbreviation": "GA",
+          "country": "Australia (AU)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "LRV",
+      "name": "Leirvogur",
+      "lat": 64.183,
+      "lon": -21.7,
+      "elevation_m": 5.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 68.89254,
+      "mlon": 69.975874,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": false,
+      "acknowledgement": "Science Institute, University of Iceland",
+      "institutes": [],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "LSA",
+      "name": "Lhasa",
+      "lat": 29.633,
+      "lon": 91.033,
+      "elevation_m": 3658.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 20.571129,
+      "mlon": 164.907642,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": false,
+      "acknowledgement": "State Seismological Bureau, Beijing, China",
+      "institutes": [],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "MAW",
+      "name": "Mawson",
+      "lat": -67.6,
+      "lon": 62.88,
+      "elevation_m": 12.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -73.056019,
+      "mlon": 113.722103,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Australian Geological Survey Organisation",
+      "institutes": [
+        {
+          "name": "Geoscience Australia",
+          "abbreviation": "GA",
+          "country": "Australia (AU)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "MCQ",
+      "name": "Macquarie Island",
+      "lat": -54.5,
+      "lon": 158.95,
+      "elevation_m": 4.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -59.552983,
+      "mlon": -116.04537,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Australian Geological Survey Organisation",
+      "institutes": [
+        {
+          "name": "Geoscience Australia",
+          "abbreviation": "GA",
+          "country": "Australia (AU)"
+        }
+      ],
+      "selection_stage": "cell_seed_0_5"
+    },
+    {
+      "code": "MEA",
+      "name": "Meanook",
+      "lat": 54.616,
+      "lon": -113.347,
+      "elevation_m": 700.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 61.179287,
+      "mlon": -51.514691,
+      "train_months_2012_2021": 117,
+      "train_month_coverage": 0.975,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 9
+      },
+      "intermagnet": true,
+      "acknowledgement": "Geological Survey of Canada",
+      "institutes": [
+        {
+          "name": "Geological Survey of Canada",
+          "abbreviation": "GSC",
+          "country": "Canada (CA)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "MMB",
+      "name": "Memambetsu",
+      "lat": 43.91,
+      "lon": 144.19,
+      "elevation_m": 42.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 36.153991,
+      "mlon": -147.632669,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Kakioka Magnetic Observatory, Japan Meteorological Agency_x000D_\r\nhttp://www.kakioka-jma.go.jp/en/index.html",
+      "institutes": [
+        {
+          "name": "Japan Meterological Agency",
+          "abbreviation": "JMA",
+          "country": "Japan (JP)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "MOS",
+      "name": "Krasnaya Pakhra (Moscow)",
+      "lat": 55.467,
+      "lon": 37.317,
+      "elevation_m": 200.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 51.353756,
+      "mlon": 121.460929,
+      "train_months_2012_2021": 119,
+      "train_month_coverage": 0.991667,
+      "train_months_by_year": {
+        "2012": 11,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": false,
+      "acknowledgement": null,
+      "institutes": [],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "NVS",
+      "name": "Novosibirsk (Klyuchi)",
+      "lat": 54.85,
+      "lon": 83.23,
+      "elevation_m": 130.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 46.112993,
+      "mlon": 160.185206,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": null,
+      "institutes": [
+        {
+          "name": "The Trofimuk Institute of Petroleum Geology and Geophysics, Siberian Branch of the Russian Academy of Sciences",
+          "abbreviation": "IPGG SB RAS",
+          "country": null
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "PET",
+      "name": "Paratunka (Petropavlovsk)",
+      "lat": 52.971,
+      "lon": 158.248,
+      "elevation_m": 50.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 46.512375,
+      "mlon": -137.206401,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Russian Academy of Sciences,Far Eastern Branch",
+      "institutes": [
+        {
+          "name": "Institute of Cosmophysical Researches and Radio Wave Propagation-RAS",
+          "abbreviation": "IKIR",
+          "country": "Russian Federation (RU)"
+        }
+      ],
+      "selection_stage": "cell_seed_5_5"
+    },
+    {
+      "code": "PIL",
+      "name": "Pilar",
+      "lat": -31.667,
+      "lon": -63.881,
+      "elevation_m": 336.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -22.357892,
+      "mlon": 8.092509,
+      "train_months_2012_2021": 118,
+      "train_month_coverage": 0.983333,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 11,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 11,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Servicio Meteorologico Nacional, Centro de Geophysica, Argentina",
+      "institutes": [
+        {
+          "name": "Servicio Meteorológico Nacional",
+          "abbreviation": "SMN",
+          "country": "Argentina (AR)"
+        }
+      ],
+      "selection_stage": "cell_seed_1_1"
+    },
+    {
+      "code": "PPT",
+      "name": "Pamatai (Papeete)",
+      "lat": -17.567,
+      "lon": -149.574,
+      "elevation_m": 357.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -15.213287,
+      "mlon": -74.20764,
+      "train_months_2012_2021": 109,
+      "train_month_coverage": 0.908333,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 6,
+        "2020": 7,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Institut de physique du globe de Paris (IPGP)",
+      "institutes": [
+        {
+          "name": "Institut de Physique du Globe de Paris",
+          "abbreviation": "IPGP",
+          "country": "France (FR)"
+        }
+      ],
+      "selection_stage": "cell_seed_2_0"
+    },
+    {
+      "code": "PST",
+      "name": "Port Stanley",
+      "lat": -51.7,
+      "lon": -57.89,
+      "elevation_m": 135.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -42.550049,
+      "mlon": 12.401561,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "British Geological Survey",
+      "institutes": [
+        {
+          "name": "British Geological Survey",
+          "abbreviation": "BGS",
+          "country": "United Kingdom of Great Britain and N Ireland (GB)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "SBA",
+      "name": "Scott Base",
+      "lat": -77.829,
+      "lon": 166.671,
+      "elevation_m": 130.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -79.094536,
+      "mlon": -73.478329,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Institute of Geological  Nuclear Sciences Ltd, Wellington, New Zealand",
+      "institutes": [
+        {
+          "name": "Institute of Geological and Nuclear Sciences Limited",
+          "abbreviation": "GNS",
+          "country": "New Zealand (NZ)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "SBL",
+      "name": "Sable Island",
+      "lat": 43.9321,
+      "lon": -60.0095,
+      "elevation_m": 5.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 53.068332,
+      "mlon": 15.24152,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "The results presented in this paper rely on the data collected at Sable Island observatory, operated by the British Geological Survey and Sable Offshore Energy with support from Sperry Drilling Services, Halliburton.*** IMPORTANT ***These data may not be used for commercial purposes without the express permission of the British Geological Survey.",
+      "institutes": [
+        {
+          "name": "British Geological Survey",
+          "abbreviation": "BGS",
+          "country": "United Kingdom of Great Britain and N Ireland (GB)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "SFS",
+      "name": "San Fernando",
+      "lat": 36.667,
+      "lon": -5.945,
+      "elevation_m": 111.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 39.861238,
+      "mlon": 73.740075,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Real Instituto y Observatorio de la Armada, Seccion de Geofisica",
+      "institutes": [
+        {
+          "name": "Real Instituto y Observatorio de la Armada",
+          "abbreviation": "ROA",
+          "country": "Spain (ES)"
+        }
+      ],
+      "selection_stage": "cell_seed_4_2"
+    },
+    {
+      "code": "SHE",
+      "name": "Saint Helena",
+      "lat": -15.961,
+      "lon": -5.747,
+      "elevation_m": 586.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -12.104064,
+      "mlon": 64.781493,
+      "train_months_2012_2021": 116,
+      "train_month_coverage": 0.966667,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 8,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": null,
+      "institutes": [
+        {
+          "name": "GFZ Helmholtz Centre for Geosciences",
+          "abbreviation": "GFZ",
+          "country": "Germany (DE)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "SHU",
+      "name": "Shumagin",
+      "lat": 55.35,
+      "lon": -160.46,
+      "elevation_m": 80.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 54.604191,
+      "mlon": -101.228043,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "U.S. Geological Survey",
+      "institutes": [
+        {
+          "name": "United States Geological Survey",
+          "abbreviation": "USGS",
+          "country": "United States of America (US)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "SIT",
+      "name": "Sitka",
+      "lat": 57.06,
+      "lon": -135.33,
+      "elevation_m": 24.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 60.318631,
+      "mlon": -77.256335,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "U.S. Geological Survey",
+      "institutes": [
+        {
+          "name": "United States Geological Survey",
+          "abbreviation": "USGS",
+          "country": "United States of America (US)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "TAM",
+      "name": "Tamanrasset",
+      "lat": 22.79,
+      "lon": 5.53,
+      "elevation_m": 1373.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 24.38984,
+      "mlon": 82.269595,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Centre de Recherche en Astronomie_x000D_\r\nAstrophysique et Geophysique, Algeria",
+      "institutes": [
+        {
+          "name": "Centre de Recherche en Astronomie, Astrophysique et Geophysique",
+          "abbreviation": "CRAAG",
+          "country": "Algeria (DZ)"
+        },
+        {
+          "name": "Institut de Physique du Globe de Paris",
+          "abbreviation": "IPGP",
+          "country": "France (FR)"
+        }
+      ],
+      "selection_stage": "cell_seed_3_3"
+    },
+    {
+      "code": "TDC",
+      "name": "Tristan da Cunha",
+      "lat": -37.067,
+      "lon": -12.316,
+      "elevation_m": 41.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -32.013669,
+      "mlon": 54.878913,
+      "train_months_2012_2021": 97,
+      "train_month_coverage": 0.808333,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 10,
+        "2017": 0,
+        "2018": 3,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "National Space Institute at the Technical University of Denmark",
+      "institutes": [
+        {
+          "name": "DTU Space, National Space Institute, Technical University of Denmark",
+          "abbreviation": "DTU",
+          "country": "Denmark (DK)"
+        },
+        {
+          "name": "GFZ Helmholtz Centre for Geosciences",
+          "abbreviation": "GFZ",
+          "country": "Germany (DE)"
+        }
+      ],
+      "selection_stage": "cell_seed_1_2"
+    },
+    {
+      "code": "THL",
+      "name": "Qaanaaq (Thule)",
+      "lat": 77.47,
+      "lon": -69.227,
+      "elevation_m": 57.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 86.813458,
+      "mlon": 13.594646,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Remote Sensing and Geomagnetism, Danish Meteorological Institute",
+      "institutes": [
+        {
+          "name": "DTU Space, National Space Institute, Technical University of Denmark",
+          "abbreviation": "DTU",
+          "country": "Denmark (DK)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "TSU",
+      "name": "Tsumeb",
+      "lat": -19.202,
+      "lon": 17.584,
+      "elevation_m": 1273.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -18.976724,
+      "mlon": 87.000126,
+      "train_months_2012_2021": 118,
+      "train_month_coverage": 0.983333,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 10,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "South African National Space Agency (SANSA) Space Science (SSS). Permission must be obtained for commercial use.",
+      "institutes": [
+        {
+          "name": "South African National Space Agency",
+          "abbreviation": "SANSA",
+          "country": "South Africa (ZA)"
+        }
+      ],
+      "selection_stage": "cell_seed_2_3"
+    },
+    {
+      "code": "TUC",
+      "name": "Tucson",
+      "lat": 32.17,
+      "lon": -110.73,
+      "elevation_m": 946.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 39.3649,
+      "mlon": -42.44089,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "U.S. Geological Survey",
+      "institutes": [
+        {
+          "name": "United States Geological Survey",
+          "abbreviation": "USGS",
+          "country": "United States of America (US)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "UPS",
+      "name": "Uppsala (Fiby)",
+      "lat": 59.903,
+      "lon": 17.353,
+      "elevation_m": 50.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 58.593031,
+      "mlon": 105.783592,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Geological Survey of Sweden (SGU)",
+      "institutes": [
+        {
+          "name": "Geological Survey of Sweden",
+          "abbreviation": "SGU",
+          "country": "Sweden (SE)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "VIC",
+      "name": "Victoria",
+      "lat": 48.52,
+      "lon": -123.42,
+      "elevation_m": 197.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 53.866087,
+      "mlon": -60.426683,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Geological Survey of Canada",
+      "institutes": [
+        {
+          "name": "Geological Survey of Canada",
+          "abbreviation": "GSC",
+          "country": "Canada (CA)"
+        }
+      ],
+      "selection_stage": "cell_seed_4_0"
+    },
+    {
+      "code": "VNA",
+      "name": "Neumayer Station III",
+      "lat": -70.683,
+      "lon": -8.282,
+      "elevation_m": 46.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -65.179905,
+      "mlon": 45.288908,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "Alfred-Wegener-Institute _x000D_ for Polar Marine Research_x000D_ Bremerhaven, Germany",
+      "institutes": [
+        {
+          "name": "Alfred-Wegener-Institute, Helmholtz Centre for Polar and Marine Research",
+          "abbreviation": "AWI",
+          "country": "Germany (DE)"
+        },
+        {
+          "name": "GFZ Helmholtz Centre for Geosciences",
+          "abbreviation": "GFZ",
+          "country": "Germany (DE)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "VSS",
+      "name": "Vassouras",
+      "lat": -22.4,
+      "lon": -43.65,
+      "elevation_m": 457.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": -14.108785,
+      "mlon": 27.555178,
+      "train_months_2012_2021": 118,
+      "train_month_coverage": 0.983333,
+      "train_months_by_year": {
+        "2012": 10,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "CNPq - Observatorio Nacional, Rio de Janeiro, Brazil",
+      "institutes": [
+        {
+          "name": "Observatorio Nacional",
+          "abbreviation": "ON",
+          "country": "Brazil (BR)"
+        },
+        {
+          "name": "GFZ Helmholtz Centre for Geosciences",
+          "abbreviation": "GFZ",
+          "country": "Germany (DE)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    },
+    {
+      "code": "WMQ",
+      "name": "Urumqi",
+      "lat": 43.81,
+      "lon": 87.71,
+      "elevation_m": 908.0,
+      "geodetic_datum": "WGS 84",
+      "mlat": 34.876071,
+      "mlon": 162.829167,
+      "train_months_2012_2021": 120,
+      "train_month_coverage": 1.0,
+      "train_months_by_year": {
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 12
+      },
+      "intermagnet": true,
+      "acknowledgement": "State Seismological Bureau, Beijing, China",
+      "institutes": [
+        {
+          "name": "China Earthquake Administration",
+          "abbreviation": "CEA",
+          "country": "China (CN)"
+        }
+      ],
+      "selection_stage": "greedy_spatial_coverage"
+    }
+  ]
+}

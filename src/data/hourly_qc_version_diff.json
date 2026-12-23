@@ -1,0 +1,165 @@
+{
+  "hourly_npz_file_sha256": "448a6209b5d61e772548abbdf796d4522139c316475aeb483bcefb800f8efd6c",
+  "hourly_npz_bytes": 75455376,
+  "hourly_qc_npz_file_sha256": "38f557e8b96798c68cb6e76bd4c40f37dd16cde8a8b5b44164f3eef08916c9df",
+  "hourly_qc_npz_bytes": 75299866,
+  "per_array_sha256_hourly": {
+    "time": "093b5e8110eae067db6cf9135ca9be2a6c8aa6e08b273c1d196e965b3571ee66",
+    "codes": "7b4d3eebe14c597b055c3b579ba80c0bb28d9012d18a559d2404f41c4dc16673",
+    "lat": "c47b11ed04474ec1bbdfcdd295e630a77b4f2619756cb98109c1811c4c690a8b",
+    "lon": "448f0dd2ec5c5e758b8668aa09b3253ee38178a1b638508cb307d8564995a7f8",
+    "mlat": "3ed3a5cef78af4cf41b2ee13731581660c887a48531be24103c4c33cf8e4aa77",
+    "mlon": "098e95412c303c1d2defa06f13499878141a9e53efca0fef3deaacf3a6da0a41",
+    "B": "5f4b0279d851315005e5137f0c6d02a33f5f27ff74234c59d370e640be25f61d",
+    "dst": "61e5361edec64d90eacd6228a931b37f036fc7467a03e3924036ecb54f3cf54d",
+    "bz": "ecf0bdf88ab57db218beb1529ed3e5825187b88e51b884b87c099e330b95eccb",
+    "speed": "68ba5dc81160cead9f040c5b15f2252fd65cb9bbf1645292b4f1df2e802a09e3",
+    "density": "2ab54273c1f5ba1f3ccb70ce06a639aa6cd3ba69874282b264c8880e202a7fb0",
+    "pressure": "cb8d2399498398c5859d20b8a9631ef1d5e338b1cf6c63eb4cd9a01ea5e8e257"
+  },
+  "per_array_sha256_hourly_qc": {
+    "time": "093b5e8110eae067db6cf9135ca9be2a6c8aa6e08b273c1d196e965b3571ee66",
+    "codes": "7b4d3eebe14c597b055c3b579ba80c0bb28d9012d18a559d2404f41c4dc16673",
+    "lat": "c47b11ed04474ec1bbdfcdd295e630a77b4f2619756cb98109c1811c4c690a8b",
+    "lon": "448f0dd2ec5c5e758b8668aa09b3253ee38178a1b638508cb307d8564995a7f8",
+    "mlat": "3ed3a5cef78af4cf41b2ee13731581660c887a48531be24103c4c33cf8e4aa77",
+    "mlon": "098e95412c303c1d2defa06f13499878141a9e53efca0fef3deaacf3a6da0a41",
+    "B": "1414d6907834ef6e8e899fbdc3048435051bf4bbc494d1be2fb8363666470028",
+    "dst": "61e5361edec64d90eacd6228a931b37f036fc7467a03e3924036ecb54f3cf54d",
+    "bz": "ecf0bdf88ab57db218beb1529ed3e5825187b88e51b884b87c099e330b95eccb",
+    "speed": "68ba5dc81160cead9f040c5b15f2252fd65cb9bbf1645292b4f1df2e802a09e3",
+    "density": "2ab54273c1f5ba1f3ccb70ce06a639aa6cd3ba69874282b264c8880e202a7fb0",
+    "pressure": "cb8d2399498398c5859d20b8a9631ef1d5e338b1cf6c63eb4cd9a01ea5e8e257"
+  },
+  "per_array_status": {
+    "time": "IDENTICAL",
+    "codes": "IDENTICAL",
+    "lat": "IDENTICAL",
+    "lon": "IDENTICAL",
+    "mlat": "IDENTICAL",
+    "mlon": "IDENTICAL",
+    "B": "MODIFIED",
+    "dst": "IDENTICAL",
+    "bz": "IDENTICAL",
+    "speed": "IDENTICAL",
+    "density": "IDENTICAL",
+    "pressure": "IDENTICAL"
+  },
+  "max_value_diff_on_unmasked": 0.0,
+  "total_masked_station_hours": 19911,
+  "masked_by_station": {
+    "MOS": 19911
+  },
+  "post_qc_coverage": {
+    "train_2012_2021": 0.961,
+    "val_2022": 0.8273,
+    "test_2023_2024": 0.7017,
+    "overall_2012_2024": 0.9108,
+    "by_year": {
+      "2012": {
+        "mean_station_coverage": 0.9556,
+        "median_station_coverage": 0.9983,
+        "stations_ge_90pct": 64,
+        "stations_ge_50pct": 66,
+        "stations_with_any_data": 66,
+        "mean_active_stations_per_hour": 64.98
+      },
+      "2013": {
+        "mean_station_coverage": 0.9493,
+        "median_station_coverage": 0.9972,
+        "stations_ge_90pct": 62,
+        "stations_ge_50pct": 66,
+        "stations_with_any_data": 66,
+        "mean_active_stations_per_hour": 64.56
+      },
+      "2014": {
+        "mean_station_coverage": 0.9793,
+        "median_station_coverage": 0.9975,
+        "stations_ge_90pct": 65,
+        "stations_ge_50pct": 67,
+        "stations_with_any_data": 68,
+        "mean_active_stations_per_hour": 66.59
+      },
+      "2015": {
+        "mean_station_coverage": 0.9815,
+        "median_station_coverage": 0.9974,
+        "stations_ge_90pct": 64,
+        "stations_ge_50pct": 68,
+        "stations_with_any_data": 68,
+        "mean_active_stations_per_hour": 66.74
+      },
+      "2016": {
+        "mean_station_coverage": 0.9784,
+        "median_station_coverage": 0.9983,
+        "stations_ge_90pct": 64,
+        "stations_ge_50pct": 68,
+        "stations_with_any_data": 68,
+        "mean_active_stations_per_hour": 66.53
+      },
+      "2017": {
+        "mean_station_coverage": 0.958,
+        "median_station_coverage": 0.9949,
+        "stations_ge_90pct": 63,
+        "stations_ge_50pct": 66,
+        "stations_with_any_data": 67,
+        "mean_active_stations_per_hour": 65.14
+      },
+      "2018": {
+        "mean_station_coverage": 0.9575,
+        "median_station_coverage": 0.995,
+        "stations_ge_90pct": 63,
+        "stations_ge_50pct": 66,
+        "stations_with_any_data": 68,
+        "mean_active_stations_per_hour": 65.11
+      },
+      "2019": {
+        "mean_station_coverage": 0.9608,
+        "median_station_coverage": 0.9963,
+        "stations_ge_90pct": 62,
+        "stations_ge_50pct": 67,
+        "stations_with_any_data": 68,
+        "mean_active_stations_per_hour": 65.33
+      },
+      "2020": {
+        "mean_station_coverage": 0.9556,
+        "median_station_coverage": 0.9969,
+        "stations_ge_90pct": 61,
+        "stations_ge_50pct": 67,
+        "stations_with_any_data": 68,
+        "mean_active_stations_per_hour": 64.98
+      },
+      "2021": {
+        "mean_station_coverage": 0.9338,
+        "median_station_coverage": 0.9969,
+        "stations_ge_90pct": 60,
+        "stations_ge_50pct": 65,
+        "stations_with_any_data": 65,
+        "mean_active_stations_per_hour": 63.5
+      },
+      "2022": {
+        "mean_station_coverage": 0.8273,
+        "median_station_coverage": 0.9884,
+        "stations_ge_90pct": 50,
+        "stations_ge_50pct": 58,
+        "stations_with_any_data": 59,
+        "mean_active_stations_per_hour": 56.26
+      },
+      "2023": {
+        "mean_station_coverage": 0.7861,
+        "median_station_coverage": 0.986,
+        "stations_ge_90pct": 53,
+        "stations_ge_50pct": 55,
+        "stations_with_any_data": 55,
+        "mean_active_stations_per_hour": 53.46
+      },
+      "2024": {
+        "mean_station_coverage": 0.6174,
+        "median_station_coverage": 0.9827,
+        "stations_ge_90pct": 42,
+        "stations_ge_50pct": 42,
+        "stations_with_any_data": 43,
+        "mean_active_stations_per_hour": 41.98
+      }
+    }
+  }
+}

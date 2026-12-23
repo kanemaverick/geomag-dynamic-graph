@@ -1,0 +1,22 @@
+all_1997_2008 AE matched 105192 ties 1714 ties-to-even discrepancies 880 hourly AU-AL discrepancies 26112
+train_1997_2004 AE matched 70128 ties 1163 ties-to-even discrepancies 595 hourly AU-AL discrepancies 17437
+validation_2005 AE matched 8760 ties 132 ties-to-even discrepancies 64 hourly AU-AL discrepancies 2137
+test_2006_2008 AE matched 26304 ties 419 ties-to-even discrepancies 221 hourly AU-AL discrepancies 6538
+PASS 144 calendar months, 12 years, four periods, three indices and annual AE hashes.
+AE Kyoto offset h -1 compared 26303 equal 748 MAE nT 55.87427289662776
+AE Kyoto offset h 0 compared 26304 equal 26304 MAE nT 0.0
+AE Kyoto offset h 1 compared 26303 equal 748 MAE nT 55.87427289662776
+PASS basdata/omni_sources,interface,omni_yearly -> aecheck/frozen,version,edition,rounding -> polar configs
+PRVAE/E02, code 10 6311520 minutes, 105192 hours, 26112 hourly AE vs rounded AU-AL differences
+PASS substorm/metadata/data_quality_summary.csv, >=98% raw vs 1-decimal 21 22
+test_labels (__main__.TestAudit) ... ok
+test_metrics (__main__.TestAudit) ... ok
+test_shift (__main__.TestAudit) ... ok
+test_signed_round (__main__.TestAudit) ... ok
+test_version (__main__.TestAudit) ... ok
+test_wdc_missing (__main__.TestAudit) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.016s
+
+OK

@@ -1,0 +1,106 @@
+
+===== RUN: python src/02_prepare_events.py --work-root . --sophie-path raw_sophie/SOPHIEdataset.csv =====
+[02_prepare_events] Using SOPHIE: <SOPHIE_DATA>/SOPHIEdataset.csv (MD5=82f9fcf273a8d0300492ee3ee7dee848)
+[02_prepare_events] Filter counts (2022):
+  year_2022                 | 0_all_rows                          :  9797
+  year_2022                 | 1_phase_eq_2                        :  3809
+  year_2022                 | 2_flag_eq_0                         :  2502
+  year_2022                 | 3_prev_phase_eq_1                   :  1287
+  year_2022                 | 4_isolated_ge_3h_any_p2             :   523
+  year_2022                 | 4b_audit_isolated_ge_3h_flag0_p2    :   701
+  year_2022                 | 5_within_2022_grid_margin           :   522
+  year_2022                 | 6_matched_control_no_replacement    :   488
+  year_2022_equinox_mar_sep | 6_matched_control_no_replacement    :    90
+[02_prepare_events] Matching audit: {"total_isolated_events_in_grid": 522, "matched_events": 488, "unmatched_events": 34, "unique_controls": 488, "without_replacement_verified": true, "min_inter_control_separation_min": 180, "median_day_gap": 3.0, "max_day_gap": 29, "quiet_rule": "No SOPHIE Phase==2 onset and no active Phase==2 interval within +/-90 min of control UTC", "min_control_separation_rule_min": 180, "equinox_mar_sep_matched": 90, "monthly_matched_counts": {"1": 30, "2": 24, "3": 30, "4": 17, "5": 23, "6": 21, "7": 48, "8": 61, "9": 60, "10": 63, "11": 53, "12": 58}, "n_unique_event_dates_matched": 260}
+
+===== RUN: python src/03_network_analysis.py --work-root . =====
+[03_network_analysis] Loaded H shape=(525600, 24), valid dH fraction=0.9670
+[03_network_analysis] Pair counts by band: {'High_High': 91, 'High_Sub': 84, 'Sub_Sub': 15, 'Mid_any': 86}
+[03_network_analysis] Evaluating 488 matched substorm-control pairs across 121 lags...
+[03_network_analysis] Network computation complete in 62.9s
+[03_network_analysis] Running 2,000-rep event-date cluster bootstrap for curves & grouped DiD...
+
+=== PRIMARY & KEY SENSITIVITY DiD RESULTS ===
+  PRIMARY_dH_causal_r>=0.7_full2022      | pre_-15_-5_vs_base_-55_-35          | N=488 (d=260) | DiD=-0.00172 [-0.00626, +0.00235] p=0.4370
+  PRIMARY_dH_causal_r>=0.7_full2022      | post_+5_+15_vs_base_-55_-35         | N=488 (d=260) | DiD=-0.00525 [-0.01039, -0.00023] p=0.0400
+  PRIMARY_dH_causal_r>=0.7_full2022      | late_post_+20_+35_vs_base_-55_-35   | N=488 (d=260) | DiD=-0.00768 [-0.01321, -0.00269] p=0.0030
+  PRIMARY_dH_causal_r>=0.7_full2022      | strict_post_+31_+45_vs_base_-55_-35 | N=488 (d=260) | DiD=-0.01035 [-0.01552, -0.00517] p=0.0000
+  SENS_dH_exclude_sophie_star_pm90m      | pre_-15_-5_vs_base_-55_-35          | N=486 (d=258) | DiD=-0.00183 [-0.00627, +0.00251] p=0.4230
+  SENS_dH_exclude_sophie_star_pm90m      | post_+5_+15_vs_base_-55_-35         | N=486 (d=258) | DiD=-0.00524 [-0.01039, +0.00001] p=0.0510
+  SENS_dH_exclude_sophie_star_pm90m      | late_post_+20_+35_vs_base_-55_-35   | N=486 (d=258) | DiD=-0.00765 [-0.01283, -0.00233] p=0.0050
+  SENS_dH_exclude_sophie_star_pm90m      | strict_post_+31_+45_vs_base_-55_-35 | N=486 (d=258) | DiD=-0.01030 [-0.01542, -0.00527] p=0.0000
+  SENS_dH_exclude_jul6_7_days            | pre_-15_-5_vs_base_-55_-35          | N=484 (d=256) | DiD=-0.00160 [-0.00602, +0.00283] p=0.4960
+  SENS_dH_exclude_jul6_7_days            | post_+5_+15_vs_base_-55_-35         | N=484 (d=256) | DiD=-0.00483 [-0.00960, +0.00026] p=0.0600
+  SENS_dH_exclude_jul6_7_days            | late_post_+20_+35_vs_base_-55_-35   | N=484 (d=256) | DiD=-0.00739 [-0.01256, -0.00241] p=0.0030
+  SENS_dH_exclude_jul6_7_days            | strict_post_+31_+45_vs_base_-55_-35 | N=484 (d=256) | DiD=-0.01007 [-0.01512, -0.00498] p=0.0010
+  SENS_H_level_causal_r>=0.7             | pre_-15_-5_vs_base_-55_-35          | N=488 (d=260) | DiD=+0.01811 [+0.00532, +0.03090] p=0.0040
+  SENS_H_level_causal_r>=0.7             | post_+5_+15_vs_base_-55_-35         | N=488 (d=260) | DiD=+0.03213 [+0.01655, +0.04742] p=0.0000
+  SENS_H_level_causal_r>=0.7             | late_post_+20_+35_vs_base_-55_-35   | N=488 (d=260) | DiD=+0.02718 [+0.01152, +0.04272] p=0.0000
+  SENS_H_level_causal_r>=0.7             | strict_post_+31_+45_vs_base_-55_-35 | N=488 (d=260) | DiD=+0.02137 [+0.00577, +0.03697] p=0.0080
+  SENS_H_level_exclude_sophie_star_pm90m | pre_-15_-5_vs_base_-55_-35          | N=486 (d=258) | DiD=+0.01726 [+0.00424, +0.03005] p=0.0090
+  SENS_H_level_exclude_sophie_star_pm90m | post_+5_+15_vs_base_-55_-35         | N=486 (d=258) | DiD=+0.03269 [+0.01729, +0.04745] p=0.0000
+  SENS_H_level_exclude_sophie_star_pm90m | late_post_+20_+35_vs_base_-55_-35   | N=486 (d=258) | DiD=+0.02718 [+0.01079, +0.04205] p=0.0000
+  SENS_H_level_exclude_sophie_star_pm90m | strict_post_+31_+45_vs_base_-55_-35 | N=486 (d=258) | DiD=+0.02132 [+0.00531, +0.03699] p=0.0120
+
+=== PAIRED (H - dH) DiD COMPARISON (SAME N=488 EVENTS) ===
+  pre_-15_-5_vs_base_-55_-35          | H=+0.01811 | dH=-0.00172 | H-dH=+0.01982 [+0.00682, +0.03229] p=0.0050
+  post_+5_+15_vs_base_-55_-35         | H=+0.03213 | dH=-0.00525 | H-dH=+0.03737 [+0.02357, +0.05217] p=0.0000
+  late_post_+20_+35_vs_base_-55_-35   | H=+0.02718 | dH=-0.00768 | H-dH=+0.03486 [+0.02006, +0.04949] p=0.0000
+  strict_post_+31_+45_vs_base_-55_-35 | H=+0.02137 | dH=-0.01035 | H-dH=+0.03172 [+0.01689, +0.04673] p=0.0000
+
+===== RUN: python src/04_make_figures.py --work-root . =====
+[04_make_figures] Generated 3 PDF/PNG figure pairs in <WORK_ROOT>\figures
+
+===== RUN: python src/05_cross_validate.py --work-root . --sophie-path raw_sophie/SOPHIEdataset.csv =====
+[05_cross_validate] ALL CROSS-VALIDATION CHECKS PASSED:
+{
+  "all_passed": true,
+  "checks": {
+    "sophie_md5_and_recount": {
+      "passed": true,
+      "md5": "82f9fcf273a8d0300492ee3ee7dee848",
+      "isolated_2022_count": 523
+    },
+    "control_matching_invariants": {
+      "passed": true,
+      "n_matched": 488,
+      "min_ctrl_sep_min": 180
+    },
+    "pearson_vs_scipy": {
+      "passed": true,
+      "n_pairs_dH": 200,
+      "max_abs_err_dH": 5.551115123125783e-16,
+      "n_pairs_H": 200,
+      "max_abs_err_H": 1.4432899320127035e-15
+    },
+    "strict_causality_no_future_leakage": {
+      "passed": true,
+      "max_diff_under_future_perturbation": 0.0
+    },
+    "per_event_vs_grouped_did": {
+      "passed": true,
+      "DiD_pre": -0.001717,
+      "DiD_post": -0.005248,
+      "DiD_latepost": -0.007681,
+      "DiD_strictpost": -0.010353,
+      "paired_H_minus_dH_pre": 0.019824,
+      "paired_H_minus_dH_post": 0.037375
+    },
+    "hdzf_and_igrf13_sanity": {
+      "passed": true,
+      "esk_max_abs_diff_H_nT": 0.050781,
+      "ott_igrf13_dipole_mlat_deg": 54.799
+    }
+  }
+}
+
+===== RUN: python -m unittest discover -s src/tests -v =====
+test_cluster_bootstrap_deterministic_and_unbiased (test_pipeline.TestSubstormNetworkPipeline.test_cluster_bootstrap_deterministic_and_unbiased) ... ok
+test_igrf13_dipole_coords (test_pipeline.TestSubstormNetworkPipeline.test_igrf13_dipole_coords) ... ok
+test_pairwise_corr_matches_scipy_with_nans_and_large_offset (test_pipeline.TestSubstormNetworkPipeline.test_pairwise_corr_matches_scipy_with_nans_and_large_offset) ... ok
+test_strict_causality_no_future_leakage (test_pipeline.TestSubstormNetworkPipeline.test_strict_causality_no_future_leakage) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.019s
+
+OK

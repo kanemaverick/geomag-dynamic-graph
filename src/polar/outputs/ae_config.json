@@ -1,0 +1,240 @@
+{
+  "target": "ae",
+  "scale_nT": 10.0,
+  "model_order": [
+    "persistence",
+    "ridge_index_sw",
+    "mlp_index_sw",
+    "nograph_station_gru",
+    "gnn_identity",
+    "gnn_static_qd",
+    "gnn_dynamic_perm",
+    "gnn_dynamic_obs"
+  ],
+  "config": {
+    "history_hours": 12,
+    "horizons": [
+      1,
+      2,
+      3
+    ],
+    "baseline_window": 48,
+    "baseline_min_periods": 6,
+    "val_start": "2005-01-01T00",
+    "test_start": "2006-01-01T00",
+    "graph_signal": "dN_1h",
+    "graph_min_overlap": 10,
+    "graph_corr_threshold": 0.7,
+    "graph_threshold_mode": "hard",
+    "graph_corr_power": 1.0,
+    "graph_topk": 0,
+    "graph_norm": "sym",
+    "graph_self_loop": 1.0,
+    "qd_length_scale_km": 3500.0,
+    "hidden_dim": 48,
+    "global_dim": 32,
+    "num_gnn_layers": 2,
+    "gnn_use_interaction": true,
+    "gnn_pooling": "att_max_std",
+    "temporal_encoder": "gru",
+    "dropout": 0.25,
+    "use_ar_skip": true,
+    "epochs": 30,
+    "batch_size": 256,
+    "lr": 0.0008,
+    "weight_decay": 0.001,
+    "grad_clip": 2.0,
+    "early_stop_patience": 9,
+    "loss_type": "rmse",
+    "huber_delta": 15.0,
+    "lr_scheduler": "cosine",
+    "num_threads": 2,
+    "val_seed": 42,
+    "test_seeds": [
+      42,
+      123,
+      456
+    ]
+  },
+  "outputs_nT": true,
+  "ridge_alpha": 100.0,
+  "input_sha256": "630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2",
+  "plan_sha256": "afb486b8f91b324b62feb8d1c19ec86bcfedb7e2d31c11a0f20610a4d6ad1806",
+  "fields": [
+    "ae",
+    "bz",
+    "speed",
+    "density",
+    "pressure",
+    "time",
+    "B",
+    "count",
+    "mlt",
+    "codes",
+    "code",
+    "mlat",
+    "mlt_offset_deg"
+  ],
+  "training_last": "2004-12-31T23",
+  "validation_last": "2005-12-31T23",
+  "stats": {
+    "node": [
+      [
+        -6.775010585784912,
+        66.97924041748047
+      ],
+      [
+        0.4985194206237793,
+        41.375877380371094
+      ],
+      [
+        0.24819675087928772,
+        57.126522064208984
+      ],
+      [
+        0.007309610489755869,
+        47.7108268737793
+      ],
+      [
+        0.003770477371290326,
+        26.338624954223633
+      ],
+      [
+        -0.0071377805434167385,
+        37.30759048461914
+      ],
+      [
+        11.579536437988281,
+        57.78082275390625
+      ],
+      [
+        -0.001747670117765665,
+        43.6572151184082
+      ]
+    ],
+    "global": [
+      [
+        223.99142456054688,
+        220.23806762695312
+      ],
+      [
+        -0.0006844724412076175,
+        130.41314697265625
+      ],
+      [
+        -0.0957387164235115,
+        3.5926854610443115
+      ],
+      [
+        442.1435546875,
+        103.64514923095703
+      ],
+      [
+        6.221928119659424,
+        5.0396504402160645
+      ],
+      [
+        2.2620089054107666,
+        2.032755136489868
+      ],
+      [
+        1.282130241394043,
+        2.2948639392852783
+      ],
+      [
+        0.5713076591491699,
+        1.1394689083099365
+      ],
+      [
+        1.4224774837493896,
+        0.4884334206581116
+      ]
+    ]
+  },
+  "codes": [
+    "VAL",
+    "ESK",
+    "LER",
+    "SOD",
+    "GDH",
+    "THL",
+    "BFE",
+    "BLC",
+    "NUR",
+    "WNG",
+    "HRN",
+    "IQA",
+    "MEA",
+    "RES",
+    "SIT",
+    "CBB",
+    "VIC",
+    "OTT",
+    "FRD",
+    "RAL",
+    "BOU",
+    "SCO",
+    "STJ",
+    "GIM",
+    "FSP",
+    "AMK",
+    "ALE",
+    "NEW",
+    "HAN",
+    "NRD",
+    "FMC",
+    "DAW",
+    "FHB",
+    "CNL",
+    "JAN",
+    "BJN",
+    "HLP",
+    "ZYK",
+    "SOR",
+    "CHD",
+    "DMH",
+    "PIN",
+    "MGD",
+    "DNB",
+    "DOB",
+    "LOZ",
+    "HOP",
+    "GAK",
+    "UMQ",
+    "GML",
+    "RAN",
+    "KUV",
+    "KTN",
+    "CY0",
+    "RVK",
+    "IGC",
+    "NAL",
+    "KAV",
+    "FYU",
+    "EKP",
+    "TAL",
+    "SKT",
+    "BOR",
+    "CHC",
+    "BET",
+    "UPS",
+    "TAR",
+    "GHC"
+  ],
+  "python": "3.10.19",
+  "numpy": "1.26.3",
+  "pandas": "2.2.3",
+  "torch": "2.2.1+cu121",
+  "cuda": "12.1",
+  "cudnn": 8801,
+  "device": "NVIDIA GeForce RTX 4070 SUPER",
+  "source_sha256": {
+    "fit.py": "d14fc8916c3f440246378f945eabde6d98aefe5f3ff0a3cab85516545fc9c444",
+    "prep.py": "6082caab0b64bebeec54ae3925f58d6ca8150450b66f357082f6db54f366f035",
+    "src/__init__.py": "453614d2f3411ec180917a07ffd7cea52065282bbed2eca4f2701702b26d2930",
+    "src/config.py": "810ebc130b1724e839918551a63f25fa826a093fdf4933d6144ece06dc92b8c9",
+    "src/dataset.py": "4796e55ded53503b2c64a798d36e79e03fa89a7d92c951fdf31919dc29dfbdaf",
+    "src/models.py": "8f58a30b34ecf8b63ab66c67ea102231e51ba0706da81b72380b7bac06242d59",
+    "src/train.py": "1d8f86c703650b4b58b1b8bd4992f148896129bf3c8fca167e2a8d88978873b6"
+  }
+}

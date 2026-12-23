@@ -1,0 +1,12 @@
+{
+  "file": "Shore-ds07.nc.gz",
+  "bytes": 2319910392,
+  "url": "https://ramadda.data.bas.ac.uk/repository/entry/get/Shore-ds07.nc.gz?entryid=synth:4013dcb3-5151-44ae-9bae-885943139600:L1Nob3JlLWRzMDcubmMuZ3o=",
+  "sha256": "f3e815725ee935bf853faa0d5652ff0fc0f7c6db563b6ebddcc71d8656e81732",
+  "nc_bytes": 12459419743,
+  "nc_sha256": "334a5ab113c27a3417155ae2702b60c07a87e5da6aaae89dea9864ba5d72aae1",
+  "crc32": "0f78d352",
+  "gzip_trailer_crc32": "0f78d352",
+  "isize": 3869485151,
+  "crc_and_isize_ok": true
+}

@@ -1,0 +1,17 @@
+Python 3.9.6 NumPy 2.0.2 blocks 53 B 5000 seed 20261223
+SHA256 4fc8e07a47663c18a8b1a7b82158b497aea0790996b07ebd22bc2f45b4d74879 model/final_test/predictions_test.csv.gz
+SHA256 a25e4871e04a186de74a26035b91d3d381ee597996e5dcd6711bb07a54eb62e0 risk/predictions_test_2023_2024.csv.gz
+UTC history 17544 hours, minimum first 59 h -26.0 <- risk/predictions_test_2023_2024.csv.gz
+Verified 9 x 3 x 17482 UTC labels and 3 targets, float32 triggers agree <- model/final_test/predictions_test.csv.gz
+PASS warning_audit_frozen_24h_summary.csv 18 ensemble rows (zero-alert FAR: original 0, replay blank)
+PASS event_warnings.csv 18 ensemble rows (zero-alert FAR: original 0, replay blank)
+PASS warning_audit_frozen_24h_ledger.csv 356 records, 4 methods; reconstructed others: gnn_identity, gnn_static_geo, mlp_dst_sw, ridge_dst_sw, persistence
+PASS warning_at_risk_3h_cooldown_summary.csv 18 ensemble rows (zero-alert FAR: original 0, replay blank)
+PASS warning_at_risk_3h_cooldown_ledger.csv 637 records, 8 methods; reconstructed others: persistence
+PASS blocks.csv 1908 rows
+PASS cooldown_hours.csv.gz 31934 rows
+PASS lead_events.csv 134 rows
+PASS ledger.csv 1464 rows
+PASS paired.csv 32 rows
+PASS summary.csv 36 rows
+All checks completed; no fitting.

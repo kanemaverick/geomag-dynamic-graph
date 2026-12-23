@@ -1,0 +1,79 @@
+{
+  "polar_sha256": "630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2",
+  "source_manifest_sha256": "af66033093ca192616ec50843f785ffab0be10a3d959ca14cb111f1a9500a9a7",
+  "files": [
+    {
+      "file": "omni2_1997.dat",
+      "bytes": 2873280,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_1997.dat",
+      "sha256": "98a68a0c41704384ddc587abf63153fe22aea9bf358787a5e649a938b53a34bd"
+    },
+    {
+      "file": "omni2_1998.dat",
+      "bytes": 2873280,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_1998.dat",
+      "sha256": "7816dfa8f587c3bafdc5c0bc72230e42f784dbd1d95c17828731cbe24eff93c1"
+    },
+    {
+      "file": "omni2_1999.dat",
+      "bytes": 2873280,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_1999.dat",
+      "sha256": "68d42e06f43e39093dd12513b34c07fe6be178aa783cedda834da519dbb1486c"
+    },
+    {
+      "file": "omni2_2000.dat",
+      "bytes": 2881152,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2000.dat",
+      "sha256": "f707f2c9fd3279839943e049b5eb6bf68a095d8caf9c47eb1a3ec39ef8768c66"
+    },
+    {
+      "file": "omni2_2001.dat",
+      "bytes": 2873280,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2001.dat",
+      "sha256": "778393a58ba8e5c5ac677edae058670adeed029d0a38f0c44ffbd28fc8f74555"
+    },
+    {
+      "file": "omni2_2002.dat",
+      "bytes": 2873280,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2002.dat",
+      "sha256": "ad0316866abee6f17741e8940d02f8199570ce8a107e2cb45c2eff01972a560a"
+    },
+    {
+      "file": "omni2_2003.dat",
+      "bytes": 2873280,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2003.dat",
+      "sha256": "cb1fcee0f95af4c318b239617bbb46f6e41c811bdca8464cf397eb7fd2fb7fc9"
+    },
+    {
+      "file": "omni2_2004.dat",
+      "bytes": 2881152,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2004.dat",
+      "sha256": "5538ae44d3476bb84eb963d6892537a085a9707a296cd57d6a1960ea43f89b90"
+    },
+    {
+      "file": "omni2_2005.dat",
+      "bytes": 2873280,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2005.dat",
+      "sha256": "9b99d08300d8e2a2cbeaeab073b2e0d83e31b5c925c0f465860430602ad07102"
+    },
+    {
+      "file": "omni2_2006.dat",
+      "bytes": 2873280,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2006.dat",
+      "sha256": "27db7ba84a0889b0438fd4428e26128a2235bcf9e30b2a77bf678fab531bf4ea"
+    },
+    {
+      "file": "omni2_2007.dat",
+      "bytes": 2873280,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2007.dat",
+      "sha256": "2bdae448301e6de3863e78643178628e3bcd39dee2aea111fe523d1e393217e7"
+    },
+    {
+      "file": "omni2_2008.dat",
+      "bytes": 2881152,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2008.dat",
+      "sha256": "3115c8f3c1d28eaca6a4ada84ca2f36865d36d2b2db1c4f8a4c4ba667ac1e274"
+    }
+  ],
+  "original_source_manifest_sha256": "32893c10957d753a3c7c01bcca7ca8ef3016ae1eb58589d779b7132b71878dd4"
+}

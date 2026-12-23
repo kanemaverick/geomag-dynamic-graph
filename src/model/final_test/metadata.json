@@ -1,0 +1,333 @@
+{
+  "config": {
+    "history_hours": 12,
+    "horizons": [
+      1,
+      2,
+      3
+    ],
+    "baseline_window": 48,
+    "baseline_min_periods": 6,
+    "val_start": "2022-01-01T00",
+    "test_start": "2023-01-01T00",
+    "graph_signal": "dH_1h",
+    "graph_min_overlap": 10,
+    "graph_corr_threshold": 0.7,
+    "graph_threshold_mode": "hard",
+    "graph_corr_power": 1.0,
+    "graph_topk": 0,
+    "graph_norm": "sym",
+    "graph_self_loop": 1.0,
+    "geo_length_scale_km": 3500.0,
+    "hidden_dim": 48,
+    "global_dim": 32,
+    "num_gnn_layers": 2,
+    "gnn_use_interaction": true,
+    "gnn_pooling": "att_max_std",
+    "temporal_encoder": "gru",
+    "dropout": 0.25,
+    "use_ar_skip": true,
+    "epochs": 30,
+    "batch_size": 256,
+    "lr": 0.0008,
+    "weight_decay": 0.001,
+    "grad_clip": 2.0,
+    "early_stop_patience": 9,
+    "loss_type": "rmse",
+    "huber_delta": 15.0,
+    "lr_scheduler": "cosine",
+    "num_threads": 2,
+    "val_seed": 42,
+    "test_seeds": [
+      42,
+      123,
+      456
+    ]
+  },
+  "data_filename": "hourly_qc.npz",
+  "data_sha256": "495486a4c548f1b5881b793fb3b936ff25e82c915d1c1ddd1bb22d6417e23c89",
+  "data_meta": {
+    "n_hours": "113976",
+    "n_stations": "68",
+    "time_start": "2012-01-01T00",
+    "time_end": "2024-12-31T23"
+  },
+  "station_codes": [
+    "ABG",
+    "ABK",
+    "AIA",
+    "ASC",
+    "ASP",
+    "BDV",
+    "BMT",
+    "BOU",
+    "BRW",
+    "BSL",
+    "CBB",
+    "CBI",
+    "CKI",
+    "CLF",
+    "CNB",
+    "CSY",
+    "CTA",
+    "ESK",
+    "EYR",
+    "FCC",
+    "FRD",
+    "FRN",
+    "FUQ",
+    "GAN",
+    "GDH",
+    "GNG",
+    "GUA",
+    "GUI",
+    "HBK",
+    "HRN",
+    "HUA",
+    "IQA",
+    "IRT",
+    "IZN",
+    "KDU",
+    "KEP",
+    "KNY",
+    "KNZ",
+    "KOU",
+    "LRM",
+    "LRV",
+    "LSA",
+    "MAW",
+    "MCQ",
+    "MEA",
+    "MMB",
+    "MOS",
+    "NVS",
+    "PET",
+    "PIL",
+    "PPT",
+    "PST",
+    "SBA",
+    "SBL",
+    "SFS",
+    "SHE",
+    "SHU",
+    "SIT",
+    "TAM",
+    "TDC",
+    "THL",
+    "TSU",
+    "TUC",
+    "UPS",
+    "VIC",
+    "VNA",
+    "VSS",
+    "WMQ"
+  ],
+  "split_counts": {
+    "train": 87610,
+    "val": 8698,
+    "test": 17482
+  },
+  "split_time_ranges": {
+    "train": [
+      "2012-01-03T11",
+      "2021-12-31T20"
+    ],
+    "val": [
+      "2022-01-03T11",
+      "2022-12-31T20"
+    ],
+    "test": [
+      "2023-01-03T11",
+      "2024-12-31T20"
+    ]
+  },
+  "isolation_hours": 60,
+  "param_counts": {
+    "persistence": 0,
+    "obrien_mcpherron_2000": 0,
+    "ridge_dst_sw": 588,
+    "mlp_dst_sw": 38346,
+    "nograph_station_gru": 54283,
+    "gnn_identity": 91387,
+    "gnn_static_geo": 91387,
+    "gnn_dynamic_perm": 91387,
+    "gnn_dynamic_obs": 91387
+  },
+  "extra_model_info": {
+    "obrien_mcpherron_2000_seed42": {
+      "val_driver_stats": {
+        "n_total": 8698,
+        "n_driver_valid": 8661,
+        "n_fallback_persistence": 37,
+        "fallback_ratio": 0.0042538514601057715
+      },
+      "calibration_note": "Original O'Brien & McPherron (2000) fit restricted to Dst > -150 nT; causal fixed-driver analytical baseline (not operational full-driver model).",
+      "doi": "https://doi.org/10.1029/1998JA000437",
+      "test_driver_stats": {
+        "n_total": 17482,
+        "n_driver_valid": 17061,
+        "n_fallback_persistence": 421,
+        "fallback_ratio": 0.02408191282461961
+      }
+    },
+    "obrien_mcpherron_2000_seed123": {
+      "val_driver_stats": {
+        "n_total": 8698,
+        "n_driver_valid": 8661,
+        "n_fallback_persistence": 37,
+        "fallback_ratio": 0.0042538514601057715
+      },
+      "calibration_note": "Original O'Brien & McPherron (2000) fit restricted to Dst > -150 nT; causal fixed-driver analytical baseline (not operational full-driver model).",
+      "doi": "https://doi.org/10.1029/1998JA000437",
+      "test_driver_stats": {
+        "n_total": 17482,
+        "n_driver_valid": 17061,
+        "n_fallback_persistence": 421,
+        "fallback_ratio": 0.02408191282461961
+      }
+    },
+    "obrien_mcpherron_2000_seed456": {
+      "val_driver_stats": {
+        "n_total": 8698,
+        "n_driver_valid": 8661,
+        "n_fallback_persistence": 37,
+        "fallback_ratio": 0.0042538514601057715
+      },
+      "calibration_note": "Original O'Brien & McPherron (2000) fit restricted to Dst > -150 nT; causal fixed-driver analytical baseline (not operational full-driver model).",
+      "doi": "https://doi.org/10.1029/1998JA000437",
+      "test_driver_stats": {
+        "n_total": 17482,
+        "n_driver_valid": 17061,
+        "n_fallback_persistence": 421,
+        "fallback_ratio": 0.02408191282461961
+      }
+    },
+    "ridge_dst_sw_seed42": {
+      "best_alpha": 100.0
+    },
+    "ridge_dst_sw_seed123": {
+      "best_alpha": 100.0
+    },
+    "ridge_dst_sw_seed456": {
+      "best_alpha": 100.0
+    }
+  },
+  "missingness_audit_summary": {
+    "overall": {
+      "n_hours": 113976,
+      "b_finite_pct": 91.07883651460162,
+      "dst_finite_pct": 100.0,
+      "bz_finite_pct": 99.71046536112867,
+      "speed_finite_pct": 99.42619498841862,
+      "density_finite_pct": 98.99627991857936,
+      "pressure_finite_pct": 98.98926089703095,
+      "active_stations_per_hour_mean": 61.933608829929106,
+      "active_stations_per_hour_median": 65.0,
+      "active_stations_per_hour_min": 37,
+      "active_stations_per_hour_max": 68,
+      "stations_any_data": 68,
+      "stations_ge_50pct": 68,
+      "stations_ge_90pct": 49
+    },
+    "train_2012_2021": {
+      "n_hours": 87672,
+      "b_finite_pct": 96.09755344787791,
+      "dst_finite_pct": 100.0,
+      "bz_finite_pct": 99.71484624509536,
+      "speed_finite_pct": 99.74564285062506,
+      "density_finite_pct": 99.18674149101196,
+      "pressure_finite_pct": 99.17761657085501,
+      "active_stations_per_hour_mean": 65.34633634455699,
+      "active_stations_per_hour_median": 65.0,
+      "active_stations_per_hour_min": 57,
+      "active_stations_per_hour_max": 68,
+      "stations_any_data": 68,
+      "stations_ge_50pct": 68,
+      "stations_ge_90pct": 59
+    },
+    "val_2022": {
+      "n_hours": 8760,
+      "b_finite_pct": 82.73435401557883,
+      "dst_finite_pct": 100.0,
+      "bz_finite_pct": 100.0,
+      "speed_finite_pct": 99.57762557077625,
+      "density_finite_pct": 99.57762557077625,
+      "pressure_finite_pct": 99.57762557077625,
+      "active_stations_per_hour_mean": 56.259360730593606,
+      "active_stations_per_hour_median": 56.0,
+      "active_stations_per_hour_min": 49,
+      "active_stations_per_hour_max": 59,
+      "stations_any_data": 59,
+      "stations_ge_50pct": 58,
+      "stations_ge_90pct": 50
+    },
+    "test_2023_2024": {
+      "n_hours": 17544,
+      "b_finite_pct": 70.16551661704354,
+      "dst_finite_pct": 100.0,
+      "bz_finite_pct": 99.54400364797081,
+      "speed_finite_pct": 97.75421796625628,
+      "density_finite_pct": 97.75421796625628,
+      "pressure_finite_pct": 97.75421796625628,
+      "active_stations_per_hour_mean": 47.712551299589606,
+      "active_stations_per_hour_median": 43.0,
+      "active_stations_per_hour_min": 37,
+      "active_stations_per_hour_max": 55,
+      "stations_any_data": 57,
+      "stations_ge_50pct": 41,
+      "stations_ge_90pct": 39
+    },
+    "year_2023": {
+      "n_hours": 8760,
+      "b_finite_pct": 78.61301369863014,
+      "dst_finite_pct": 100.0,
+      "bz_finite_pct": 99.45205479452055,
+      "speed_finite_pct": 97.81963470319634,
+      "density_finite_pct": 97.81963470319634,
+      "pressure_finite_pct": 97.81963470319634,
+      "active_stations_per_hour_mean": 53.456849315068496,
+      "active_stations_per_hour_median": 54.0,
+      "active_stations_per_hour_min": 47,
+      "active_stations_per_hour_max": 55,
+      "stations_any_data": 55,
+      "stations_ge_50pct": 55,
+      "stations_ge_90pct": 53
+    },
+    "year_2024": {
+      "n_hours": 8784,
+      "b_finite_pct": 61.74110012857602,
+      "dst_finite_pct": 100.0,
+      "bz_finite_pct": 99.63570127504553,
+      "speed_finite_pct": 97.68897996357013,
+      "density_finite_pct": 97.68897996357013,
+      "pressure_finite_pct": 97.68897996357013,
+      "active_stations_per_hour_mean": 41.98394808743169,
+      "active_stations_per_hour_median": 42.0,
+      "active_stations_per_hour_min": 37,
+      "active_stations_per_hour_max": 43,
+      "stations_any_data": 43,
+      "stations_ge_50pct": 42,
+      "stations_ge_90pct": 42
+    }
+  },
+  "total_runtime_seconds": 1622.512114000041,
+  "environment": {
+    "python": "3.10.19",
+    "device": "cuda",
+    "torch": "2.2.1+cu121",
+    "numpy": "1.26.3",
+    "scipy": "1.14.1",
+    "pandas": "2.2.3",
+    "matplotlib": "3.9.2"
+  },
+  "saved_figures": [
+    "figures\\fig1_model_comparison.pdf",
+    "figures\\fig1_model_comparison.png",
+    "figures\\fig2_may2024_storm.pdf",
+    "figures\\fig2_may2024_storm.png",
+    "figures\\fig3_event_warnings.pdf",
+    "figures\\fig3_event_warnings.png",
+    "figures\\fig4_autoresearch_trajectory.pdf",
+    "figures\\fig4_autoresearch_trajectory.png"
+  ]
+}

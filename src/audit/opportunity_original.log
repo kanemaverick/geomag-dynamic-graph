@@ -1,0 +1,34 @@
+test_average_then_select_horizon (__main__.Tests) ... ok
+test_calendar (__main__.Tests) ... ok
+test_h1_is_retained_not_relabeled (__main__.Tests) ... ok
+test_ready_uses_past_and_current (__main__.Tests) ... ok
+test_ties_move_together (__main__.Tests) ... ok
+test_weighted_ties_and_missing_draw (__main__.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.041s
+
+OK
+S23: AP 0.189787663 vs 0.191633961, difference -0.001846297 [-0.009002395, +0.005277670]
+S123: AP 0.593448384 vs 0.593768713, difference -0.000320329 [-0.015858402, +0.014485050]
+PASS SHA-256, 18 PR jump integrals and AUROCs, 16 paired 5000-draw intervals, 18 threshold rows
+PASS 17482 origins; 15070 eligible; H1/H2/H3=50/50/49; 50 ledger crossings
+score,model,n_eligible,score_cut_nT,n_triggered,no_cross_3h,h1,h2,h3
+S23,persistence,15070,50,0,0,0,0,0
+S23,obrien_mcpherron_2000,15070,50,149,68,42,24,15
+S23,ridge_dst_sw,15070,50,33,3,25,4,1
+S23,mlp_dst_sw,15070,50,51,9,31,8,3
+S23,nograph_station_gru,15070,50,47,7,26,10,4
+S23,gnn_identity,15070,50,41,3,27,9,2
+S23,gnn_static_geo,15070,50,48,7,27,11,3
+S23,gnn_dynamic_perm,15070,50,45,6,27,9,3
+S23,gnn_dynamic_obs,15070,50,45,6,28,9,2
+S123,persistence,15070,50,0,0,0,0,0
+S123,obrien_mcpherron_2000,15070,50,149,68,42,24,15
+S123,ridge_dst_sw,15070,50,35,4,25,5,1
+S123,mlp_dst_sw,15070,50,52,9,32,8,3
+S123,nograph_station_gru,15070,50,50,7,29,10,4
+S123,gnn_identity,15070,50,43,3,29,9,2
+S123,gnn_static_geo,15070,50,50,7,29,11,3
+S123,gnn_dynamic_perm,15070,50,47,6,29,9,3
+S123,gnn_dynamic_obs,15070,50,47,6,30,9,2

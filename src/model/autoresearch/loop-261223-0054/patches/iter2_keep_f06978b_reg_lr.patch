@@ -1,0 +1,30 @@
+commit f06978b44238177a3c8bf30969b73a4069d98ca0
+Date:   Wed Dec 23 01:03:52 2026 +0800
+
+    experiment: stronger regularization (dropout 0.25, wd 1e-3) and lower lr (8e-4)
+
+diff --git a/src/config.py b/src/config.py
+index 8c2a056..421de92 100644
+--- a/src/config.py
++++ b/src/config.py
+@@ -34,16 +34,16 @@ class ExperimentConfig:
+     gnn_use_interaction: bool = True   # Include (h - m) and (h * m) before nonlinearity
+     gnn_pooling: str = "att_max_std"   # "att_max_std" or "att_max_mean"
+     temporal_encoder: str = "gru"      # "gru" or "tcn"
+-    dropout: float = 0.15
++    dropout: float = 0.25
+     use_ar_skip: bool = True           # Explicit linear AR skip over past 12h Dst + Dst(t) persistence
+ 
+     # Training hyperparameters
+     epochs: int = 30
+     batch_size: int = 256
+-    lr: float = 1.5e-3
+-    weight_decay: float = 1e-4
++    lr: float = 8.0e-4
++    weight_decay: float = 1e-3
+     grad_clip: float = 2.0
+-    early_stop_patience: int = 7
++    early_stop_patience: int = 9
+     loss_type: str = "rmse"            # "mse", "rmse", or "huber"
+     huber_delta: float = 15.0
+     lr_scheduler: str = "cosine"       # "cosine" or "plateau"

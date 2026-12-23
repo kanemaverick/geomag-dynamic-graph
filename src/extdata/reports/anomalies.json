@@ -1,0 +1,173 @@
+{
+  "CBI": {
+    "max_abs_dB_1h_nT": {
+      "X": 97.18,
+      "Y": 42.72,
+      "Z": 21.6
+    },
+    "jumps_gt_1000": [],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  },
+  "CKI": {
+    "max_abs_dB_1h_nT": {
+      "X": 164.6,
+      "Y": 49.3,
+      "Z": 48.4
+    },
+    "jumps_gt_1000": [],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  },
+  "CLF": {
+    "max_abs_dB_1h_nT": {
+      "X": 199.0,
+      "Y": 85.0,
+      "Z": 38.8
+    },
+    "jumps_gt_1000": [],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  },
+  "CNB": {
+    "max_abs_dB_1h_nT": {
+      "X": 99.4,
+      "Y": 140.3,
+      "Z": 49.4
+    },
+    "jumps_gt_1000": [],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  },
+  "EYR": {
+    "max_abs_dB_1h_nT": {
+      "X": 117.0,
+      "Y": 115.1,
+      "Z": 142.5
+    },
+    "jumps_gt_1000": [],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  },
+  "GNG": {
+    "max_abs_dB_1h_nT": {
+      "X": 213.4,
+      "Y": 171.8,
+      "Z": 90.6
+    },
+    "jumps_gt_1000": [],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  },
+  "HUA": {
+    "max_abs_dB_1h_nT": {
+      "X": 327.9,
+      "Y": 95.4,
+      "Z": 115.9
+    },
+    "jumps_gt_1000": [],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  },
+  "KDU": {
+    "max_abs_dB_1h_nT": {
+      "X": 125.8,
+      "Y": 73.2,
+      "Z": 52.1
+    },
+    "jumps_gt_1000": [],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  },
+  "KNY": {
+    "max_abs_dB_1h_nT": {
+      "X": 141.5,
+      "Y": 56.9,
+      "Z": 75.1
+    },
+    "jumps_gt_1000": [],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  },
+  "LRV": {
+    "max_abs_dB_1h_nT": {
+      "X": 1107.42,
+      "Y": 471.42,
+      "Z": 918.9
+    },
+    "jumps_gt_1000": [
+      {
+        "time_utc": "2025-11-12T01",
+        "component": "X",
+        "delta_nT": -1107.4232
+      }
+    ],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  },
+  "MCQ": {
+    "max_abs_dB_1h_nT": {
+      "X": 612.1,
+      "Y": 464.4,
+      "Z": 461.9
+    },
+    "jumps_gt_1000": [],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  },
+  "MMB": {
+    "max_abs_dB_1h_nT": {
+      "X": 128.7,
+      "Y": 76.6,
+      "Z": 35.6
+    },
+    "jumps_gt_1000": [],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  },
+  "SBL": {
+    "max_abs_dB_1h_nT": {
+      "X": 154.4,
+      "Y": 117.4,
+      "Z": 166.3
+    },
+    "jumps_gt_1000": [],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  },
+  "TDC": {
+    "max_abs_dB_1h_nT": {
+      "X": 163.0,
+      "Y": 65.8,
+      "Z": 37.6
+    },
+    "jumps_gt_1000": [],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  },
+  "TSU": {
+    "max_abs_dB_1h_nT": {
+      "X": 181.6,
+      "Y": 55.8,
+      "Z": 31.8
+    },
+    "jumps_gt_1000": [],
+    "isolated_spikes": [],
+    "quiet_steps_24h": [],
+    "steps_72h": []
+  }
+}

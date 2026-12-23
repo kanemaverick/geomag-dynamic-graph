@@ -1,0 +1,10 @@
+model,threshold_nT,protocol,events,eligible_hours,jump_issued,model_issued,same_release_hour,same_release_false,jump_hits,model_hits,both,jump_only,model_only,neither,jump_earlier,same_lead,model_earlier,delta_m2,delta_m1,delta_0,delta_p1,delta_p2,mean_jump_minus_model_h,jump_pre_start,model_pre_start,both_pre_start
+gnn_dynamic_obs,-50,cooldown3,50,15070,128,39,7,1,11,33,10,1,23,16,4,6,0,0,0,6,4,0,0.4,6,9,3
+gnn_identity,-50,cooldown3,50,15070,128,35,7,1,11,32,10,1,22,17,4,6,0,0,0,6,4,0,0.4,6,9,3
+gnn_static_geo,-50,cooldown3,50,15070,128,38,8,2,11,32,10,1,22,17,4,6,0,0,0,6,4,0,0.4,6,11,3
+gnn_dynamic_perm,-50,cooldown3,50,15070,128,38,8,2,11,32,10,1,22,17,4,6,0,0,0,6,4,0,0.4,6,9,3
+nograph_station_gru,-50,cooldown3,50,15070,128,38,7,1,11,32,9,2,23,16,3,6,0,0,0,6,3,0,0.333333333333,6,11,3
+mlp_dst_sw,-50,cooldown3,50,15070,128,41,7,1,11,33,10,1,23,16,4,6,0,0,0,6,4,0,0.4,6,8,3
+obrien_mcpherron_2000,-50,cooldown3,50,15070,128,89,9,4,11,45,11,0,34,5,5,5,1,0,1,5,5,0,0.363636363636,6,23,3
+ridge_dst_sw,-50,cooldown3,50,15070,128,33,6,2,11,29,9,2,20,19,5,4,0,0,0,4,3,2,0.777777777778,6,5,1
+persistence,-50,cooldown3,50,15070,128,0,0,0,11,0,0,11,0,39,0,0,0,0,0,0,0,0,,6,0,0

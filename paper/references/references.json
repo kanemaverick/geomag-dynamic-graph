@@ -1,0 +1,1777 @@
+[
+  {
+    "URL": "https://www.swpc.noaa.gov/phenomena/geomagnetic-storms",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          23
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "NOAA Space Weather Prediction Center"
+      }
+    ],
+    "id": "NOAAGeomagnetic",
+    "note": "Related bulletin: G5 conditions observed! (10 May 2024)",
+    "title": "Geomagnetic storms",
+    "type": "webpage"
+  },
+  {
+    "URL": "https://library.oarcloud.noaa.gov/noaa_documents.lib/NOAA_Science_Advisory_Board/EISWG_Rapid_Response_on_Space_Weather.pdf",
+    "author": [
+      {
+        "literal": "Environmental Information Services Working Group"
+      }
+    ],
+    "id": "NOAA2026operations",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "Page 3 and Appendix B.2",
+    "publisher": "NOAA Science Advisory Board",
+    "title": "Critical Observations for Space Weather Forecast Operations",
+    "type": "report"
+  },
+  {
+    "DOI": "10.17593/14515-74000",
+    "URL": "https://doi.org/10.17593/14515-74000",
+    "author": [
+      {
+        "literal": "World Data Center for Geomagnetism, Kyoto"
+      },
+      {
+        "family": "Nose",
+        "given": "M."
+      },
+      {
+        "family": "Iyemori",
+        "given": "T."
+      },
+      {
+        "family": "Sugiura",
+        "given": "M."
+      },
+      {
+        "family": "Kamei",
+        "given": "T."
+      },
+      {
+        "family": "Matsuoka",
+        "given": "A."
+      },
+      {
+        "family": "Imajo",
+        "given": "S."
+      },
+      {
+        "family": "Kotani",
+        "given": "T."
+      }
+    ],
+    "id": "Kyoto2015Dst",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "publisher": "World Data Center for Geomagnetism, Kyoto",
+    "title": "Geomagnetic Dst index",
+    "type": "dataset",
+    "note": "Citation follows the World Data Center for Geomagnetism, Kyoto."
+  },
+  {
+    "DOI": "10.1029/1998JA000437",
+    "ISSN": "0148-0227",
+    "author": [
+      {
+        "family": "O’Brien",
+        "given": "T. Paul"
+      },
+      {
+        "family": "McPherron",
+        "given": "Robert L."
+      }
+    ],
+    "container-title": "Journal of Geophysical Research: Space Physics",
+    "id": "OBrien2000empirical",
+    "issue": "A4",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "page": "7707-7719",
+    "title": "An empirical phase space analysis of ring current dynamics: Solar wind control of injection and decay",
+    "type": "article-journal",
+    "volume": "105",
+    "URL": "https://doi.org/10.1029/1998JA000437"
+  },
+  {
+    "DOI": "10.1029/2012JA017683",
+    "ISSN": "0148-0227",
+    "author": [
+      {
+        "family": "Gjerloev",
+        "given": "J. W."
+      }
+    ],
+    "container-title": "Journal of Geophysical Research: Space Physics",
+    "id": "Gjerloev2012supermag",
+    "issue": "A9",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "title": "The SuperMAG data processing technique",
+    "type": "article-journal",
+    "volume": "117",
+    "article-number": "A09213",
+    "page": "A09213",
+    "URL": "https://doi.org/10.1029/2012JA017683"
+  },
+  {
+    "DOI": "10.1002/2015JA021456",
+    "ISSN": "2169-9380",
+    "author": [
+      {
+        "family": "Dods",
+        "given": "J."
+      },
+      {
+        "family": "Chapman",
+        "given": "S. C."
+      },
+      {
+        "family": "Gjerloev",
+        "given": "J. W."
+      }
+    ],
+    "container-title": "Journal of Geophysical Research: Space Physics",
+    "id": "Dods2015network",
+    "issue": "9",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "page": "7774-7784",
+    "title": "Network analysis of geomagnetic substorms using the SuperMAG database of ground-based magnetometer stations",
+    "type": "article-journal",
+    "volume": "120",
+    "URL": "https://doi.org/10.1002/2015JA021456"
+  },
+  {
+    "DOI": "10.1029/2019GL082824",
+    "ISSN": "0094-8276",
+    "author": [
+      {
+        "family": "Orr",
+        "given": "L."
+      },
+      {
+        "family": "Chapman",
+        "given": "S. C."
+      },
+      {
+        "family": "Gjerloev",
+        "given": "J. W."
+      }
+    ],
+    "container-title": "Geophysical Research Letters",
+    "id": "Orr2019directed",
+    "issue": "12",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "page": "6268-6278",
+    "title": "Directed Network of Substorms Using SuperMAG Ground-Based Magnetometer Data",
+    "type": "article-journal",
+    "volume": "46",
+    "URL": "https://doi.org/10.1029/2019GL082824"
+  },
+  {
+    "DOI": "10.1038/s41467-021-22112-4",
+    "ISSN": "2041-1723",
+    "author": [
+      {
+        "family": "Orr",
+        "given": "L."
+      },
+      {
+        "family": "Chapman",
+        "given": "S. C."
+      },
+      {
+        "family": "Gjerloev",
+        "given": "J. W."
+      },
+      {
+        "family": "Guo",
+        "given": "W."
+      }
+    ],
+    "container-title": "Nature Communications",
+    "id": "Orr2021network",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "title": "Network community structure of substorms using SuperMAG magnetometers",
+    "type": "article-journal",
+    "volume": "12",
+    "article-number": "1842",
+    "page": "1842",
+    "URL": "https://doi.org/10.1038/s41467-021-22112-4"
+  },
+  {
+    "DOI": "10.1029/2023SW003824",
+    "ISSN": "1542-7390",
+    "author": [
+      {
+        "family": "Abduallah",
+        "given": "Yasser"
+      },
+      {
+        "family": "Alobaid",
+        "given": "Khalid A."
+      },
+      {
+        "family": "Wang",
+        "given": "Jason T. L."
+      },
+      {
+        "family": "Wang",
+        "given": "Haimin"
+      },
+      {
+        "family": "Jordanova",
+        "given": "Vania K."
+      },
+      {
+        "family": "Yurchyshyn",
+        "given": "Vasyl"
+      },
+      {
+        "family": "Cavus",
+        "given": "Huseyin"
+      },
+      {
+        "family": "Jing",
+        "given": "Ju"
+      }
+    ],
+    "container-title": "Space Weather",
+    "id": "Abduallah2024prediction",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "title": "Prediction of the SYM-H Index Using a Bayesian Deep Learning Method With Uncertainty Quantification",
+    "type": "article-journal",
+    "volume": "22",
+    "article-number": "e2023SW003824",
+    "page": "e2023SW003824",
+    "URL": "https://doi.org/10.1029/2023SW003824"
+  },
+  {
+    "DOI": "10.1029/2024SW004301",
+    "ISSN": "1542-7390",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Hongfan"
+      },
+      {
+        "family": "Toth",
+        "given": "Gabor"
+      },
+      {
+        "family": "Chen",
+        "given": "Yang"
+      },
+      {
+        "family": "Zou",
+        "given": "Shasha"
+      },
+      {
+        "family": "Huang",
+        "given": "Zhenguang"
+      },
+      {
+        "family": "Huan",
+        "given": "Xun"
+      }
+    ],
+    "container-title": "Space Weather",
+    "id": "Chen2025geodgp",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title": "GeoDGP: One-Hour Ahead Global Probabilistic Geomagnetic Perturbation Forecasting Using Deep Gaussian Process",
+    "type": "article-journal",
+    "volume": "23",
+    "article-number": "e2024SW004301",
+    "page": "e2024SW004301",
+    "URL": "https://doi.org/10.1029/2024SW004301"
+  },
+  {
+    "DOI": "10.3389/fspas.2026.1854971",
+    "ISSN": "2296-987X",
+    "author": [
+      {
+        "family": "Tipán",
+        "given": "Bryan"
+      },
+      {
+        "family": "López",
+        "given": "Ericson"
+      },
+      {
+        "family": "Carvajal",
+        "given": "William"
+      },
+      {
+        "family": "Guamán",
+        "given": "Leonel"
+      }
+    ],
+    "container-title": "Frontiers in Astronomy and Space Sciences",
+    "id": "Tipan2026graph",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title": "Graph Neural Networks with dilated convolutions for geomagnetic field forecasting: a single-station topological approach",
+    "type": "article-journal",
+    "volume": "13",
+    "article-number": "1854971",
+    "page": "1854971",
+    "URL": "https://doi.org/10.3389/fspas.2026.1854971"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2509.19605v2",
+    "author": [
+      {
+        "family": "Holmberg",
+        "given": "Daniel"
+      },
+      {
+        "family": "Zaitsev",
+        "given": "Ivan"
+      },
+      {
+        "family": "Alho",
+        "given": "Markku"
+      },
+      {
+        "family": "Bouri",
+        "given": "Ioanna"
+      },
+      {
+        "family": "Franssila",
+        "given": "Fanni"
+      },
+      {
+        "family": "Jeong",
+        "given": "Haewon"
+      },
+      {
+        "family": "Palmroth",
+        "given": "Minna"
+      },
+      {
+        "family": "Roos",
+        "given": "Teemu"
+      }
+    ],
+    "container-title": "NeurIPS workshop on machine learning and the physical sciences",
+    "id": "Holmberg2025graph",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title": "Graph-based Neural Space Weather Forecasting",
+    "type": "paper-conference"
+  },
+  {
+    "DOI": "10.1029/2019SW002251",
+    "ISSN": "1542-7390",
+    "author": [
+      {
+        "family": "Maimaiti",
+        "given": "M."
+      },
+      {
+        "family": "Kunduri",
+        "given": "B."
+      },
+      {
+        "family": "Ruohoniemi",
+        "given": "J. M."
+      },
+      {
+        "family": "Baker",
+        "given": "J. B. H."
+      },
+      {
+        "family": "House",
+        "given": "Leanna L."
+      }
+    ],
+    "container-title": "Space Weather",
+    "id": "Maimaiti2019deep",
+    "issue": "11",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "page": "1534-1552",
+    "title": "A Deep Learning-Based Approach to Forecast the Onset of Magnetic Substorms",
+    "type": "article-journal",
+    "volume": "17",
+    "URL": "https://doi.org/10.1029/2019SW002251"
+  },
+  {
+    "DOI": "10.1029/2026SW005042",
+    "ISSN": "1542-7390",
+    "author": [
+      {
+        "family": "Essop",
+        "given": "A."
+      },
+      {
+        "family": "Mbatha",
+        "given": "N."
+      },
+      {
+        "family": "Stephenson",
+        "given": "J. A. E."
+      }
+    ],
+    "container-title": "Space Weather",
+    "id": "Essop2026comprehensive",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title": "Comprehensive Validation of Novel Deep Learning Architectures to Forecast Geomagnetic Substorms",
+    "type": "article-journal",
+    "volume": "24",
+    "article-number": "e2026SW005042",
+    "page": "e2026SW005042",
+    "URL": "https://doi.org/10.1029/2026SW005042"
+  },
+  {
+    "DOI": "10.3389/fspas.2020.00039",
+    "ISSN": "2296-987X",
+    "author": [
+      {
+        "family": "Laperre",
+        "given": "Brecht"
+      },
+      {
+        "family": "Amaya",
+        "given": "Jorge"
+      },
+      {
+        "family": "Lapenta",
+        "given": "Giovanni"
+      }
+    ],
+    "container-title": "Frontiers in Astronomy and Space Sciences",
+    "id": "Laperre2020dynamic",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "title": "Dynamic Time Warping as a New Evaluation for Dst Forecast With Machine Learning",
+    "type": "article-journal",
+    "volume": "7",
+    "article-number": "39",
+    "page": "39",
+    "URL": "https://doi.org/10.3389/fspas.2020.00039"
+  },
+  {
+    "DOI": "10.1029/2018SW002067",
+    "ISSN": "1542-7390",
+    "author": [
+      {
+        "family": "Liemohn",
+        "given": "Michael W."
+      },
+      {
+        "family": "McCollough",
+        "given": "James P."
+      },
+      {
+        "family": "Jordanova",
+        "given": "Vania K."
+      },
+      {
+        "family": "Ngwira",
+        "given": "Chigomezyo M."
+      },
+      {
+        "family": "Morley",
+        "given": "Steven K."
+      },
+      {
+        "family": "Cid",
+        "given": "Consuelo"
+      },
+      {
+        "family": "Tobiska",
+        "given": "W. Kent"
+      },
+      {
+        "family": "Wintoft",
+        "given": "Peter"
+      },
+      {
+        "family": "Ganushkina",
+        "given": "Natalia Yu."
+      },
+      {
+        "family": "Welling",
+        "given": "Daniel T."
+      },
+      {
+        "family": "Bingham",
+        "given": "Suzy"
+      },
+      {
+        "family": "Balikhin",
+        "given": "Michael A."
+      },
+      {
+        "family": "Opgenoorth",
+        "given": "Hermann J."
+      },
+      {
+        "family": "Engel",
+        "given": "Miles A."
+      },
+      {
+        "family": "Weigel",
+        "given": "Robert S."
+      },
+      {
+        "family": "Singer",
+        "given": "Howard J."
+      },
+      {
+        "family": "Buresova",
+        "given": "Dalia"
+      },
+      {
+        "family": "Bruinsma",
+        "given": "Sean"
+      },
+      {
+        "family": "Zhelavskaya",
+        "given": "Irina S."
+      },
+      {
+        "family": "Shprits",
+        "given": "Yuri Y."
+      },
+      {
+        "family": "Vasile",
+        "given": "Ruggero"
+      }
+    ],
+    "container-title": "Space Weather",
+    "id": "Liemohn2018model",
+    "issue": "12",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "page": "2079-2102",
+    "title": "Model Evaluation Guidelines for Geomagnetic Index Predictions",
+    "type": "article-journal",
+    "volume": "16",
+    "URL": "https://doi.org/10.1029/2018SW002067"
+  },
+  {
+    "URL": "https://wdc.bgs.ac.uk/how-to-guide",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          23
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "World Data Centre for Geomagnetism, Edinburgh, British Geological Survey"
+      }
+    ],
+    "id": "BGSObservatory",
+    "note": "Data access guide and usage rules",
+    "title": "Geomagnetic observatory hourly and minute means",
+    "type": "webpage"
+  },
+  {
+    "DOI": "10.48322/1shr-ht18",
+    "URL": "https://doi.org/10.48322/1shr-ht18",
+    "author": [
+      {
+        "family": "Papitashvili",
+        "given": "Natalia E."
+      },
+      {
+        "family": "King",
+        "given": "Joseph H."
+      }
+    ],
+    "id": "Papitashvili2020hourly",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "note": "Data set",
+    "publisher": "NASA Space Physics Data Facility",
+    "title": "OMNI Hourly Data Set",
+    "type": "dataset"
+  },
+  {
+    "URL": "https://wdc.kugi.kyoto-u.ac.jp/wdc/pdf/AEDst_version_def_v4.pdf",
+    "author": [
+      {
+        "literal": "World Data Center for Geomagnetism, Kyoto"
+      }
+    ],
+    "id": "Kyoto2025versions",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "note": "Version 4, updated 20 October 2025",
+    "publisher": "World Data Center for Geomagnetism, Kyoto",
+    "title": "Version Definitions of AE and Dst Geomagnetic Indices",
+    "type": "report"
+  },
+  {
+    "DOI": "10.1002/2015JA021343",
+    "ISSN": "2169-9380",
+    "author": [
+      {
+        "family": "Forsyth",
+        "given": "C."
+      },
+      {
+        "family": "Rae",
+        "given": "I. J."
+      },
+      {
+        "family": "Coxon",
+        "given": "J. C."
+      },
+      {
+        "family": "Freeman",
+        "given": "M. P."
+      },
+      {
+        "family": "Jackman",
+        "given": "C. M."
+      },
+      {
+        "family": "Gjerloev",
+        "given": "J."
+      },
+      {
+        "family": "Fazakerley",
+        "given": "A. N."
+      }
+    ],
+    "container-title": "Journal of Geophysical Research: Space Physics",
+    "id": "Forsyth2015technique",
+    "issue": "12",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "page": "10592-10606",
+    "title": "A new technique for determining Substorm Onsets and Phases from Indices of the Electrojet (SOPHIE)",
+    "type": "article-journal",
+    "volume": "120",
+    "URL": "https://doi.org/10.1002/2015JA021343"
+  },
+  {
+    "DOI": "10.5522/04/25671921.v1",
+    "URL": "https://doi.org/10.5522/04/25671921.v1",
+    "author": [
+      {
+        "family": "Forsyth",
+        "given": "Colin"
+      },
+      {
+        "family": "Lazzeri",
+        "given": "Chiara"
+      },
+      {
+        "family": "Samsonov",
+        "given": "Andrei"
+      }
+    ],
+    "id": "Forsyth2024catalogue",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "note": "Data set, version 1",
+    "publisher": "University College London",
+    "title": "Substorm Onsets and Phases (SOPHIE), 1990-2022, EPT 80",
+    "type": "dataset"
+  },
+  {
+    "DOI": "10.1029/2020JA028587",
+    "ISSN": "2169-9380",
+    "author": [
+      {
+        "family": "Vidal-Luengo",
+        "given": "S. E."
+      },
+      {
+        "family": "Moldwin",
+        "given": "M. B."
+      }
+    ],
+    "container-title": "Journal of Geophysical Research: Space Physics",
+    "id": "VidalLuengo2021global",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "title": "Global Magnetosphere Response to Solar Wind Dynamic Pressure Pulses During Northward IMF Using the Heliophysics System Observatory",
+    "type": "article-journal",
+    "volume": "126",
+    "article-number": "e2020JA028587",
+    "page": "e2020JA028587",
+    "URL": "https://doi.org/10.1029/2020JA028587"
+  },
+  {
+    "DOI": "10.7302/keks-rg16",
+    "URL": "https://doi.org/10.7302/keks-rg16",
+    "author": [
+      {
+        "family": "Vidal-Luengo",
+        "given": "Sergio E."
+      },
+      {
+        "family": "Moldwin",
+        "given": "Mark B."
+      }
+    ],
+    "id": "VidalLuengo2020pulse",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "note": "Data set",
+    "publisher": "University of Michigan",
+    "title": "Data for: Global Magnetosphere Response to Solar Wind Dynamic Pressure Pulses during Northward IMF Using the Heliophysics System Observatory",
+    "type": "dataset"
+  },
+  {
+    "DOI": "10.5285/4013dcb3-5151-44ae-9bae-885943139600",
+    "URL": "https://doi.org/10.5285/4013dcb3-5151-44ae-9bae-885943139600",
+    "author": [
+      {
+        "family": "Shore",
+        "given": "Robert"
+      },
+      {
+        "family": "Freeman",
+        "given": "Mervyn"
+      },
+      {
+        "family": "Gjerloev",
+        "given": "Jesper"
+      }
+    ],
+    "id": "Shore2017polarv2",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "note": "Data set, version 2.0",
+    "publisher": "Polar Data Centre, British Antarctic Survey, Natural Environment Research Council",
+    "title": "An empirical orthogonal function reanalysis of the northern polar external and induced magnetic field during solar cycle 23 - VERSION 2.0",
+    "type": "dataset"
+  },
+  {
+    "DOI": "10.1002/2016JA023682",
+    "ISSN": "2169-9380",
+    "author": [
+      {
+        "family": "Shore",
+        "given": "R. M."
+      },
+      {
+        "family": "Freeman",
+        "given": "M. P."
+      },
+      {
+        "family": "Wild",
+        "given": "J. A."
+      },
+      {
+        "family": "Gjerloev",
+        "given": "J. W."
+      }
+    ],
+    "container-title": "Journal of Geophysical Research: Space Physics",
+    "id": "Shore2017high",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "page": "2440-2454",
+    "title": "A high-resolution model of the external and induced magnetic field at the Earth’s surface in the Northern Hemisphere",
+    "type": "article-journal",
+    "volume": "122",
+    "URL": "https://doi.org/10.1002/2016JA023682"
+  },
+  {
+    "DOI": "10.1002/2017JA024420",
+    "ISSN": "2169-9380",
+    "author": [
+      {
+        "family": "Shore",
+        "given": "R. M."
+      },
+      {
+        "family": "Freeman",
+        "given": "M. P."
+      },
+      {
+        "family": "Gjerloev",
+        "given": "J. W."
+      }
+    ],
+    "container-title": "Journal of Geophysical Research: Space Physics",
+    "id": "Shore2018empirical",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "page": "781-795",
+    "title": "An Empirical Orthogonal Function Reanalysis of the Northern Polar External and Induced Magnetic Field During Solar Cycle 23",
+    "type": "article-journal",
+    "volume": "123",
+    "URL": "https://doi.org/10.1002/2017JA024420"
+  },
+  {
+    "DOI": "10.17593/15031-54800",
+    "URL": "https://doi.org/10.17593/15031-54800",
+    "author": [
+      {
+        "literal": "World Data Center for Geomagnetism, Kyoto"
+      },
+      {
+        "family": "Nose",
+        "given": "M."
+      },
+      {
+        "family": "Iyemori",
+        "given": "T."
+      },
+      {
+        "family": "Sugiura",
+        "given": "M."
+      },
+      {
+        "family": "Kamei",
+        "given": "T."
+      },
+      {
+        "family": "Matsuoka",
+        "given": "A."
+      },
+      {
+        "family": "Imajo",
+        "given": "S."
+      },
+      {
+        "family": "Kotani",
+        "given": "T."
+      }
+    ],
+    "id": "Kyoto2015AE",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "publisher": "World Data Center for Geomagnetism, Kyoto",
+    "title": "Geomagnetic AE index",
+    "type": "dataset",
+    "note": "Citation follows the World Data Center for Geomagnetism, Kyoto."
+  },
+  {
+    "URL": "https://wdc.kugi.kyoto-u.ac.jp/wdc/pdf/indexplot/AE-ASY-Wp-SYM_2009.pdf",
+    "author": [
+      {
+        "literal": "Data Analysis Center for Geomagnetism and Space Magnetism, Kyoto University"
+      }
+    ],
+    "id": "Kyoto2012Indices",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "note": "Table 1",
+    "number": "1",
+    "publisher": "Kyoto University",
+    "title": "High-Time Resolution Geomagnetic Indices AE, ASY, Wp, and SYM: 2009",
+    "type": "report"
+  },
+  {
+    "DOI": "10.1186/s40623-020-01288-x",
+    "ISSN": "1880-5981",
+    "author": [
+      {
+        "family": "Alken",
+        "given": "P."
+      },
+      {
+        "family": "Thébault",
+        "given": "E."
+      },
+      {
+        "family": "Beggan",
+        "given": "C. D."
+      },
+      {
+        "family": "Amit",
+        "given": "H."
+      },
+      {
+        "family": "Aubert",
+        "given": "J."
+      },
+      {
+        "family": "Baerenzung",
+        "given": "J."
+      },
+      {
+        "family": "Bondar",
+        "given": "T. N."
+      },
+      {
+        "family": "Brown",
+        "given": "W. J."
+      },
+      {
+        "family": "Califf",
+        "given": "S."
+      },
+      {
+        "family": "Chambodut",
+        "given": "A."
+      },
+      {
+        "family": "Chulliat",
+        "given": "A."
+      },
+      {
+        "family": "Cox",
+        "given": "G. A."
+      },
+      {
+        "family": "Finlay",
+        "given": "C. C."
+      },
+      {
+        "family": "Fournier",
+        "given": "A."
+      },
+      {
+        "family": "Gillet",
+        "given": "N."
+      },
+      {
+        "family": "Grayver",
+        "given": "A."
+      },
+      {
+        "family": "Hammer",
+        "given": "M. D."
+      },
+      {
+        "family": "Holschneider",
+        "given": "M."
+      },
+      {
+        "family": "Huder",
+        "given": "L."
+      },
+      {
+        "family": "Hulot",
+        "given": "G."
+      },
+      {
+        "family": "Jager",
+        "given": "T."
+      },
+      {
+        "family": "Kloss",
+        "given": "C."
+      },
+      {
+        "family": "Korte",
+        "given": "M."
+      },
+      {
+        "family": "Kuang",
+        "given": "W."
+      },
+      {
+        "family": "Kuvshinov",
+        "given": "A."
+      },
+      {
+        "family": "Langlais",
+        "given": "B."
+      },
+      {
+        "family": "Léger",
+        "given": "J.-M."
+      },
+      {
+        "family": "Lesur",
+        "given": "V."
+      },
+      {
+        "family": "Livermore",
+        "given": "P. W."
+      },
+      {
+        "family": "Lowes",
+        "given": "F. J."
+      },
+      {
+        "family": "Macmillan",
+        "given": "S."
+      },
+      {
+        "family": "Magnes",
+        "given": "W."
+      },
+      {
+        "family": "Mandea",
+        "given": "M."
+      },
+      {
+        "family": "Marsal",
+        "given": "S."
+      },
+      {
+        "family": "Matzka",
+        "given": "J."
+      },
+      {
+        "family": "Metman",
+        "given": "M. C."
+      },
+      {
+        "family": "Minami",
+        "given": "T."
+      },
+      {
+        "family": "Morschhauser",
+        "given": "A."
+      },
+      {
+        "family": "Mound",
+        "given": "J. E."
+      },
+      {
+        "family": "Nair",
+        "given": "M."
+      },
+      {
+        "family": "Nakano",
+        "given": "S."
+      },
+      {
+        "family": "Olsen",
+        "given": "N."
+      },
+      {
+        "family": "Pavón-Carrasco",
+        "given": "F. J."
+      },
+      {
+        "family": "Petrov",
+        "given": "V. G."
+      },
+      {
+        "family": "Ropp",
+        "given": "G."
+      },
+      {
+        "family": "Rother",
+        "given": "M."
+      },
+      {
+        "family": "Sabaka",
+        "given": "T. J."
+      },
+      {
+        "family": "Sanchez",
+        "given": "S."
+      },
+      {
+        "family": "Saturnino",
+        "given": "D."
+      },
+      {
+        "family": "Schnepf",
+        "given": "N. R."
+      },
+      {
+        "family": "Shen",
+        "given": "X."
+      },
+      {
+        "family": "Stolle",
+        "given": "C."
+      },
+      {
+        "family": "Tangborn",
+        "given": "A."
+      },
+      {
+        "family": "Tøffner-Clausen",
+        "given": "L."
+      },
+      {
+        "family": "Toh",
+        "given": "H."
+      },
+      {
+        "family": "Torta",
+        "given": "J. M."
+      },
+      {
+        "family": "Varner",
+        "given": "J."
+      },
+      {
+        "family": "Vervelidou",
+        "given": "F."
+      },
+      {
+        "family": "Vigneron",
+        "given": "P."
+      },
+      {
+        "family": "Wardinski",
+        "given": "I."
+      },
+      {
+        "family": "Wicht",
+        "given": "J."
+      },
+      {
+        "family": "Woods",
+        "given": "A."
+      },
+      {
+        "family": "Yang",
+        "given": "Y."
+      },
+      {
+        "family": "Zeren",
+        "given": "Z."
+      },
+      {
+        "family": "Zhou",
+        "given": "B."
+      }
+    ],
+    "container-title": "Earth, Planets and Space",
+    "id": "Alken2021international",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "title": "International Geomagnetic Reference Field: the thirteenth generation",
+    "type": "article-journal",
+    "volume": "73",
+    "article-number": "49",
+    "page": "49",
+    "URL": "https://doi.org/10.1186/s40623-020-01288-x"
+  },
+  {
+    "DOI": "10.1007/s11214-016-0275-y",
+    "ISSN": "0038-6308",
+    "author": [
+      {
+        "family": "Laundal",
+        "given": "K. M."
+      },
+      {
+        "family": "Richmond",
+        "given": "A. D."
+      }
+    ],
+    "container-title": "Space Science Reviews",
+    "id": "Laundal2017magnetic",
+    "issue": "1-4",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "page": "27-59",
+    "title": "Magnetic Coordinate Systems",
+    "type": "article-journal",
+    "volume": "206",
+    "URL": "https://doi.org/10.1007/s11214-016-0275-y"
+  },
+  {
+    "DOI": "10.1093/biomet/6.2-3.302",
+    "ISSN": "0006-3444",
+    "author": [
+      {
+        "literal": "Student"
+      }
+    ],
+    "container-title": "Biometrika",
+    "id": "Student1908probable",
+    "issue": "2-3",
+    "issued": {
+      "date-parts": [
+        [
+          1908
+        ]
+      ]
+    },
+    "page": "302-310",
+    "title": "Probable error of a correlation coefficient",
+    "type": "article-journal",
+    "volume": "6",
+    "URL": "https://doi.org/10.1093/biomet/6.2-3.302"
+  },
+  {
+    "DOI": "10.3115/v1/D14-1179",
+    "author": [
+      {
+        "family": "Cho",
+        "given": "Kyunghyun"
+      },
+      {
+        "dropping-particle": "van",
+        "family": "Merriënboer",
+        "given": "Bart"
+      },
+      {
+        "family": "Gulcehre",
+        "given": "Caglar"
+      },
+      {
+        "family": "Bahdanau",
+        "given": "Dzmitry"
+      },
+      {
+        "family": "Bougares",
+        "given": "Fethi"
+      },
+      {
+        "family": "Schwenk",
+        "given": "Holger"
+      },
+      {
+        "family": "Bengio",
+        "given": "Yoshua"
+      }
+    ],
+    "container-title": "Proceedings of the 2014 conference on empirical methods in natural language processing (EMNLP)",
+    "id": "Cho2014learning",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "page": "1724-1734",
+    "publisher": "Association for Computational Linguistics",
+    "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+    "type": "paper-conference",
+    "URL": "https://doi.org/10.3115/v1/D14-1179"
+  },
+  {
+    "URL": "https://arxiv.org/abs/1609.02907",
+    "author": [
+      {
+        "family": "Kipf",
+        "given": "Thomas N."
+      },
+      {
+        "family": "Welling",
+        "given": "Max"
+      }
+    ],
+    "container-title": "International conference on learning representations",
+    "id": "Kipf2017semi",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+    "type": "paper-conference"
+  },
+  {
+    "URL": "https://arxiv.org/abs/1711.05101",
+    "author": [
+      {
+        "family": "Loshchilov",
+        "given": "Ilya"
+      },
+      {
+        "family": "Hutter",
+        "given": "Frank"
+      }
+    ],
+    "container-title": "International conference on learning representations",
+    "id": "Loshchilov2019decoupled",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "title": "Decoupled Weight Decay Regularization",
+    "type": "paper-conference"
+  },
+  {
+    "DOI": "10.1214/aos/1176347265",
+    "ISSN": "0090-5364",
+    "author": [
+      {
+        "family": "Künsch",
+        "given": "Hans R."
+      }
+    ],
+    "container-title": "The Annals of Statistics",
+    "id": "Kunsch1989jackknife",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "page": "1217-1241",
+    "title": "The Jackknife and the Bootstrap for General Stationary Observations",
+    "type": "article-journal",
+    "volume": "17",
+    "URL": "https://doi.org/10.1214/aos/1176347265"
+  },
+  {
+    "DOI": "10.1002/jgra.50336",
+    "ISSN": "2169-9380",
+    "author": [
+      {
+        "family": "Rae",
+        "given": "I. Jonathan"
+      },
+      {
+        "family": "Murphy",
+        "given": "Kyle R."
+      },
+      {
+        "family": "Miles",
+        "given": "David M."
+      },
+      {
+        "family": "Watt",
+        "given": "Clare E. J."
+      },
+      {
+        "family": "Mann",
+        "given": "Ian R."
+      }
+    ],
+    "container-title": "Journal of Geophysical Research: Space Physics",
+    "id": "Rae2013comment",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "page": "3488-3496",
+    "title": "Comment on “Formation of substorm Pi2: A coherent response to auroral streamers and currents” by Y. Nishimura et al.",
+    "type": "article-journal",
+    "volume": "118",
+    "URL": "https://doi.org/10.1002/jgra.50336"
+  },
+  {
+    "DOI": "10.1002/2016JA023686",
+    "ISSN": "2169-9380",
+    "author": [
+      {
+        "family": "Dods",
+        "given": "J."
+      },
+      {
+        "family": "Chapman",
+        "given": "S. C."
+      },
+      {
+        "family": "Gjerloev",
+        "given": "J. W."
+      }
+    ],
+    "container-title": "Journal of Geophysical Research: Space Physics",
+    "id": "Dods2017characterizing",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "page": "1883-1902",
+    "title": "Characterizing the ionospheric current pattern response to southward and northward IMF turnings with dynamical SuperMAG correlation networks",
+    "type": "article-journal",
+    "volume": "122",
+    "URL": "https://doi.org/10.1002/2016JA023686"
+  },
+  {
+    "DOI": "10.48322/45bb-8792",
+    "URL": "https://doi.org/10.48322/45bb-8792",
+    "author": [
+      {
+        "family": "Papitashvili",
+        "given": "Natalia E."
+      },
+      {
+        "family": "King",
+        "given": "Joseph H."
+      }
+    ],
+    "id": "Papitashvili2020minute",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "note": "Data set",
+    "publisher": "Space Physics Data Facility",
+    "title": "OMNI 1-min Data Set",
+    "type": "dataset"
+  },
+  {
+    "DOI": "10.14989/267216",
+    "URL": "https://doi.org/10.14989/267216",
+    "author": [
+      {
+        "literal": "World Data Center for Geomagnetism, Kyoto"
+      },
+      {
+        "family": "Imajo",
+        "given": "S."
+      },
+      {
+        "family": "Matsuoka",
+        "given": "A."
+      },
+      {
+        "family": "Toh",
+        "given": "H."
+      },
+      {
+        "family": "Iyemori",
+        "given": "T."
+      }
+    ],
+    "id": "Kyoto2022ASY",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "publisher": "World Data Center for Geomagnetism, Kyoto",
+    "title": "Mid-latitude Geomagnetic Indices ASY and SYM (ASY/SYM Indices)",
+    "type": "dataset",
+    "note": "Citation follows the World Data Center for Geomagnetism, Kyoto."
+  },
+  {
+    "DOI": "10.1029/2022JA031175",
+    "ISSN": "2169-9380",
+    "author": [
+      {
+        "family": "Chaudhry",
+        "given": "S."
+      },
+      {
+        "family": "Chapman",
+        "given": "S. C."
+      },
+      {
+        "family": "Gjerloev",
+        "given": "J."
+      },
+      {
+        "family": "Beggan",
+        "given": "C. D."
+      }
+    ],
+    "container-title": "Journal of Geophysical Research: Space Physics",
+    "id": "Chaudhry2023global",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "title": "Global Dynamical Network of the Spatially Correlated Pc2 Wave Response for the 2015 St. Patrick’s Day Storm",
+    "type": "article-journal",
+    "volume": "128",
+    "article-number": "e2022JA031175",
+    "page": "e2022JA031175",
+    "URL": "https://doi.org/10.1029/2022JA031175"
+  },
+  {
+    "DOI": "10.1029/2023SW003514",
+    "ISSN": "1542-7390",
+    "author": [
+      {
+        "family": "Nair",
+        "given": "Manoj"
+      },
+      {
+        "family": "Redmon",
+        "given": "Rob"
+      },
+      {
+        "family": "Young",
+        "given": "Li-Yin"
+      },
+      {
+        "family": "Chulliat",
+        "given": "Arnaud"
+      },
+      {
+        "family": "Trotta",
+        "given": "Belinda"
+      },
+      {
+        "family": "Chung",
+        "given": "Christine"
+      },
+      {
+        "family": "Lipstein",
+        "given": "Greg"
+      },
+      {
+        "family": "Slavitt",
+        "given": "Isaac"
+      }
+    ],
+    "container-title": "Space Weather",
+    "id": "Nair2023magnet",
+    "issue": "10",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "title": "MagNet—A Data-Science Competition to Predict Disturbance Storm-Time Index (Dst) From Solar Wind Data",
+    "type": "article-journal",
+    "volume": "21",
+    "article-number": "e2023SW003514",
+    "page": "e2023SW003514",
+    "URL": "https://doi.org/10.1029/2023SW003514"
+  },
+  {
+    "DOI": "10.1029/2024JA032936",
+    "ISSN": "2169-9380",
+    "author": [
+      {
+        "family": "Gottesman",
+        "given": "Ari S."
+      },
+      {
+        "family": "Moldwin",
+        "given": "Mark B."
+      },
+      {
+        "family": "McCuen",
+        "given": "Brett A."
+      }
+    ],
+    "container-title": "Journal of Geophysical Research: Space Physics",
+    "id": "Gottesman2024identifying",
+    "issue": "10",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "title": "Identifying Ionospheric Small-Scale Currents: A Spatial Correlation Study Using Closely-Spaced Pairs of Ground Magnetometers",
+    "type": "article-journal",
+    "volume": "129",
+    "article-number": "e2024JA032936",
+    "page": "e2024JA032936",
+    "URL": "https://doi.org/10.1029/2024JA032936"
+  },
+  {
+    "DOI": "10.48550/arXiv.2609.00065",
+    "URL": "https://arxiv.org/abs/2609.00065",
+    "author": [
+      {
+        "family": "Kassis",
+        "given": "Timothy"
+      },
+      {
+        "family": "Agarwal",
+        "given": "Vinayak"
+      },
+      {
+        "family": "He",
+        "given": "Yuhuan"
+      },
+      {
+        "family": "Patel",
+        "given": "Darshil"
+      },
+      {
+        "family": "Brueckner",
+        "given": "Aubrey M."
+      }
+    ],
+    "id": "Kassis2026skills",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "arXiv:2609.00065",
+    "title": "Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents",
+    "type": "manuscript"
+  }
+]

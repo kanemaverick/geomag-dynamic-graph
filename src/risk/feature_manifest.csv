@@ -1,0 +1,45 @@
+name,tier,source,formula,lookback_hours,unit
+dst_t,A,hourly_qc.npz:dst,Dst(t),[t],nT
+dst_diff_1h,A,hourly_qc.npz:dst,Dst(t) - Dst(t-1),"[t-1, t]",nT
+dst_diff_3h,A,hourly_qc.npz:dst,Dst(t) - Dst(t-3),"[t-3, t]",nT
+dst_diff_6h,A,hourly_qc.npz:dst,Dst(t) - Dst(t-6),"[t-6, t]",nT
+dst_min_12h,A,hourly_qc.npz:dst,min(Dst[t-11..t]),"[t-11, t]",nT
+bs_t,A,hourly_qc.npz:bz,"Bs = max(0, -Bz) at t",[t],nT
+bs_mean_3h,A,hourly_qc.npz:bz,mean(bs[t-2..t]),"[t-2, t]",nT
+bs_max_3h,A,hourly_qc.npz:bz,max(bs[t-2..t]),"[t-2, t]",nT
+bs_mean_12h,A,hourly_qc.npz:bz,mean(bs[t-11..t]),"[t-11, t]",nT
+bs_max_12h,A,hourly_qc.npz:bz,max(bs[t-11..t]),"[t-11, t]",nT
+speed_t,A,hourly_qc.npz:speed,V (solar wind flow speed) at t,[t],km/s
+speed_mean_3h,A,hourly_qc.npz:speed,mean(speed[t-2..t]),"[t-2, t]",km/s
+speed_max_3h,A,hourly_qc.npz:speed,max(speed[t-2..t]),"[t-2, t]",km/s
+speed_mean_12h,A,hourly_qc.npz:speed,mean(speed[t-11..t]),"[t-11, t]",km/s
+speed_max_12h,A,hourly_qc.npz:speed,max(speed[t-11..t]),"[t-11, t]",km/s
+density_t,A,hourly_qc.npz:density,n (proton density) at t,[t],cm^-3
+density_mean_3h,A,hourly_qc.npz:density,mean(density[t-2..t]),"[t-2, t]",cm^-3
+density_max_3h,A,hourly_qc.npz:density,max(density[t-2..t]),"[t-2, t]",cm^-3
+density_mean_12h,A,hourly_qc.npz:density,mean(density[t-11..t]),"[t-11, t]",cm^-3
+density_max_12h,A,hourly_qc.npz:density,max(density[t-11..t]),"[t-11, t]",cm^-3
+pressure_t,A,hourly_qc.npz:pressure,P (flow dynamic pressure) at t,[t],nPa
+pressure_mean_3h,A,hourly_qc.npz:pressure,mean(pressure[t-2..t]),"[t-2, t]",nPa
+pressure_max_3h,A,hourly_qc.npz:pressure,max(pressure[t-2..t]),"[t-2, t]",nPa
+pressure_mean_12h,A,hourly_qc.npz:pressure,mean(pressure[t-11..t]),"[t-11, t]",nPa
+pressure_max_12h,A,hourly_qc.npz:pressure,max(pressure[t-11..t]),"[t-11, t]",nPa
+ey_t,A,"hourly_qc.npz:bz,speed","Ey = V * max(0, -Bz) * 0.001 at t",[t],mV/m
+ey_mean_3h,A,"hourly_qc.npz:bz,speed",mean(ey[t-2..t]),"[t-2, t]",mV/m
+ey_max_3h,A,"hourly_qc.npz:bz,speed",max(ey[t-2..t]),"[t-2, t]",mV/m
+ey_mean_12h,A,"hourly_qc.npz:bz,speed",mean(ey[t-11..t]),"[t-11, t]",mV/m
+ey_max_12h,A,"hourly_qc.npz:bz,speed",max(ey[t-11..t]),"[t-11, t]",mV/m
+raw_t70_n_active_t,B,evidence/physics/forecast_features.csv.gz:raw_t70_n_active,"Active stations |V_t| in 12h rolling dH window (>=10 finite, var>1e-12)","[t-12, t]",count
+raw_dh_rms_median_t,B,evidence/physics/forecast_features.csv.gz:raw_dh_rms_median,Cross-station median of 12h std(dH_i),"[t-12, t]",nT
+raw_dh_abs_mean_t,B,evidence/physics/forecast_features.csv.gz:raw_dh_abs_mean,Cross-station mean of 12h mean(|dH_i|),"[t-12, t]",nT
+raw_cm_evr_t,B,evidence/physics/forecast_features.csv.gz:raw_cm_evr,Spatial common-mode explained variance ratio Var(mean_i dH_i) / mean_i Var(dH_i),"[t-12, t]",ratio
+raw_t70_edge_density_t,C,evidence/physics/forecast_features.csv.gz:raw_t70_edge_density,Positive-correlation (r>=0.7) edge density |E_t|/|P_valid(t)| at t,"[t-12, t]","dimensionless [0,1]"
+raw_t70_edge_density_diff_3h,C,evidence/physics/forecast_features.csv.gz:raw_t70_edge_density,raw_t70_edge_density(t) - raw_t70_edge_density(t-3),"[t-15, t]","dimensionless [-1,1]"
+raw_t70_cross_lat_norm_density_t,C,evidence/physics/forecast_features.csv.gz:raw_t70_cross_lat_norm_density,Cross-latitude (|MLAT|>=60 <-> <40 deg) possible-edge normalized density at t,"[t-12, t]","dimensionless [0,1]"
+raw_t70_cross_lat_norm_density_diff_3h,C,evidence/physics/forecast_features.csv.gz:raw_t70_cross_lat_norm_density,raw_t70_cross_lat_norm_density(t) - raw_t70_cross_lat_norm_density(t-3),"[t-15, t]","dimensionless [-1,1]"
+raw_t70_global_transitivity_t,C,evidence/physics/forecast_features.csv.gz:raw_t70_global_transitivity,Global transitivity 3*triangles/connected_triples (r>=0.7) at t,"[t-12, t]","dimensionless [0,1]"
+raw_t70_global_transitivity_diff_3h,C,evidence/physics/forecast_features.csv.gz:raw_t70_global_transitivity,raw_t70_global_transitivity(t) - raw_t70_global_transitivity(t-3),"[t-15, t]","dimensionless [-1,1]"
+raw_t70_lcc_fraction_t,C,evidence/physics/forecast_features.csv.gz:raw_t70_lcc_fraction,Largest connected component fraction |C_max|/|V_t| (r>=0.7) at t,"[t-12, t]","dimensionless [0,1]"
+raw_t70_lcc_fraction_diff_3h,C,evidence/physics/forecast_features.csv.gz:raw_t70_lcc_fraction,raw_t70_lcc_fraction(t) - raw_t70_lcc_fraction(t-3),"[t-15, t]","dimensionless [-1,1]"
+cmrcos_t70_edge_density_t,C,evidence/physics/forecast_features.csv.gz:cmrcos_t70_edge_density,Coslat common-mode-removed positive-correlation (r>=0.7) edge density at t,"[t-12, t]","dimensionless [0,1]"
+cmrcos_t70_edge_density_diff_3h,C,evidence/physics/forecast_features.csv.gz:cmrcos_t70_edge_density,cmrcos_t70_edge_density(t) - cmrcos_t70_edge_density(t-3),"[t-15, t]","dimensionless [-1,1]"

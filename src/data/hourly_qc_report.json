@@ -1,0 +1,210 @@
+{
+  "generated_utc": "2026-12-22T17:09:17.269637+00:00",
+  "input_file": "hourly.npz",
+  "input_sha256": "448a6209b5d61e772548abbdf796d4522139c316475aeb483bcefb800f8efd6c",
+  "output_file": "hourly_qc.npz",
+  "output_bytes": 75299866,
+  "output_sha256": "38f557e8b96798c68cb6e76bd4c40f37dd16cde8a8b5b44164f3eef08916c9df",
+  "qc_rules": {
+    "dst_independent": true,
+    "qc1_physical_F_range_nT": [
+      18000.0,
+      75000.0
+    ],
+    "qc2_train_ref_max_dev_midlow_nT": 2000.0,
+    "qc2_train_ref_max_dev_highlat_nT": 3500.0,
+    "highlat_boundary_abs_mlat_deg": 60.0
+  },
+  "summary": {
+    "total_qc1_masked_station_hours": 19903,
+    "total_qc2_masked_station_hours": 8,
+    "total_masked_station_hours": 19911,
+    "affected_station_count": 1,
+    "post_qc_coverage": {
+      "train_2012_2021": 0.961,
+      "val_2022": 0.8273,
+      "test_2023_2024": 0.7017,
+      "overall_2012_2024": 0.9108
+    }
+  },
+  "affected_stations": {
+    "MOS": {
+      "mlat_deg": 51.354,
+      "train_ref_XYZ_nT": [
+        16738.2,
+        3219.6,
+        49854.9
+      ],
+      "train_ref_F_nT": 52689.41,
+      "qc1_masked_hours": 19903,
+      "qc1_first_last_utc": [
+        "2012-01-31T00",
+        "2014-07-09T09"
+      ],
+      "qc1_n_contiguous_runs": 49,
+      "qc2_masked_hours": 8,
+      "qc2_runs": [
+        {
+          "start_utc": "2014-07-09T10",
+          "end_utc": "2014-07-09T10",
+          "n_hours": 1
+        },
+        {
+          "start_utc": "2014-07-25T08",
+          "end_utc": "2014-07-25T11",
+          "n_hours": 4
+        },
+        {
+          "start_utc": "2015-01-29T09",
+          "end_utc": "2015-01-29T11",
+          "n_hours": 3
+        }
+      ],
+      "qc2_examples": [
+        {
+          "time_utc": "2014-07-09T10",
+          "orig_XYZ_nT": [
+            14328.7,
+            2660.8,
+            42756.8
+          ],
+          "orig_F_nT": 45172.3
+        },
+        {
+          "time_utc": "2014-07-25T08",
+          "orig_XYZ_nT": [
+            16578.2,
+            5430.4,
+            49591.2
+          ],
+          "orig_F_nT": 52570.1
+        },
+        {
+          "time_utc": "2014-07-25T09",
+          "orig_XYZ_nT": [
+            16580.6,
+            5421.2,
+            49584.2
+          ],
+          "orig_F_nT": 52563.3
+        },
+        {
+          "time_utc": "2014-07-25T10",
+          "orig_XYZ_nT": [
+            16594.3,
+            5417.1,
+            49584.2
+          ],
+          "orig_F_nT": 52567.2
+        },
+        {
+          "time_utc": "2014-07-25T11",
+          "orig_XYZ_nT": [
+            16601.2,
+            5412.8,
+            49586.2
+          ],
+          "orig_F_nT": 52570.8
+        },
+        {
+          "time_utc": "2015-01-29T09",
+          "orig_XYZ_nT": [
+            19148.1,
+            3402.7,
+            52446.0
+          ],
+          "orig_F_nT": 55935.8
+        },
+        {
+          "time_utc": "2015-01-29T10",
+          "orig_XYZ_nT": [
+            19529.3,
+            3283.2,
+            52593.5
+          ],
+          "orig_F_nT": 56198.3
+        },
+        {
+          "time_utc": "2015-01-29T11",
+          "orig_XYZ_nT": [
+            15335.4,
+            2199.5,
+            44598.3
+          ],
+          "orig_F_nT": 47212.5
+        }
+      ],
+      "total_masked_hours": 19911
+    }
+  },
+  "baseline_step_transitions_preserved": [
+    {
+      "code": "LSA",
+      "mlat_deg": 20.571,
+      "prev_utc": "2019-12-31T23",
+      "step_utc": "2020-01-01T00",
+      "delta_1h_XYZ_nT": [
+        4.02,
+        -385.15,
+        279.5
+      ],
+      "median_72h_shift_XYZ_nT": [
+        -5.9,
+        -368.81,
+        286.3
+      ],
+      "recommended_handling": "Preserve valid absolute values; mask only cross-step 1h/rolling difference across step_utc."
+    },
+    {
+      "code": "MOS",
+      "mlat_deg": 51.354,
+      "prev_utc": "2015-01-30T07",
+      "step_utc": "2015-01-30T08",
+      "delta_1h_XYZ_nT": [
+        1423.3,
+        1521.5,
+        1764.0
+      ],
+      "median_72h_shift_XYZ_nT": [
+        -12.5,
+        -261.45,
+        -63.2
+      ],
+      "recommended_handling": "Preserve valid absolute values; mask only cross-step 1h/rolling difference across step_utc."
+    },
+    {
+      "code": "MOS",
+      "mlat_deg": 51.354,
+      "prev_utc": "2015-01-30T08",
+      "step_utc": "2015-01-30T09",
+      "delta_1h_XYZ_nT": [
+        -1431.8,
+        -1532.8,
+        -1764.4
+      ],
+      "median_72h_shift_XYZ_nT": [
+        -12.95,
+        -262.2,
+        -63.95
+      ],
+      "recommended_handling": "Preserve valid absolute values; mask only cross-step 1h/rolling difference across step_utc."
+    },
+    {
+      "code": "WMQ",
+      "mlat_deg": 34.876,
+      "prev_utc": "2019-12-31T23",
+      "step_utc": "2020-01-01T00",
+      "delta_1h_XYZ_nT": [
+        -410.03,
+        116.4,
+        391.5
+      ],
+      "median_72h_shift_XYZ_nT": [
+        -416.15,
+        117.13,
+        391.5
+      ],
+      "recommended_handling": "Preserve valid absolute values; mask only cross-step 1h/rolling difference across step_utc."
+    }
+  ]
+}

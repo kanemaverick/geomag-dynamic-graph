@@ -1,0 +1,5 @@
+PASS 2005 only 105120 ticks, 105094 legal, 76121 scored, 1627 positive, 549 covered events <- replay/support and scores CSV, events.csv
+PASS S H2 all/covered 403 315 q99 0.25034593 triggers/alerts/hits 486 226 8 <- replay/issues.csv, alarm_metrics.csv
+PASS activity H2 all/covered 403 315 q99 109.84818922 triggers/alerts/hits 244 103 0 <- replay/issues.csv, alarm_metrics.csv
+PASS 10 annual estimates and CIs. S AP, prevalence, AUC [0.02218043, 0.02137387, 0.50018977] <- replay/annual.csv, calendar_blocks.csv
+PASS independent 2005 case subset 429 night-day pp -0.811379 <- replay/{pairing,case_inclusion,case_effects}.csv

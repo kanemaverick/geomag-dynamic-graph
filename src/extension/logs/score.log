@@ -1,0 +1,18 @@
+Aligned predictions 1416042 different 3 max abs nT 1.4901161193847656e-08
+full_2324 17482 valid nodes 47.374899897036954 zero pairs 0 zero edges 0
+masked_2324 17482 valid nodes 14.818270220798535 zero pairs 0 zero edges 6
+year_2025 8698 valid nodes 14.77040699011267 zero pairs 0 zero edges 3
+case                   full_2324  masked_2324  year_2025
+model                                                   
+gnn_absolute            6.619644     6.725843   6.570575
+gnn_dynamic_obs         6.611779     6.706668   6.575400
+gnn_dynamic_perm        6.611936     6.715516   6.553475
+gnn_identity            6.638214     6.728181   6.578971
+gnn_signed              6.617032     6.711044   6.571739
+gnn_static_geo          6.582070     6.672267   6.569978
+mlp_dst_sw              6.756403     6.756403   6.563934
+nograph_station_gru     6.580835     6.702606   6.591443
+obrien_mcpherron_2000   7.314179     7.314179   7.357052
+persistence             8.091045     8.091045   8.010303
+ridge_dst_sw            6.726449     6.726449   6.553361
+ALL TABLES COMPLETE

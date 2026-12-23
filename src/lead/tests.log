@@ -1,0 +1,11 @@
+test_published (__main__.Delivery) ... ok
+test_calendar_and_zero_denominators (__main__.Rules) ... ok
+test_exact_and_lead (__main__.Rules) ... ok
+test_fixed_cooldown_labels_do_not_depend_on_matching (__main__.Rules) ... ok
+test_threshold_history (__main__.Rules) ... ok
+test_transitive_merge_one_to_one (__main__.Rules) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.272s
+
+OK

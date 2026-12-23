@@ -1,0 +1,4 @@
+target,period,n,first_t,last_t,first_issue_end,last_verification_end,nodes_min,nodes_median,nodes_max,empty_nodes,edges_median,empty_edges
+dst,all,17482,2023-01-03T11:00Z,2024-12-31T20:00Z,2023-01-03T12:00Z,2025-01-01T00:00Z,36,43.0,55,0,92.0,0
+dst,2023,8701,2023-01-03T11:00Z,2023-12-31T23:00Z,2023-01-03T12:00Z,2024-01-01T03:00Z,45,53.0,55,0,120.0,0
+dst,2024,8781,2024-01-01T00:00Z,2024-12-31T20:00Z,2024-01-01T01:00Z,2025-01-01T00:00Z,36,42.0,53,0,67.0,0

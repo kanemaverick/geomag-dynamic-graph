@@ -1,0 +1,10 @@
+#let doc(body) = [#metadata(body) <article>]
+#let titleline(n,name)=metadata((t:"titleline",n:n,name:name))
+#let sub(name)=metadata((t:"sub",name:name))
+#let titleblock(title,subtitle)=metadata((t:"titleblock",title:title,subtitle:subtitle))
+#let cap(num,head,note,k:"图")=metadata((t:"cap",n:num,head:head,note:note,k:k))
+#let tabtitle(num,head)=metadata((t:"tabtitle",n:num,head:head))
+#let note(body)=metadata((t:"note",body:body))
+#let im(path,alt,w:100%,ht:auto)=metadata((t:"im",path:path,alt:alt,w:w,ht:ht))
+#let citep(s)=metadata((t:"cite",s:s))
+#let refrow(n,body)=metadata((t:"refrow",n:n,body:body))

@@ -1,0 +1,19 @@
+Aligned 17482 timestamps x 9 models x 3 seeds. Forecasts and observations finite.
+                model horizon     n  rmse_nT   mae_nT        r  skill_mse  skill_rmse
+          persistence   mean3 17482 8.091045 4.917439 0.947995   0.000000    0.000000
+obrien_mcpherron_2000   mean3 17482 7.314179 4.639887 0.956437   0.199103    0.105821
+         ridge_dst_sw   mean3 17482 6.726449 4.194328 0.962788   0.322995    0.177869
+           mlp_dst_sw   mean3 17482 6.756403 4.116250 0.962225   0.315465    0.173164
+  nograph_station_gru   mean3 17482 6.580835 4.053269 0.964272   0.350957    0.194922
+         gnn_identity   mean3 17482 6.638214 4.049704 0.963565   0.339289    0.187692
+       gnn_static_geo   mean3 17482 6.582070 4.042165 0.964200   0.350883    0.194896
+     gnn_dynamic_perm   mean3 17482 6.611936 4.036960 0.963817   0.344862    0.191160
+      gnn_dynamic_obs   mean3 17482 6.611779 4.050393 0.963869   0.345207    0.191402
+          model  h  obs_min_nT             obs_start_utc               obs_end_utc  pred_min_nT            pred_start_utc              pred_end_utc  lag_h  min_error_nT  pred_at_obs_min_nT  error_at_obs_min_nT  issue_end_at_obs_min_utc
+gnn_dynamic_obs  1      -406.0 2024-05-11 02:00:00+00:00 2024-05-11 03:00:00+00:00  -412.191520 2024-05-11 02:00:00+00:00 2024-05-11 03:00:00+00:00      0     -6.191520         -412.191520            -6.191520 2024-05-11 02:00:00+00:00
+gnn_dynamic_obs  2      -406.0 2024-05-11 02:00:00+00:00 2024-05-11 03:00:00+00:00  -403.566730 2024-05-11 03:00:00+00:00 2024-05-11 04:00:00+00:00      1      2.433270         -311.697380            94.302620 2024-05-11 01:00:00+00:00
+gnn_dynamic_obs  3      -406.0 2024-05-11 02:00:00+00:00 2024-05-11 03:00:00+00:00  -385.749213 2024-05-11 05:00:00+00:00 2024-05-11 06:00:00+00:00      3     20.250787         -272.226997           133.773003 2024-05-11 00:00:00+00:00
+exit=0
+identical ensemble_metrics.csv
+identical may2024_aligned_curves.csv
+identical may2024_ensemble_minima.csv

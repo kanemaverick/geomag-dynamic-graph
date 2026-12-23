@@ -1,0 +1,64 @@
+[
+  {
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/wdc/Sec3.html",
+    "utc": "2026-12-22T19:52:43.448185+00:00",
+    "status": 200,
+    "bytes": 40341,
+    "sha256": "c2411c5813a5d62aa53353d6f879a51f2463a7cc39b8a562cfd61476a416c9fd",
+    "linked_definitions": [
+      "AEDst_version_def_v4.pdf"
+    ]
+  },
+  {
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/wdc/pdf/AEDst_version_def_v4.pdf",
+    "utc": "2026-12-22T19:52:49.126061+00:00",
+    "status": 200,
+    "bytes": 749786,
+    "sha256": "b149dd719bcdab2df90511f55e83e2cea6c7b441f8208c124be6211ed2c98de3",
+    "p1_mentions_1990": true,
+    "p1_mentions_not_available": true
+  },
+  {
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/aeasy/index.html",
+    "utc": "2026-12-22T19:52:53.874022+00:00",
+    "status": 200,
+    "bytes": 13172,
+    "sha256": "bac2e4a843db410406bee047644a45cf428aebb0d46681d4ed37c5ca121224c6"
+  },
+  {
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/aeasy/index-j.html",
+    "utc": "2026-12-22T19:52:58.590847+00:00",
+    "status": 200,
+    "bytes": 13100,
+    "sha256": "f5b85897ba0ff6744761d4d94e4a603bfd4c5052e4456e3ef9e636eccecc4dc6"
+  },
+  {
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/",
+    "utc": "2026-12-22T19:53:03.227709+00:00",
+    "status": 200,
+    "bytes": 36679,
+    "sha256": "6618934b0d8161838d43ec099abe4a92e46bd84a410f8c3f01b1c173895432fa"
+  },
+  {
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/hapi/formats",
+    "utc": "2026-12-22T19:53:07.983186+00:00",
+    "status": 200,
+    "bytes": 31156,
+    "sha256": "d7d66393bb0795183830b30e55a081e0e25c6b8ea444c49350317ca30d15b801"
+  },
+  {
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/wdc/pdf/AEDst_version_def_v3.pdf",
+    "utc": "2026-12-22T19:53:13.618441+00:00",
+    "status": 404
+  },
+  {
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/wdc/pdf/AEDst_version_def_v2.pdf",
+    "utc": "2026-12-22T19:53:18.271152+00:00",
+    "status": 404
+  },
+  {
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/wdc/pdf/AEDst_version_def_v5.pdf",
+    "utc": "2026-12-22T19:53:30.377627+00:00",
+    "status": 404
+  }
+]

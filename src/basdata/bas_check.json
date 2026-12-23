@@ -1,0 +1,42 @@
+{
+  "distinct_contributors": 179,
+  "training_candidates": 125,
+  "observed_ae_codes": [
+    "ABK",
+    "BRW",
+    "CCS",
+    "CMO",
+    "DIK",
+    "FCC",
+    "LRV",
+    "NAQ",
+    "PBK",
+    "PBQ",
+    "TIK",
+    "YKC"
+  ],
+  "observed_dst_codes": [],
+  "selected": 68,
+  "min_train_hours": 28354,
+  "max_train_hours": 70124,
+  "padded_rows": 105339250,
+  "prior_rows": 3233550,
+  "following_rows": 3242558,
+  "month_rows": 98863142,
+  "invalid_triplets": 0,
+  "padded_invalid": 0,
+  "distinct_slots": 1262304,
+  "duplicated_station_slots": 0,
+  "duplicated_bin_slots": 0,
+  "bad_timestamps": 0,
+  "unequal_adjacent_overlaps": 34,
+  "distinct_spatial_bins": 558,
+  "colat_range_deg": [
+    3.2706652366507236,
+    39.76158839840973
+  ],
+  "longitude_range_deg": [
+    0.28954598033543805,
+    359.81577448156395
+  ]
+}

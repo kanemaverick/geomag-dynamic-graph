@@ -1,0 +1,18 @@
+commit 69bbc9e71c55d3d8c0f722dfec7aeffb7ba34582
+Date:   Wed Dec 23 00:56:56 2026 +0800
+
+    experiment: switch training loss from MSE to horizon-balanced RMSE
+
+diff --git a/src/config.py b/src/config.py
+index 1fd3e44..8c2a056 100644
+--- a/src/config.py
++++ b/src/config.py
+@@ -44,7 +44,7 @@ class ExperimentConfig:
+     weight_decay: float = 1e-4
+     grad_clip: float = 2.0
+     early_stop_patience: int = 7
+-    loss_type: str = "mse"             # "mse", "rmse", or "huber"
++    loss_type: str = "rmse"            # "mse", "rmse", or "huber"
+     huber_delta: float = 15.0
+     lr_scheduler: str = "cosine"       # "cosine" or "plateau"
+     num_threads: int = 2

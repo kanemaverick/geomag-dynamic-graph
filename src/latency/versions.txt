@@ -1,0 +1,5 @@
+e30da1f4c40d75b579da7519a1796289d36f5aee 2026-12-23T05:02:17+08:00 Report the frozen historical replay with all seeds
+61eb79a2ca06a303a173df86eb83b1ef62a834e9 2026-12-23T04:39:24+08:00 Document frozen controls and derive comparison report from verified CSVs
+e3e539a9dd36e3c2cecd11e003840d963931bfd0 2026-12-23T04:36:37+08:00 Freeze counterfactual checks, score schema and paired calendar contrasts
+b4c9a5515bba6448ac4327cffa72ee446c758dca 2026-12-23T04:30:22+08:00 Restore existing WDC MLT constants before fitting
+56157df1318e43df462b87f50471080494c65cbe 2026-12-23T04:29:41+08:00 Freeze latency training and split logic

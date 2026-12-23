@@ -1,0 +1,17 @@
+test_24h_no_missing_no_repeated_crossing (__main__.DetectorTest) ... ok
+test_grid_gaps_and_split_reset (__main__.DetectorTest) ... ok
+test_inclusive_threshold_fixed_cooldown (__main__.DetectorTest) ... ok
+test_linear_quantile_training_eligible_only (__main__.DetectorTest) ... ok
+test_matching_earliest_unused_and_boundaries (__main__.DetectorTest) ... ok
+test_no_alert_is_missing_far_and_lead (__main__.DetectorTest) ... ok
+test_no_future_inputs_even_at_trigger_or_cooldown (__main__.DetectorTest) ... ok
+test_peak_excludes_event_and_keeps_signed_ties (__main__.DetectorTest) ... ok
+test_same_resampled_events_in_both_columns (__main__.DetectorTest) ... ok
+test_independent_hour_loop (__main__.PublishedTest) ... ok
+test_pairing_and_bootstrap (__main__.PublishedTest) ... ok
+test_reference_counts_and_utc_event_sets (__main__.PublishedTest) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.765s
+
+OK

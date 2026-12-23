@@ -1,0 +1,5 @@
+PASS available event_minus_quiet pp [2.525545 1.508646 3.536035]
+PASS available event_minus_risk pp [ 0.554647 -0.408182  1.531711]
+PASS common event_minus_quiet pp [2.734346 1.647705 3.802697]
+PASS common event_minus_risk pp [ 0.613723 -0.456691  1.699422]
+PASS 294 times aligned to 49 physics pairs, 98 station intersections, 7 availability and 18 effect rows. Max float64 gaps (pp) {'available': 4.1967723513058885e-07, 'common': 4.440892098500626e-16}

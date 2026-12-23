@@ -1,0 +1,198 @@
+{
+  "archive": "hourly_2025.npz",
+  "bytes": 1760455,
+  "sha256": "a92c707479a2c5828e55dc85920d62753c9a8e0be840c0c47223376becda47c8",
+  "n_hours": 8760,
+  "start_utc": "2025-01-01T00",
+  "end_utc": "2025-12-31T23",
+  "active_codes": [
+    "CBI",
+    "CKI",
+    "CLF",
+    "CNB",
+    "EYR",
+    "GNG",
+    "HUA",
+    "KDU",
+    "KNY",
+    "LRV",
+    "MCQ",
+    "MMB",
+    "SBL",
+    "TDC",
+    "TSU"
+  ],
+  "xyz_valid": 129590,
+  "xyz_total": 595680,
+  "xyz_coverage": 0.21754969110932043,
+  "xyz_valid_given_archive": 0.9862252663622527,
+  "active_histogram": {
+    "13": 34,
+    "14": 1742,
+    "15": 6984
+  },
+  "mean_active": 14.79337899543379,
+  "missing_given_archive": 1810,
+  "http_status_counts": {
+    "202": 53,
+    "200": 15
+  },
+  "format_counts": {
+    "orientations": {
+      "HDZF": 24,
+      "XYZF": 156
+    },
+    "data_qualities": {
+      "Definitive": 180
+    },
+    "timestamp_stats": {
+      "minute_00": 131400
+    }
+  },
+  "quality_counts": {
+    "sentinel_component_count": 5408,
+    "duplicate_exact": 0,
+    "duplicate_conflict": 0,
+    "pre_qc_partial": 11,
+    "qc1": 0,
+    "qc2": 0
+  },
+  "anomalies": {
+    "jumps_gt_1000": 1,
+    "isolated_spikes": 0,
+    "quiet_steps_24h": 0,
+    "steps_72h": 0
+  },
+  "hdz_vs_xyz": {
+    "CBI": {
+      "n_compared_xyz": 8737,
+      "differing_component_masks": 0,
+      "max_component_abs_diff_nT": 0.04999974687279973
+    },
+    "LRV": {
+      "n_compared_xyz": 8760,
+      "differing_component_masks": 0,
+      "max_component_abs_diff_nT": 0.04999653612685506
+    }
+  },
+  "minute_checks": {
+    "station_days": 195,
+    "usable_days": 193,
+    "interior_hours": 4209,
+    "best_aligned_days": 193
+  },
+  "f_checked": 129590,
+  "f_gt50": 0,
+  "omni": {
+    "dst": {
+      "valid": 8760,
+      "missing": 0,
+      "fraction": 1.0,
+      "min": -217.0,
+      "first_min_utc": "2025-11-12T04",
+      "max": 58.0,
+      "first_max_utc": "2025-03-21T16",
+      "longest_gap": 0
+    },
+    "bz": {
+      "valid": 8712,
+      "missing": 48,
+      "fraction": 0.9945205479452055,
+      "min": -32.6,
+      "first_min_utc": "2025-11-12T01",
+      "max": 17.8,
+      "first_max_utc": "2025-06-01T15",
+      "longest_gap": 9
+    },
+    "speed": {
+      "valid": 8699,
+      "missing": 61,
+      "fraction": 0.9930365296803653,
+      "min": 281.0,
+      "first_min_utc": "2025-01-28T04",
+      "max": 1092.0,
+      "first_max_utc": "2025-06-01T12",
+      "longest_gap": 10
+    },
+    "density": {
+      "valid": 8699,
+      "missing": 61,
+      "fraction": 0.9930365296803653,
+      "min": 0.1,
+      "first_min_utc": "2025-09-07T02",
+      "max": 70.3,
+      "first_max_utc": "2025-03-21T18",
+      "longest_gap": 10
+    },
+    "pressure": {
+      "valid": 8699,
+      "missing": 61,
+      "fraction": 0.9930365296803653,
+      "min": 0.05,
+      "first_min_utc": "2025-09-07T02",
+      "max": 32.34,
+      "first_max_utc": "2025-11-12T01",
+      "longest_gap": 10
+    }
+  },
+  "omni_joint": 8687,
+  "dst_check": {
+    "kyoto_col11_14_days": {
+      "PPX1": 365
+    },
+    "nasa_provisional": [
+      "2021-01-01 (001) - 2026-10-31 (304)   Provisional Dst indices"
+    ],
+    "kyoto_equal_hours": 8760,
+    "interior_comparison_omni_t_kyoto_t_plus_lag": {
+      "-1": {
+        "n": 8758,
+        "mismatches": 7773,
+        "mae_nT": 3.472824845855218
+      },
+      "0": {
+        "n": 8758,
+        "mismatches": 0,
+        "mae_nT": 0.0
+      },
+      "1": {
+        "n": 8758,
+        "mismatches": 7773,
+        "mae_nT": 3.4725964832153458
+      }
+    }
+  },
+  "issues": 8698,
+  "first_issue": "2025-01-03T11",
+  "last_issue": "2025-12-31T20",
+  "missing_issues": 0,
+  "issue_valid_pair_minmax": [
+    78,
+    105
+  ],
+  "zero_pair_issues": 0,
+  "zero_edge_issues": 3,
+  "zero_pair_complete_windows": 0,
+  "first_crossings": {
+    "-50": {
+      "hours_le": 551,
+      "confirmed": 32,
+      "with_pre1": 32,
+      "with_all_pre": 32,
+      "first_confirmed": "2025-01-04T07",
+      "censored": [
+        "2025-01-01T09"
+      ]
+    },
+    "-100": {
+      "hours_le": 70,
+      "confirmed": 6,
+      "with_pre1": 6,
+      "with_all_pre": 6,
+      "first_confirmed": "2025-04-16T14",
+      "censored": [
+        "2025-01-01T12"
+      ]
+    }
+  }
+}

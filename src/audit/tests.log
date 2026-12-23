@@ -1,0 +1,44 @@
+substorm unittest exit=0
+test_cluster_bootstrap_deterministic_and_unbiased (test_pipeline.TestSubstormNetworkPipeline) ... ok
+test_igrf13_dipole_coords (test_pipeline.TestSubstormNetworkPipeline) ... ok
+test_pairwise_corr_matches_scipy_with_nans_and_large_offset (test_pipeline.TestSubstormNetworkPipeline) ... substorm/src/03_network_analysis.py:76: RuntimeWarning: divide by zero encountered in matmul
+  N = M.T @ M                       # common valid count per pair
+substorm/src/03_network_analysis.py:76: RuntimeWarning: overflow encountered in matmul
+  N = M.T @ M                       # common valid count per pair
+substorm/src/03_network_analysis.py:76: RuntimeWarning: invalid value encountered in matmul
+  N = M.T @ M                       # common valid count per pair
+substorm/src/03_network_analysis.py:77: RuntimeWarning: divide by zero encountered in matmul
+  Sx = Z.T @ M                      # sum of z_i over common valid minutes
+substorm/src/03_network_analysis.py:77: RuntimeWarning: overflow encountered in matmul
+  Sx = Z.T @ M                      # sum of z_i over common valid minutes
+substorm/src/03_network_analysis.py:77: RuntimeWarning: invalid value encountered in matmul
+  Sx = Z.T @ M                      # sum of z_i over common valid minutes
+substorm/src/03_network_analysis.py:79: RuntimeWarning: divide by zero encountered in matmul
+  Sxx = (Z * Z).T @ M
+substorm/src/03_network_analysis.py:79: RuntimeWarning: overflow encountered in matmul
+  Sxx = (Z * Z).T @ M
+substorm/src/03_network_analysis.py:79: RuntimeWarning: invalid value encountered in matmul
+  Sxx = (Z * Z).T @ M
+substorm/src/03_network_analysis.py:81: RuntimeWarning: divide by zero encountered in matmul
+  Sxy = Z.T @ Z
+substorm/src/03_network_analysis.py:81: RuntimeWarning: overflow encountered in matmul
+  Sxy = Z.T @ Z
+substorm/src/03_network_analysis.py:81: RuntimeWarning: invalid value encountered in matmul
+  Sxy = Z.T @ Z
+ok
+test_strict_causality_no_future_leakage (test_pipeline.TestSubstormNetworkPipeline) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.021s
+
+OK
+short release_tools check exit=0
+[1] 56304 forecasts, common keys and phase counts, pooled correlations from centered sums OK
+[2] per-event RMSE/MAE recomputed from n/SSE/SAE (1887 rows): OK
+[3] pooled RMSE/MAE and equal-weight event RMSE per seed/phase/split recomputed: OK
+[4a] event-level RMSE differences recomputed (171 rows): OK
+[4b] paired-event bootstrap intervals recomputed from event sums (144 rows, seeds as in run): OK
+[5] metrics_summary seed means consistent with by-seed metrics: OK
+[6] test completeness: 11 events x 3 horizons x 7 models, seeds 3/3/3/3/3/1/1, 335 windows each: OK
+
+RELEASE RECOMPUTE CHECK PASSED.

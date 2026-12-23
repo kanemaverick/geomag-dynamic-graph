@@ -1,0 +1,32 @@
+﻿地磁研究离线证据包
+
+完整包和 4 个独立分包任选一种。所有分包都需来自同一批。请保留本说明及 SHA256SUMS.txt。
+各分包都是标准 ZIP，成员互不重复，均小于 45,000,000 字节。不要拼接 ZIP 字节或让软件查找多卷格式。
+两种方式均得到同一 evidence 目录，含 929 个文件，其中根清单记录 928 项。
+根清单 evidence/SHA256SUMS 的 SHA-256 为 3019374fa408cda3c668f68b8119575ed7911abb87c48a62d3bfa5cd3c3a0795
+
+一、解压到短路径下的全新目录
+完整包直接解压一次。只用分包时，Windows 可对每个 ZIP 选择“全部提取”，把目标改为同一个空白工作目录，允许合并文件夹。
+macOS 可将每个 ZIP 放入各自空目录并双击，再将解出的 evidence 内各项拷到同一个新 evidence 中。遇同名文件夹时逐级打开并合并内容，勿整目录替换。遇同名文件请停止并核对批次。
+也可把所有分包和 SHA256SUMS.txt 放在一起，在所在目录执行下一整行，先校验分包，再合并到尚不存在的 unpacked/evidence。无需完整 ZIP。
+python -c "from pathlib import Path as P; import hashlib,zipfile,sys; a=[(h,P(n)) for h,n in (l.split() for l in P('SHA256SUMS.txt').read_text().splitlines()) if n.startswith('evidence-part-')]; len(a)==4 and all(hashlib.sha256(p.read_bytes()).hexdigest()==h for h,p in a) or sys.exit('SHA-256 failed'); d=P('unpacked'); d.mkdir(); [zipfile.ZipFile(p).extractall(d) for h,p in a]"
+
+二、校验与离线复算
+Windows 无 python 命令时改用 py -3，macOS 改用 python3。命令只读取可信文件，解压命令仅用标准库，统计复核另需 NumPy 和 pandas。建议 Python 3.11、NumPy 2.x、pandas 2.2–2.3。
+在 Windows 下建议加 -X utf8，避免本地编码影响中文输出。请先比照下列 SHA-256。Windows 可用 PowerShell 的 Get-FileHash -Algorithm SHA256 文件名，macOS 可用 shasum -a 256 文件名。
+进入解出的 evidence 目录，所有日志文件另存至目录外，避免自动生成隐藏文件或缓存。
+python -X utf8 -B audit/verify_all.py
+仅检查目录清单、参数、补丁与已知隐私模式可用 python -B audit/package.py --verify。
+若同时持有完整 ZIP、全套分包及两个外部文本，可从 evidence 运行 python -B audit/bundle.py --verify ZIP所在目录。
+审计细节见 audit/README.md，重建实验见 audit/REPRODUCE.md。复核不下载数据、不重新训练。保留来源许可，衍生量可反推部分指数，不含原始台站档。
+
+三、文件字节数与 SHA-256
+evidence-full.zip   170342860   dacea15fbd8c0686c6e5485496f48dee0b72801779112aaa3199feb79e241f91
+evidence-part-01.zip   44997616   4fe5c4f10702b9ed8f53c68057bc84099e7855c9dd7945b73bb1fb6937f25626
+   extension、latency、phase
+evidence-part-02.zip   44945800   90260840d87fbbe99a0776e6963c6b5060a608a80a6a31450b300b903a58dcc9
+   aecheck、audit、basdata、data、jumps、lead、opportunity、physics/hourly_topology_2020_2024.csv.gz、readout、replay、risk、state
+evidence-part-03.zip   44997791   650127dbceea5f4915ee9b889461bb79d0692863235332322a0b91ed3f47a35e
+   根清单和说明、blind、extdata、physics（除 hourly_topology_2020_2024.csv.gz）、polar、state2、window
+evidence-part-04.zip   35401719   f7dfd5cd9bc17535cefbcc56c6d3ac7f871ac7f67e8146d7a1106e26c5f7b496
+   model、polar5、pulse、replication、short、substorm

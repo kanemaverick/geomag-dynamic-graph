@@ -1,0 +1,28 @@
+{
+  "module": "study/physics/station_influence",
+  "diagnostic_type": "case_driven_post_hoc_sensitivity",
+  "run_utc": "2026-12-22T17:55:46.157696+00:00",
+  "wall_seconds": 1.12,
+  "git_commit": "9f9793f966971811003d8404a05dc80a08ecfb10",
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "omp_num_threads": "2"
+  },
+  "dataset": {
+    "source_file": "../data/hourly_qc.npz",
+    "sha256": "38f557e8b96798c68cb6e76bd4c40f37dd16cde8a8b5b44164f3eef08916c9df",
+    "size_bytes": "75299866",
+    "time_start": "2012-01-01T00",
+    "time_end": "2024-12-31T23",
+    "n_times": "113976",
+    "n_stations": "68"
+  },
+  "primary_catalogs_used": {
+    "n_events_dst50_nonoverlap": 49,
+    "n_quiet_controls": 49,
+    "n_at_risk_controls": 49,
+    "n_unique_eval_hours": 1911
+  }
+}

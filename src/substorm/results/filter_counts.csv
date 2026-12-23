@@ -1,0 +1,16 @@
+scope,step,count,note
+full_1990_2022,0_all_rows,235122,MD5=82f9fcf273a8d0300492ee3ee7dee848; monotonic=False
+full_1990_2022,1_phase_eq_2,87081,All SOPHIE expansion onsets (EPT80)
+full_1990_2022,2_flag_eq_0,70759,Non-flagged substorm expansions
+full_1990_2022,3_prev_phase_eq_1,45808,Preceded directly by growth phase (Phase==1)
+full_1990_2022,4_isolated_ge_3h_any_p2,23071,Primary: >=3h from any prior Phase==2 (any Flag)
+full_1990_2022,4b_audit_isolated_ge_3h_flag0_p2,26145,Audit only: >=3h from prior Flag==0 Phase==2
+year_2022,0_all_rows,9797,All SOPHIE phase transitions in UTC 2022
+year_2022,1_phase_eq_2,3809,Phase==2 in 2022
+year_2022,2_flag_eq_0,2502,Phase==2 & Flag==0 in 2022
+year_2022,3_prev_phase_eq_1,1287,Phase==2 & Flag==0 & prior row Phase==1
+year_2022,4_isolated_ge_3h_any_p2,523,Primary: >=3h since prior Phase==2 (any Flag)
+year_2022,4b_audit_isolated_ge_3h_flag0_p2,701,Audit only: >=3h since prior Flag==0 Phase==2
+year_2022,5_within_2022_grid_margin,522,"Margins [-90, +60] min inside 2022 UTC year"
+year_2022,6_matched_control_no_replacement,488,Matched to same-month same-UT quiet day (+/-90m no Phase==2) without replacement
+year_2022_equinox_mar_sep,6_matched_control_no_replacement,90,Pre-specified Mar+Sep equinoctial subset

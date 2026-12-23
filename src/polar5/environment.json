@@ -1,0 +1,13 @@
+{
+  "python": "3.13.7",
+  "numpy": "2.3.3",
+  "threads": 1,
+  "block": 64,
+  "platform": "Windows",
+  "hourly_sha256": "630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2",
+  "five_sha256": "46fbc3b51ab1cbc9cc5d6f6f5ae796013cebc3772f41ee08f85d9d21d9ecb26c",
+  "unique_windows": 114301,
+  "windows_evaluated": 118030,
+  "elapsed_seconds": 67.43,
+  "peak_working_set_bytes": 472190976
+}

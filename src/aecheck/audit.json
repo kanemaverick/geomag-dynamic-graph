@@ -1,0 +1,81 @@
+{
+  "finished_utc": "2026-12-22T19:49:46.521043+00:00",
+  "years": [
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008
+  ],
+  "polar_sha256": "630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2",
+  "annual_omni_sha256_checked": 12,
+  "npz_matches_omni": true,
+  "python": "3.13.7",
+  "numpy": "2.3.3",
+  "hapi_info": {
+    "min_ae": {
+      "HAPI": "3.3.1",
+      "title": "AE Indices (Best Available, 1-minute)",
+      "startDate": "1975-01-01T00:00:00Z",
+      "stopDate": "2026-12-22T20:00:00Z",
+      "cadence": "PT1M",
+      "timeStampLocation": "center",
+      "maxRequestDuration": "P366D",
+      "modificationDate": "2026-12-22T12:43:31Z",
+      "resourceID": "doi:10.17593/15031-54800",
+      "versionCode": {
+        "name": "versionCode",
+        "type": "integer",
+        "units": null,
+        "fill": null,
+        "label": "Version Code",
+        "description": "Processing status code Mm (M: 0=real-time,1=provisional,2=final; m=minor, the recalculation generation within the same major: 0=first conversion, 1 and above=reconverted after the source changed)."
+      }
+    },
+    "hour_ae": {
+      "HAPI": "3.3.1",
+      "title": "AE Indices (Best Available, 1-hour)",
+      "startDate": "1957-07-01T00:29:30Z",
+      "stopDate": "1988-01-01T00:29:30Z",
+      "cadence": "PT1H",
+      "timeStampLocation": "center",
+      "maxRequestDuration": null,
+      "modificationDate": "2026-07-10T22:39:19Z",
+      "resourceID": "doi:10.17593/15031-54800",
+      "versionCode": {
+        "name": "versionCode",
+        "type": "integer",
+        "units": null,
+        "fill": null,
+        "label": "Version Code",
+        "description": "Processing status code Mm (M: 0=real-time,1=provisional,2=final; m=minor, the recalculation generation within the same major: 0=first conversion, 1 and above=reconverted after the source changed)."
+      }
+    },
+    "min_ae_final": {
+      "HAPI": "3.3.1",
+      "title": "AE Indices (Final, 1-minute)",
+      "startDate": "1975-01-01T00:00:00Z",
+      "stopDate": "1988-07-01T00:00:00Z",
+      "cadence": "PT1M",
+      "timeStampLocation": "center",
+      "maxRequestDuration": "P366D",
+      "modificationDate": "2026-07-10T14:07:53Z",
+      "resourceID": "doi:10.17593/15031-54800",
+      "versionCode": {
+        "name": "versionCode",
+        "type": "integer",
+        "units": null,
+        "fill": null,
+        "label": "Version Code",
+        "description": "Processing status code Mm (M: 0=real-time,1=provisional,2=final; m=minor, the recalculation generation within the same major: 0=first conversion, 1 and above=reconverted after the source changed)."
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "all_passed": true,
+  "checks": {
+    "sophie_md5_and_recount": {
+      "passed": true,
+      "md5": "82f9fcf273a8d0300492ee3ee7dee848",
+      "isolated_2022_count": 523
+    },
+    "control_matching_invariants": {
+      "passed": true,
+      "n_matched": 488,
+      "min_ctrl_sep_min": 180
+    },
+    "pearson_vs_scipy": {
+      "passed": true,
+      "n_pairs_dH": 200,
+      "max_abs_err_dH": 5.551115123125783e-16,
+      "n_pairs_H": 200,
+      "max_abs_err_H": 1.4432899320127035e-15
+    },
+    "strict_causality_no_future_leakage": {
+      "passed": true,
+      "max_diff_under_future_perturbation": 0.0
+    },
+    "per_event_vs_grouped_did": {
+      "passed": true,
+      "DiD_pre": -0.001717,
+      "DiD_post": -0.005248,
+      "DiD_latepost": -0.007681,
+      "DiD_strictpost": -0.010353,
+      "paired_H_minus_dH_pre": 0.019824,
+      "paired_H_minus_dH_post": 0.037375
+    },
+    "hdzf_and_igrf13_sanity": {
+      "passed": true,
+      "esk_max_abs_diff_H_nT": 0.050781,
+      "ott_igrf13_dipole_mlat_deg": 54.799
+    }
+  }
+}

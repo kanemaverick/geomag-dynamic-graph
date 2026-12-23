@@ -1,0 +1,7 @@
+[A] future-perturbation invariance: 1104 windows, max |encoded diff| = 0.0
+[B] independent diff/mask recomputation + zero-masked encodings: 1104 windows OK
+[C] window inclusion independent of future station records: 1104 windows OK
+[D] feature/model code uses no t0/phase/Table-1 identifiers (AST scan) OK
+[E] splits 18/8/11 by event; test = events 27-37, 335 windows, 2015-2017 OK
+
+CAUSAL AUDIT PASSED.

@@ -1,0 +1,166 @@
+{
+  "data_2025_sha256": "a92c707479a2c5828e55dc85920d62753c9a8e0be840c0c47223376becda47c8",
+  "data_qc_sha256": "495486a4c548f1b5881b793fb3b936ff25e82c915d1c1ddd1bb22d6417e23c89",
+  "retained_codes": [
+    "CBI",
+    "CKI",
+    "CLF",
+    "CNB",
+    "EYR",
+    "GNG",
+    "HUA",
+    "KDU",
+    "KNY",
+    "LRV",
+    "MCQ",
+    "MMB",
+    "SBL",
+    "TDC",
+    "TSU"
+  ],
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "model_order": [
+    "persistence",
+    "obrien_mcpherron_2000",
+    "ridge_dst_sw",
+    "mlp_dst_sw",
+    "nograph_station_gru",
+    "gnn_identity",
+    "gnn_static_geo",
+    "gnn_dynamic_perm",
+    "gnn_dynamic_obs",
+    "gnn_absolute",
+    "gnn_signed"
+  ],
+  "input_hour_label": "UTC interval start",
+  "errors": "prediction minus target, nT. shape = (seed, issue, horizon)",
+  "graph_columns": [
+    "n_valid",
+    "n_common_10",
+    "n_nondegenerate",
+    "n_positive",
+    "n_negative"
+  ],
+  "source_dynamic_pt_sha256": {
+    "42": "f9be0ae052fcff5d67eb142c26588a4c72c4879c1516c5c134fc10a7438ffccf",
+    "123": "3825c280cb2886de159c05cbe9e8c81699428583475773c2777086ea519f6f1c",
+    "456": "280988fc0e3c558af6962ccfb9258492032f98fbc712e2fb8f97f978c68ff330"
+  },
+  "cases": {
+    "full_2324": {
+      "n_issues": 17482,
+      "start_label": "2023-01-03T11",
+      "last_label": "2024-12-31T20",
+      "n_hours": 17544,
+      "n_dst_missing": 0,
+      "n_excluded_missing": 0,
+      "n_stations_any": 57,
+      "graph_minima": [
+        36,
+        630,
+        630,
+        21,
+        0
+      ],
+      "graph_means": [
+        47.374899897036954,
+        1114.7702780002287,
+        1114.7702780002287,
+        107.5358082599245,
+        19.705640086946573
+      ],
+      "graph_zero_hours": [
+        0,
+        0,
+        0,
+        0,
+        256
+      ],
+      "driver_stats": {
+        "n_total": 17482,
+        "n_driver_valid": 17061,
+        "n_fallback_persistence": 421,
+        "fallback_ratio": 0.02408191282461961
+      },
+      "file_sha256": "28fb3d3616062e89f5ff29cd7e2c669d21d0258d8cc88c7b78d6bbf6fc9a876e"
+    },
+    "masked_2324": {
+      "n_issues": 17482,
+      "start_label": "2023-01-03T11",
+      "last_label": "2024-12-31T20",
+      "n_hours": 17544,
+      "n_dst_missing": 0,
+      "n_excluded_missing": 0,
+      "n_stations_any": 15,
+      "graph_minima": [
+        13,
+        77,
+        77,
+        0,
+        0
+      ],
+      "graph_means": [
+        14.818270220798535,
+        102.46053083171262,
+        102.46053083171262,
+        13.253517904129962,
+        1.4326736071387713
+      ],
+      "graph_zero_hours": [
+        0,
+        0,
+        0,
+        6,
+        7534
+      ],
+      "driver_stats": {
+        "n_total": 17482,
+        "n_driver_valid": 17061,
+        "n_fallback_persistence": 421,
+        "fallback_ratio": 0.02408191282461961
+      },
+      "file_sha256": "d5c59235ec7586c71ded90b0ae0393f35e1c2e929f62b3f2e5baa3ec6c80bbca"
+    },
+    "year_2025": {
+      "n_issues": 8698,
+      "start_label": "2025-01-03T11",
+      "last_label": "2025-12-31T20",
+      "n_hours": 8760,
+      "n_dst_missing": 0,
+      "n_excluded_missing": 0,
+      "n_stations_any": 15,
+      "graph_minima": [
+        13,
+        78,
+        78,
+        0,
+        0
+      ],
+      "graph_means": [
+        14.77040699011267,
+        101.78753736491147,
+        101.78753736491147,
+        13.659691883191538,
+        1.4159576914233156
+      ],
+      "graph_zero_hours": [
+        0,
+        0,
+        0,
+        3,
+        4059
+      ],
+      "driver_stats": {
+        "n_total": 8698,
+        "n_driver_valid": 8625,
+        "n_fallback_persistence": 73,
+        "fallback_ratio": 0.008392733961830306
+      },
+      "file_sha256": "7d767c1997bc206a5c789cc585b22f635e14c9d48891ea3ed561c3ac6c4a08e5"
+    }
+  }
+}

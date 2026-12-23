@@ -1,0 +1,15 @@
+{
+  "nc_sha256": "334a5ab113c27a3417155ae2702b60c07a87e5da6aaae89dea9864ba5d72aae1",
+  "polar_sha256": "630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2",
+  "polar5_sha256": "46fbc3b51ab1cbc9cc5d6f6f5ae796013cebc3772f41ee08f85d9d21d9ecb26c",
+  "early_windows": 310275,
+  "discovery_windows": 114301,
+  "elapsed_seconds": 316.437,
+  "discovery_all_counts_exact": true,
+  "python": "3.13.7",
+  "numpy": "2.3.3",
+  "netCDF4": "1.7.2",
+  "threads": 1,
+  "plan_sha256": "31aa8d2c21ffe099d5fb46566ffd46f50cb5c3581627dccd4613491f8fcbe2e5",
+  "peak_working_set_bytes": 1009475584
+}

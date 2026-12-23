@@ -1,0 +1,10 @@
+{
+  "station": "ESK",
+  "month": "2022-03",
+  "n_compared_minutes": 44640,
+  "max_abs_diff_H_nT": 0.050781,
+  "mean_abs_diff_H_nT": 0.024937,
+  "p99_abs_diff_H_nT": 0.049609,
+  "corr_delta_H": 0.999780049,
+  "note": "WDC CSV rounds components to 0.1 nT, so sqrt(X^2+Y^2) vs H agrees within ~0.1 nT rounding precision."
+}

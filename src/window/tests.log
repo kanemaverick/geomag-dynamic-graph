@@ -1,0 +1,11 @@
+test_degenerate_core_and_changed_denominator (__main__.WindowTests) ... ok
+test_half_ties_and_overlapping_flags (__main__.WindowTests) ... ok
+test_nine_common_core_and_ten_in_both_originals (__main__.WindowTests) ... ok
+test_no_silent_empty_denominator (__main__.WindowTests) ... ok
+test_reuse_only_adjacent_windows (__main__.WindowTests) ... ok
+test_reversing_sample_order_swaps_signed_roles (__main__.WindowTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.032s
+
+OK

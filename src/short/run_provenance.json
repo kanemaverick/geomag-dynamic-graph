@@ -1,0 +1,50 @@
+{
+  "frozen_run_sha256": {
+    "outputs/bootstrap_intervals.csv": "fc7a734789b3502370c68a862de31b3ecf356adfa367186dab9fe7d45db7e74d",
+    "outputs/event_audit.csv": "d8a4642bc1f42dee1b53539f9976fca5e88a675ee6a8f0ecd01f425a0fa4adf1",
+    "outputs/event_diff_dynamic_vs_identity.csv": "20d292eea8d71dc33b0d1059db0bfe4311b151f2da14facb7a351457debb4ff3",
+    "outputs/fig_event_diff_dynamic_vs_identity.pdf": "2c7cd0239654b8d4bbd7a31a69f6b3d5a39c18fdd15f6e35fd5b462298098ab2",
+    "outputs/fig_event_diff_dynamic_vs_identity.png": "89733618927a65d3335f6e08368e14fd419b0f339ec6811cd62c58dddbcaef35",
+    "outputs/metrics_by_seed.csv": "ecc5cd9e4b6b24018b6719414ad9fdc30f20ac827d62fbb7384d12b8b3b77915",
+    "outputs/metrics_summary.csv": "e317b29a78c064ffc2ede59d987539a42ed59e68e0967acf5feb67caad814750",
+    "outputs/per_event_metrics.csv": "72ec9a8b9e5455dd3241bfa2f994da3e7f50f4ba78990dd8abf5a9606c89fec1",
+    "outputs/predictions_all_seeds.csv": "0445d0ac6689f59a0e953a32d6fae3902bf3e09410865a3cda753964ff29ddf8",
+    "outputs/predictions_internal.csv": "d0f417b29f98bea0239416418d18c4c35176a63e7f4008216d6d62a2df204a1e",
+    "outputs/run_metadata.json": "b4c5ace104fb6851cdc72fa7f6f2e38ea9f950b652e233a1609ac68220c38225",
+    "src/dataset.py": "7c733dfd81d02beed679881a3f708180ec60e9abaca63c1f295454d95e0008f0",
+    "src/data_io.py": "c3ee04d5df11b5c8e7e5e3c5b3c3807f069d670f6a64ffbbf2e8ea6218ab62f2",
+    "src/metrics.py": "87ac0ee6f59aff8a3710940561921bcc1976ef22894e7dccfe3f5d6a64f75ba3",
+    "src/models.py": "cbcae03ae11c716c506cdd59066bddcb33b91ba1ba80d2a35bbd4054f18d9ed3",
+    "src/plot_figures.py": "e43d131b70bbcd255076ae653948a6b6d3639a75da7e5955a9fc7503fd01ad1a",
+    "src/run_experiment.py": "529298b272c56f06700cb6d40fa3a24f4de87dcb7f9c507ace70a19a9e09d325",
+    "src/__init__.py": "ed769bfc06c64c1be96637b41badb4ff5b44d242ca683b0dfeb2ddcae8a42373",
+    "tests/verify_pipeline.py": "6c65c31f0a1815471fcfc66986bf5da6535daf0fafd40f9c5b9d7b4644da5800"
+  },
+  "release_code_sha256_existing_files": {
+    "src/dataset.py": "7c733dfd81d02beed679881a3f708180ec60e9abaca63c1f295454d95e0008f0",
+    "src/data_io.py": "c3ee04d5df11b5c8e7e5e3c5b3c3807f069d670f6a64ffbbf2e8ea6218ab62f2",
+    "src/metrics.py": "87ac0ee6f59aff8a3710940561921bcc1976ef22894e7dccfe3f5d6a64f75ba3",
+    "src/models.py": "cbcae03ae11c716c506cdd59066bddcb33b91ba1ba80d2a35bbd4054f18d9ed3",
+    "src/plot_figures.py": "c0629d0af36b5a8b7eb7f3049d1a11f9608e9574d1c3b4046655b49c0e4e01ad",
+    "src/run_experiment.py": "529298b272c56f06700cb6d40fa3a24f4de87dcb7f9c507ace70a19a9e09d325",
+    "src/__init__.py": "ed769bfc06c64c1be96637b41badb4ff5b44d242ca683b0dfeb2ddcae8a42373",
+    "tests/verify_pipeline.py": "c7c9d6e0865d6f29167f60ecfdbf690599d8fcafc0a62983af66784240df1e05"
+  },
+  "local_audit_and_plot": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.9.4"
+  },
+  "main_zip_sha256": "65fc95aa01d666a5de29459c2112d1d1f2c0d81a1f19d6cdaecd32981a7ac364",
+  "original_event_times_sha256": "58deb31c14c0d8a73d1cc7f88ca7801c871e56b5a33ab1fd56a9707b4690e763",
+  "audit_subset_sha256": "d6e71d09f2d9f59444457b98dcb1978c656d8f4f85dfb99f1f6ff91caaf91fe6",
+  "training_environment": {
+    "torch": "2.12.1+cpu",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "psutil": "5.9.0",
+    "matplotlib": "3.10.0",
+    "python": "3.13.5"
+  }
+}

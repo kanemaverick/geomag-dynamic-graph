@@ -1,0 +1,5 @@
+S23 n 15070 positives 99 negatives 14971 H1 retained as negatives 50 S>=50 no/1/2/3 6 28 9 2 AP 0.189787663 AUROC 0.925507834
+S23 AP dynamic minus identity -0.001846297 [-0.009002395, 0.005277670]
+S123 n 15070 positives 149 negatives 14921 H1 positives 50 S>=50 no/1/2/3 6 30 9 2 AP 0.593448384 AUROC 0.950153133
+S123 AP dynamic minus identity -0.000320329 [-0.015858402, 0.014485050]
+PASS 18 scores, 18 threshold decompositions, 16 paired 5000-draw intervals from hourly forecasts

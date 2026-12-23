@@ -1,0 +1,18 @@
+SOPHIE {'scope': '1997-2004', 'rows': 56781, 'phase2': 20799, 'flag0': 16820, 'after_phase1': 11150, 'since_any180': 5635, 'boundary': 1, 'unknown': 0, 'no_quiet': 0, 'spacing': 112, 'matched': 5522, 'matched_days': 2608}
+199712 processed slots 105120 of 841536
+199812 processed slots 210240 of 841536
+199912 processed slots 315360 of 841536
+200012 processed slots 420768 of 841536
+200112 processed slots 525888 of 841536
+200212 processed slots 631008 of 841536
+200312 processed slots 736128 of 841536
+200412 processed slots 841536 of 841536
+discovery exact match 1224
+{'nc_sha256': '334a5ab113c27a3417155ae2702b60c07a87e5da6aaae89dea9864ba5d72aae1', 'polar_sha256': '630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2', 'polar5_sha256': '46fbc3b51ab1cbc9cc5d6f6f5ae796013cebc3772f41ee08f85d9d21d9ecb26c', 'early_windows': 310275, 'discovery_windows': 114301, 'elapsed_seconds': 316.437, 'discovery_all_counts_exact': True, 'python': '3.13.7', 'numpy': '2.3.3', 'netCDF4': '1.7.2', 'threads': 1, 'plan_sha256': '31aa8d2c21ffe099d5fb46566ffd46f50cb5c3581627dccd4613491f8fcbe2e5', 'peak_working_set_bytes': 1009475584}
+
+contrast {'period': '1997-2004', 'year': 'all', 'n': 4017, 'days': 2338, 'months': 96, 'window': 'pre', 'signal': 'dN', 'threshold': np.float64(0.7), 'region': 'night_minus_day', 'primary': 1, 'estimate_pp': -0.6326866642526587, 'day_low_pp': -0.9412546997657333, 'day_high_pp': -0.3145963684068785, 'month_low_pp': -0.9194724920116363, 'month_high_pp': -0.35422022273177306}
+contrast {'period': '1997-2004', 'year': 'all', 'n': 4017, 'days': 2338, 'months': 96, 'window': 'strict_post', 'signal': 'dN', 'threshold': np.float64(0.7), 'region': 'night_minus_day', 'primary': 0, 'estimate_pp': -4.470845865354964, 'day_low_pp': -4.939073874674984, 'day_high_pp': -4.0197993032645725, 'month_low_pp': -5.0258136344521676, 'month_high_pp': -3.910126998666055}
+contrast {'period': '2006-2008', 'year': 'all', 'n': 1224, 'days': 811, 'months': 36, 'window': 'pre', 'signal': 'dN', 'threshold': np.float64(0.7), 'region': 'night_minus_day', 'primary': 0, 'estimate_pp': -0.797654383228833, 'day_low_pp': -1.519464628058532, 'day_high_pp': -0.08941030053121879, 'month_low_pp': -1.4703066492354016, 'month_high_pp': -0.1590636211541222}
+contrast {'period': '2006-2008', 'year': 'all', 'n': 1224, 'days': 811, 'months': 36, 'window': 'strict_post', 'signal': 'dN', 'threshold': np.float64(0.7), 'region': 'night_minus_day', 'primary': 0, 'estimate_pp': -4.697683849427107, 'day_low_pp': -5.6464606167167295, 'day_high_pp': -3.7642422174372463, 'month_low_pp': -5.979166617674117, 'month_high_pp': -3.445697402980815}
+[{'period': '1997-2004', 'isolated_events': 5635, 'matched': 5522, 'selected': 4017, 'days': 2338, 'months': 96, 'all_controls_rebuilt': True, 'both_cluster_schemes': True, 'pre_pp': -0.6326866642526591, 'strict_post_pp': -4.470845865354973}, {'period': '2006-2008', 'isolated_events': 2086, 'matched': 2035, 'selected': 1224, 'days': 811, 'months': 36, 'all_controls_rebuilt': True, 'both_cluster_schemes': True, 'pre_pp': -0.7976543832288341, 'strict_post_pp': -4.697683849427103, 'original_rows_reproduced': 6}]
+

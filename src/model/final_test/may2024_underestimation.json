@@ -1,0 +1,317 @@
+{
+  "persistence": {
+    "h1": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -406.0,
+      "pred_min_time_utc": "2024-05-11T03",
+      "underestimation_min_nT": 0.0,
+      "pred_at_obs_peak_nT": -390.0,
+      "underestimation_at_peak_nT": 16.0,
+      "peak_timing_lag_h": 1.0,
+      "storm_window_rmse_nT": 10.402775764465332
+    },
+    "h2": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -406.0,
+      "pred_min_time_utc": "2024-05-11T04",
+      "underestimation_min_nT": 0.0,
+      "pred_at_obs_peak_nT": -313.0,
+      "underestimation_at_peak_nT": 93.0,
+      "peak_timing_lag_h": 2.0,
+      "storm_window_rmse_nT": 16.627885818481445
+    },
+    "h3": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -406.0,
+      "pred_min_time_utc": "2024-05-11T05",
+      "underestimation_min_nT": 0.0,
+      "pred_at_obs_peak_nT": -308.0,
+      "underestimation_at_peak_nT": 98.0,
+      "peak_timing_lag_h": 3.0,
+      "storm_window_rmse_nT": 21.328805923461914
+    }
+  },
+  "obrien_mcpherron_2000": {
+    "h1": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -373.7301025390625,
+      "pred_min_time_utc": "2024-05-11T02",
+      "underestimation_min_nT": 32.2698974609375,
+      "pred_at_obs_peak_nT": -373.7301025390625,
+      "underestimation_at_peak_nT": 32.2698974609375,
+      "peak_timing_lag_h": 0.0,
+      "storm_window_rmse_nT": 8.916840553283691
+    },
+    "h2": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -361.6741943359375,
+      "pred_min_time_utc": "2024-05-11T03",
+      "underestimation_min_nT": 44.3258056640625,
+      "pred_at_obs_peak_nT": -329.8453063964844,
+      "underestimation_at_peak_nT": 76.15469360351562,
+      "peak_timing_lag_h": 1.0,
+      "storm_window_rmse_nT": 15.020318984985352
+    },
+    "h3": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -352.7408447265625,
+      "pred_min_time_utc": "2024-05-11T04",
+      "underestimation_min_nT": 53.2591552734375,
+      "pred_at_obs_peak_nT": -259.38201904296875,
+      "underestimation_at_peak_nT": 146.61798095703125,
+      "peak_timing_lag_h": 2.0,
+      "storm_window_rmse_nT": 19.787382125854492
+    }
+  },
+  "ridge_dst_sw": {
+    "h1": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -443.4237365722656,
+      "pred_min_time_utc": "2024-05-11T02",
+      "underestimation_min_nT": -37.423736572265625,
+      "pred_at_obs_peak_nT": -443.4237365722656,
+      "underestimation_at_peak_nT": -37.423736572265625,
+      "peak_timing_lag_h": 0.0,
+      "storm_window_rmse_nT": 8.217034339904785
+    },
+    "h2": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -447.8614196777344,
+      "pred_min_time_utc": "2024-05-11T03",
+      "underestimation_min_nT": -41.861419677734375,
+      "pred_at_obs_peak_nT": -371.4861145019531,
+      "underestimation_at_peak_nT": 34.513885498046875,
+      "peak_timing_lag_h": 1.0,
+      "storm_window_rmse_nT": 15.01856517791748
+    },
+    "h3": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -433.3451232910156,
+      "pred_min_time_utc": "2024-05-11T04",
+      "underestimation_min_nT": -27.345123291015625,
+      "pred_at_obs_peak_nT": -289.8846435546875,
+      "underestimation_at_peak_nT": 116.1153564453125,
+      "peak_timing_lag_h": 2.0,
+      "storm_window_rmse_nT": 19.339174270629883
+    }
+  },
+  "mlp_dst_sw": {
+    "h1": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -413.4249572753906,
+      "pred_min_time_utc": "2024-05-11T02",
+      "underestimation_min_nT": -7.424957275390625,
+      "pred_at_obs_peak_nT": -413.4249572753906,
+      "underestimation_at_peak_nT": -7.424957275390625,
+      "peak_timing_lag_h": 0.0,
+      "storm_window_rmse_nT": 8.798890113830566
+    },
+    "h2": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -401.9210510253906,
+      "pred_min_time_utc": "2024-05-11T03",
+      "underestimation_min_nT": 4.078948974609375,
+      "pred_at_obs_peak_nT": -310.9583740234375,
+      "underestimation_at_peak_nT": 95.0416259765625,
+      "peak_timing_lag_h": 1.0,
+      "storm_window_rmse_nT": 15.45046615600586
+    },
+    "h3": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -381.8472900390625,
+      "pred_min_time_utc": "2024-05-11T04",
+      "underestimation_min_nT": 24.1527099609375,
+      "pred_at_obs_peak_nT": -256.4195251464844,
+      "underestimation_at_peak_nT": 149.58047485351562,
+      "peak_timing_lag_h": 2.0,
+      "storm_window_rmse_nT": 20.101396560668945
+    }
+  },
+  "nograph_station_gru": {
+    "h1": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -412.3658447265625,
+      "pred_min_time_utc": "2024-05-11T02",
+      "underestimation_min_nT": -6.3658447265625,
+      "pred_at_obs_peak_nT": -412.3658447265625,
+      "underestimation_at_peak_nT": -6.3658447265625,
+      "peak_timing_lag_h": 0.0,
+      "storm_window_rmse_nT": 8.801939010620117
+    },
+    "h2": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -405.5188903808594,
+      "pred_min_time_utc": "2024-05-11T03",
+      "underestimation_min_nT": 0.481109619140625,
+      "pred_at_obs_peak_nT": -314.5189514160156,
+      "underestimation_at_peak_nT": 91.48104858398438,
+      "peak_timing_lag_h": 1.0,
+      "storm_window_rmse_nT": 14.999800682067871
+    },
+    "h3": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -390.6554870605469,
+      "pred_min_time_utc": "2024-05-11T05",
+      "underestimation_min_nT": 15.344512939453125,
+      "pred_at_obs_peak_nT": -277.9377746582031,
+      "underestimation_at_peak_nT": 128.06222534179688,
+      "peak_timing_lag_h": 3.0,
+      "storm_window_rmse_nT": 19.489877700805664
+    }
+  },
+  "gnn_identity": {
+    "h1": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -408.5211181640625,
+      "pred_min_time_utc": "2024-05-11T02",
+      "underestimation_min_nT": -2.5211181640625,
+      "pred_at_obs_peak_nT": -408.5211181640625,
+      "underestimation_at_peak_nT": -2.5211181640625,
+      "peak_timing_lag_h": 0.0,
+      "storm_window_rmse_nT": 8.995549201965332
+    },
+    "h2": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -397.92724609375,
+      "pred_min_time_utc": "2024-05-11T03",
+      "underestimation_min_nT": 8.07275390625,
+      "pred_at_obs_peak_nT": -307.3097229003906,
+      "underestimation_at_peak_nT": 98.69027709960938,
+      "peak_timing_lag_h": 1.0,
+      "storm_window_rmse_nT": 15.202219009399414
+    },
+    "h3": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -380.6536560058594,
+      "pred_min_time_utc": "2024-05-11T05",
+      "underestimation_min_nT": 25.346343994140625,
+      "pred_at_obs_peak_nT": -270.6974182128906,
+      "underestimation_at_peak_nT": 135.30258178710938,
+      "peak_timing_lag_h": 3.0,
+      "storm_window_rmse_nT": 19.846553802490234
+    }
+  },
+  "gnn_static_geo": {
+    "h1": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -412.3588562011719,
+      "pred_min_time_utc": "2024-05-11T02",
+      "underestimation_min_nT": -6.358856201171875,
+      "pred_at_obs_peak_nT": -412.3588562011719,
+      "underestimation_at_peak_nT": -6.358856201171875,
+      "peak_timing_lag_h": 0.0,
+      "storm_window_rmse_nT": 8.86389446258545
+    },
+    "h2": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -404.9924011230469,
+      "pred_min_time_utc": "2024-05-11T03",
+      "underestimation_min_nT": 1.007598876953125,
+      "pred_at_obs_peak_nT": -313.82232666015625,
+      "underestimation_at_peak_nT": 92.17767333984375,
+      "peak_timing_lag_h": 1.0,
+      "storm_window_rmse_nT": 15.003613471984863
+    },
+    "h3": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -386.1885070800781,
+      "pred_min_time_utc": "2024-05-11T05",
+      "underestimation_min_nT": 19.811492919921875,
+      "pred_at_obs_peak_nT": -278.70391845703125,
+      "underestimation_at_peak_nT": 127.29608154296875,
+      "peak_timing_lag_h": 3.0,
+      "storm_window_rmse_nT": 19.62429428100586
+    }
+  },
+  "gnn_dynamic_perm": {
+    "h1": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -408.8037109375,
+      "pred_min_time_utc": "2024-05-11T02",
+      "underestimation_min_nT": -2.8037109375,
+      "pred_at_obs_peak_nT": -408.8037109375,
+      "underestimation_at_peak_nT": -2.8037109375,
+      "peak_timing_lag_h": 0.0,
+      "storm_window_rmse_nT": 8.940954208374023
+    },
+    "h2": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -399.2522888183594,
+      "pred_min_time_utc": "2024-05-11T03",
+      "underestimation_min_nT": 6.747711181640625,
+      "pred_at_obs_peak_nT": -309.7242736816406,
+      "underestimation_at_peak_nT": 96.27572631835938,
+      "peak_timing_lag_h": 1.0,
+      "storm_window_rmse_nT": 15.209152221679688
+    },
+    "h3": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -382.6316223144531,
+      "pred_min_time_utc": "2024-05-11T05",
+      "underestimation_min_nT": 23.368377685546875,
+      "pred_at_obs_peak_nT": -269.5675964355469,
+      "underestimation_at_peak_nT": 136.43240356445312,
+      "peak_timing_lag_h": 3.0,
+      "storm_window_rmse_nT": 19.89848518371582
+    }
+  },
+  "gnn_dynamic_obs": {
+    "h1": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -412.1915283203125,
+      "pred_min_time_utc": "2024-05-11T02",
+      "underestimation_min_nT": -6.1915283203125,
+      "pred_at_obs_peak_nT": -412.1915283203125,
+      "underestimation_at_peak_nT": -6.1915283203125,
+      "peak_timing_lag_h": 0.0,
+      "storm_window_rmse_nT": 8.906779289245605
+    },
+    "h2": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -403.5667419433594,
+      "pred_min_time_utc": "2024-05-11T03",
+      "underestimation_min_nT": 2.433258056640625,
+      "pred_at_obs_peak_nT": -311.6973876953125,
+      "underestimation_at_peak_nT": 94.3026123046875,
+      "peak_timing_lag_h": 1.0,
+      "storm_window_rmse_nT": 15.19372844696045
+    },
+    "h3": {
+      "obs_min_nT": -406.0,
+      "obs_min_time_utc": "2024-05-11T02",
+      "pred_min_nT": -385.7492370605469,
+      "pred_min_time_utc": "2024-05-11T05",
+      "underestimation_min_nT": 20.250762939453125,
+      "pred_at_obs_peak_nT": -272.2270202636719,
+      "underestimation_at_peak_nT": 133.77297973632812,
+      "peak_timing_lag_h": 3.0,
+      "storm_window_rmse_nT": 19.880268096923828
+    }
+  }
+}

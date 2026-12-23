@@ -1,0 +1,51 @@
+{
+  "hourly_qc_npz": {
+    "logical_path": "study/data/hourly_qc.npz",
+    "sha256": "38f557e8b96798c68cb6e76bd4c40f37dd16cde8a8b5b44164f3eef08916c9df",
+    "size_bytes": 75299866,
+    "n_times": 113976,
+    "n_stations": 68,
+    "B_shape": [
+      113976,
+      68,
+      3
+    ],
+    "B_dtype": "float64",
+    "time_start_utc_first": "2012-01-01T00",
+    "time_start_utc_last": "2024-12-31T23",
+    "time_end_utc_first": "2012-01-01T01",
+    "time_end_utc_last": "2025-01-01T00",
+    "hourly_continuous_1h": true,
+    "units": {
+      "dst": "nT (Kyoto WDC via NASA OMNI2, interval [t, t+1h) published at t+1h)",
+      "bz": "nT (GSM, NASA OMNI2, interval [t, t+1h) published at t+1h)",
+      "speed": "km/s (NASA OMNI2, interval [t, t+1h) published at t+1h)",
+      "density": "cm^-3 (proton density, NASA OMNI2, interval [t, t+1h) published at t+1h)",
+      "pressure": "nPa (flow dynamic pressure, NASA OMNI2, interval [t, t+1h) published at t+1h)",
+      "B": "nT (X, Y, Z components at 68 WDC Edinburgh stations, excluding Dst stations HER/HON/KAK/SJG)"
+    }
+  },
+  "forecast_features_csv_gz": {
+    "logical_path": "evidence/physics/forecast_features.csv.gz",
+    "sha256": "1771b8254f71307210c0aed82e9ba3273c2183cbdb511c2aeee476468d541a4c",
+    "size_bytes": 8076718,
+    "n_rows": 113976,
+    "columns": [
+      "t_idx",
+      "time_start_utc",
+      "time_end_utc",
+      "raw_t70_n_active",
+      "raw_dh_rms_median",
+      "raw_dh_abs_mean",
+      "raw_cm_evr",
+      "raw_t70_edge_density",
+      "raw_t70_cross_lat_norm_density",
+      "raw_t70_global_transitivity",
+      "raw_t70_mean_clustering",
+      "raw_t70_lcc_fraction",
+      "cmrcos_t70_edge_density"
+    ],
+    "aligned_to_hourly_qc_time": true,
+    "causal_convention": "Rolling 12h dH[t-11..t] from 13 complete hourly H=sqrt(X^2+Y^2) samples H[t-12..t], zero retrospective step masks, zero future data, zero labels; publishable at time_end_utc = time[t] + 1h."
+  }
+}

@@ -1,0 +1,100 @@
+curl single connection status, bytes, B/s, seconds
+200 2319910392 3564020 650.925142
+BAS gzip f3e815725ee935bf853faa0d5652ff0fc0f7c6db563b6ebddcc71d8656e81732
+NetCDF 334a5ab113c27a3417155ae2702b60c07a87e5da6aaae89dea9864ba5d72aae1 CRC32 0f78d352 ISIZE 3869485151
+omni2.text 18021 be4aca7bdf030a3eb6ed584fb6960913e3be909d5627b2a69fe93a4765962d7f
+omni2_1997.dat 2873280 98a68a0c41704384ddc587abf63153fe22aea9bf358787a5e649a938b53a34bd
+omni2_1998.dat 2873280 7816dfa8f587c3bafdc5c0bc72230e42f784dbd1d95c17828731cbe24eff93c1
+omni2_1999.dat 2873280 68d42e06f43e39093dd12513b34c07fe6be178aa783cedda834da519dbb1486c
+omni2_2000.dat 2881152 f707f2c9fd3279839943e049b5eb6bf68a095d8caf9c47eb1a3ec39ef8768c66
+omni2_2001.dat 2873280 778393a58ba8e5c5ac677edae058670adeed029d0a38f0c44ffbd28fc8f74555
+omni2_2002.dat 2873280 ad0316866abee6f17741e8940d02f8199570ce8a107e2cb45c2eff01972a560a
+omni2_2003.dat 2873280 cb1fcee0f95af4c318b239617bbb46f6e41c811bdca8464cf397eb7fd2fb7fc9
+omni2_2004.dat 2881152 5538ae44d3476bb84eb963d6892537a085a9707a296cd57d6a1960ea43f89b90
+omni2_2005.dat 2873280 9b99d08300d8e2a2cbeaeab073b2e0d83e31b5c925c0f465860430602ad07102
+omni2_2006.dat 2873280 27db7ba84a0889b0438fd4428e26128a2235bcf9e30b2a77bf678fab531bf4ea
+omni2_2007.dat 2873280 2bdae448301e6de3863e78643178628e3bcd39dee2aea111fe523d1e393217e7
+omni2_2008.dat 2881152 3115c8f3c1d28eaca6a4ada84ca2f36865d36d2b2db1c4f8a4c4ba667ac1e274
+
+bz 105192 missing 149
+speed 105192 missing 307
+density 105192 missing 4218
+pressure 105192 missing 4218
+dst 105192 missing 0
+ae 105192 missing 0
+al 105192 missing 0
+au 105192 missing 0
+
+2026-12-22T18:43:00.587188+00:00 bas Python 3.13.7 numpy 2.3.3 netCDF4 1.7.2
+Schema NETCDF4_CLASSIC 1152 variables
+199701 99 codes 673356 rows 0 invalid
+199712 90 codes 630341 rows 0 invalid
+Different overlap 199802 44528 44204
+Different overlap 199803 43012 42436
+Different overlap 199804 44423 44928
+199812 101 codes 677256 rows 0 invalid
+199912 107 codes 681931 rows 0 invalid
+Different overlap 200001 41786 41500
+Different overlap 200004 43141 42565
+Different overlap 200005 44678 45830
+Different overlap 200006 42151 41577
+200012 104 codes 661205 rows 0 invalid
+200112 98 codes 675215 rows 0 invalid
+Different overlap 200206 47447 46139
+Different overlap 200207 45301 46611
+200212 110 codes 729100 rows 0 invalid
+Different overlap 200310 41363 41030
+Different overlap 200311 41355 41686
+200312 95 codes 659094 rows 0 invalid
+Frozen at 200412 68 stations 28354 cutoff
+200412 102 codes 706740 rows 0 invalid
+Different overlap 200506 45839 45265
+Different overlap 200508 41935 42509
+200512 110 codes 760220 rows 0 invalid
+Different overlap 200601 48331 48619
+Different overlap 200609 49683 49108
+Different overlap 200610 52712 53287
+Different overlap 200612 51783 51395
+200612 110 codes 790870 rows 0 invalid
+Different overlap 200701 50170 50458
+Different overlap 200702 51088 51663
+Different overlap 200703 50975 48963
+Different overlap 200705 48998 51011
+Different overlap 200706 48774 46778
+Different overlap 200707 44214 46517
+Different overlap 200709 46675 46102
+Different overlap 200710 44340 44915
+Different overlap 200712 47752 46421
+200712 97 codes 688216 rows 0 invalid
+Different overlap 200801 46750 47614
+Different overlap 200802 51938 52510
+Different overlap 200807 48716 48609
+Different overlap 200808 46114 45801
+Different overlap 200809 47528 48403
+Different overlap 200810 48414 47533
+Different overlap 200811 49623 49568
+Different overlap 200812 46364 46089
+200812 110 codes 724444 rows 0 invalid
+Excluded AE ['ABK', 'BRW', 'CCS', 'CMO', 'DIK', 'FCC', 'LRV', 'NAQ', 'PBK', 'PBQ', 'TIK', 'YKC'] Dst []
+Selected VAL ESK LER SOD GDH THL BFE BLC NUR WNG HRN IQA MEA RES SIT CBB VIC OTT FRD RAL BOU SCO STJ GIM FSP AMK ALE NEW HAN NRD FMC DAW FHB CNL JAN BJN HLP ZYK SOR CHD DMH PIN MGD DNB DOB LOZ HOP GAK UMQ GML RAN KUV KTN CY0 RVK IGC NAL KAV FYU EKP TAL SKT BOR CHC BET UPS TAR GHC
+bas_only.npz 641b8f367f0921767d21f0fd6ac35889d57047eaf69a65665941b761e941a4ba
+elapsed seconds 67.95
+
+2026-12-22T18:44:14.297040+00:00 join Python 3.13.7 numpy 2.3.3 netCDF4 1.7.2
+train 70128 0.8005934107044598 54.440351927903265 mean active
+val 8760 0.7047206553854418 47.921004566210044 mean active
+test 26304 0.6542837367611278 44.49129409975669 mean active
+polar.npz 630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2
+elapsed seconds 3.68
+{'verified_utc': '2026-12-22T18:44:19.439184+00:00', 'sha256': '630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2', 'hours': 105192, 'station_hours': 680, 'valid_checked': 463, 'checked_times_utc': ['1997-01-01T00', '1997-01-31T23', '1997-02-01T00', '2000-02-29T23', '2004-12-31T23', '2005-01-01T00', '2005-12-31T23', '2006-01-01T00', '2008-02-29T12', '2008-12-31T23'], 'omni_reparsed_values': 841536, 'train_rank_from_year_counts': True, 'all_checks_passed': True}
+
+200612 cumulative 5-min slots 105120
+200712 cumulative 5-min slots 210240
+200812 cumulative 5-min slots 315648
+{'verified_utc': '2026-12-22T18:46:25.831396+00:00', 'sha256': '46fbc3b51ab1cbc9cc5d6f6f5ae796013cebc3772f41ee08f85d9d21d9ecb26c', 'bytes': 345951998, 'hourly_sha256': '630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2', 'first_utc': '2006-01-01T00:00', 'last_utc': '2008-12-31T23:55', 'time_reference': 'UTC 5-minute interval start (BAS label minus 2 min)', 'arrays': {'time': {'dtype': 'datetime64[m]', 'shape': [315648]}, 'N': {'dtype': 'float64', 'shape': [315648, 68]}, 'mlt': {'dtype': 'float64', 'shape': [315648, 68]}, 'code': {'dtype': '<U3', 'shape': [68]}}, 'N': 'nT, -theta, QD bin equivalent', 'mlt': 'hours, QD bin centroid longitude / 15', 'station_hours_tested': 1788672, 'exact_counts_and_masks': True, 'valid_slots': 13975036, 'included_below_hour_threshold': 321651, 'max_hourly_N_error_nT': 0.0, 'max_hourly_mlt_error_h': 8.696694842465857e-15}
+
+differing margins 34 {'common_station_slots': 1571596, 'left_only': 16305, 'right_only': 16048, 'changed_cell': 0, 'changed_triplet': 0}
+max absolute component difference nT 0.0
+
+Historical observatory metadata candidates 28 of 68
+

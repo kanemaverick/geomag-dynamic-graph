@@ -1,0 +1,3 @@
+split,grid_hours,first_issue_t_idx,last_issue_t_idx,candidate_hours,n_at_risk_hours,risk_head36_hours,hours_le_m50,n_events,eligible_pre3_windows,events_all_three_eligible
+val_2022,8760,87731,96428,8698,7976,7999,168,21,63,21
+test_2023_2024,17544,96491,113972,17482,15070,15093,1006,50,149,49

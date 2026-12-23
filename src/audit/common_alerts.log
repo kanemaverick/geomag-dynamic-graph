@@ -1,0 +1,25 @@
+Regular graph threshold bits changed by float32 averaging per threshold: [0, 0]
+PASS latency source fingerprints, recorded probes, 18 fits, 389 epochs
+PASS latency regular archive matches source, exact absolute errors and bits
+PASS latency two event lists, 64 original alarm sets, 3015 ledger rows
+PASS latency 288 scores (r via moments), 384 paired CIs, 108 versus_regular including all 12 dynamic_minus_identity rows
+PASS blind baseline in nT, training scale, disabled-channel constants and graph counts
+PASS blind source fingerprints, recorded probes, 18 fits, 336 epochs
+PASS blind regular archive matches source, exact absolute errors and bits
+PASS blind two event lists, 72 original alarm sets, 4739 ledger rows
+PASS blind 288 scores (r via moments), 384 paired CIs, 108 versus_regular including all 12 dynamic_minus_identity rows
+PASS common_alerts.csv 24 rows
+scenario           model  threshold  n_events  alerts  hits  false_alarms  h1  h2  h3  early
+ regular gnn_dynamic_obs        -50        50     101    32            69  23   7   2      9
+ regular gnn_dynamic_obs       -100        17      28    10            18  10   0   0      0
+ latency gnn_dynamic_obs        -50        50      95    25            70  19   4   2      6
+ latency gnn_dynamic_obs       -100        17      25     2            23   2   0   0      0
+   blind gnn_dynamic_obs        -50        50      92    33            59  16  15   2     17
+   blind gnn_dynamic_obs       -100        17      15     5            10   4   1   0      1
+PASS common_rates.csv 32 rows
+PASS common_graph.csv 3 rows
+scenario  n_origins  blocks  draws     seed  dynamic_minus_identity        lo        hi  change_vs_regular  change_lo  change_hi
+ regular      17482     105   5000 20261223               -0.026435 -0.058530  0.005472                NaN        NaN        NaN
+ latency      17482     105   5000 20261223               -0.025401 -0.057365  0.009087           0.001034  -0.036608   0.044385
+   blind      17482     105   5000 20261223               -0.581912 -0.984798 -0.143509          -0.555477  -0.944543  -0.131563
+Scenarios regular, latency, blind on 17482 common origins, no refit

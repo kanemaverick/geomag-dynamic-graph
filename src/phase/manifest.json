@@ -1,0 +1,23 @@
+{
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "seed": 20261223,
+  "draws": 10000,
+  "max_abs_correlation_discrepancy": 7.771561172376096e-16,
+  "pair_windows": 2101287,
+  "source_sha256": {
+    "study/data/hourly_qc.npz": "38f557e8b96798c68cb6e76bd4c40f37dd16cde8a8b5b44164f3eef08916c9df",
+    "evidence/physics/controls_dst50_nonoverlap.csv": "becfd135fead30a06468764e4adb87674be8edf8debbc5f19fed37ef5e5f4282",
+    "evidence/physics/controls_at_risk_dst50_nonoverlap.csv": "74ef11b4b05d13c4f51d74397cad7f5a012d5f24e21231ce61d03405e57ca4cf",
+    "evidence/physics/hourly_topology_2020_2024.csv.gz": "08f92efc39d4a27bb8121174f6986487a9f59726225c66e1db9de967095cd3ef",
+    "evidence/physics/summary_statistics.csv": "2fb72742e09b0f996c6e411d6d7c6e1780983230003941b8a10d1cabc40071e4"
+  },
+  "output_sha256": {
+    "raw_counts.csv": "a74ce6993433e2b223559b5702319d0283c818ed0b657389f934f696bf4223d0",
+    "event_values.csv": "6e28baeaf746cc200e0976dbfac1bf9c35a66797b7a6bc2c0ef9e1c86f47b2df",
+    "paired_changes.csv": "7d32acfb12f8d100fbadb551c9d3395af3745ea9aed0525f497bf338d95283c2",
+    "summary.csv": "8129ef2c89ac4ef1e6029afdd91239158b6e6fd97fa75f5cb9af533eab16b323",
+    "restriction.csv": "96358d4ec1f869f07f8671aae97b9d428233821ddeab4864938c16577760a26f",
+    "coverage.csv": "2fd6b91547c969dd3c6d789a5b365c2068c3c08bb4c5fdf678e555c9d8ea145f"
+  }
+}

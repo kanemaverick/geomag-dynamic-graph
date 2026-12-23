@@ -1,0 +1,22 @@
+{
+  "verified_utc": "2026-12-22T18:44:19.439184+00:00",
+  "sha256": "630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2",
+  "hours": 105192,
+  "station_hours": 680,
+  "valid_checked": 463,
+  "checked_times_utc": [
+    "1997-01-01T00",
+    "1997-01-31T23",
+    "1997-02-01T00",
+    "2000-02-29T23",
+    "2004-12-31T23",
+    "2005-01-01T00",
+    "2005-12-31T23",
+    "2006-01-01T00",
+    "2008-02-29T12",
+    "2008-12-31T23"
+  ],
+  "omni_reparsed_values": 841536,
+  "train_rank_from_year_counts": true,
+  "all_checks_passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "threshold": 0.05344809823261385,
+  "hourly_qc_sha256": "38f557e8b96798c68cb6e76bd4c40f37dd16cde8a8b5b44164f3eef08916c9df",
+  "evidence_sha256": {
+    "physics/hourly_topology_2020_2024.csv.gz": "08f92efc39d4a27bb8121174f6986487a9f59726225c66e1db9de967095cd3ef",
+    "physics/forecast_features.csv.gz": "1771b8254f71307210c0aed82e9ba3273c2183cbdb511c2aeee476468d541a4c",
+    "physics/snapshot_summary.csv": "84d5f6356bffa1101f493e07f6cca2c563fcebdf3c506ad06a79fe939dc65824",
+    "physics/manifest.json": "c44dc3cb7848b920e5d2fca8f11e5d30c6ebf5efa2303de6cd2b78813b1f1434",
+    "jumps/alerts.csv": "a1a2f00424212069606e588275bb3f6fca63c1c71167047bee0295937a653509",
+    "jumps/alert_summary.csv": "65f76c9650c3ca3cfad5585cf952d2ef29c80cfc68994f7f383f35e8f44797b1",
+    "jumps/thresholds.csv": "ab21f95b2ccb4ae055fe8a638fc193e7f4f1e0406132802477a635726a05611b",
+    "jumps/risk_audit.csv": "5bfad57b8559e283bb37b3f1705e2185600d7afde093e9ca6718761f34f3a4d1",
+    "jumps/manifest.json": "0d6b7d68243109944c0d310629d2c3a09ea6d6867672b98d42b152130ea98323"
+  },
+  "output_sha256": {
+    "eligible.csv.gz": "89d8843d7e19d4939c3f1250dc1ed50c6d9b38eedb01eef630e1c157dc43176e",
+    "alerts.csv": "25f71c27d8e9f6e6fb5010b66c89e83ad4c0e4e0b1d89b01cb343d3e2c10c5fe",
+    "snapshot.csv": "2e636c8e6e4b3c23171a805837b3ace239490fa9d31d5071d1eaf70e0514deec",
+    "summary.csv": "0e1ce812aac01130e6c563fdb78fe32c4f0ea9aaf0d31910375a74670c1e813f",
+    "counts.csv": "ee7d9fa35d01bd5a3d62537e6641de95d287817b38d55349155a423c611aaf43"
+  }
+}

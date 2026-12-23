@@ -1,0 +1,12 @@
+test_duplicate_stations (test_bas.TestBas) ... ok
+test_exclusion_tie_and_cap (test_bas.TestBas) ... ok
+test_grid (test_bas.TestBas) ... ok
+test_leap_boundary_and_index (test_bas.TestBas) ... ok
+test_threshold_and_midnight (test_bas.TestBas) ... ok
+test_training_coords (test_bas.TestBas) ... ok
+test_columns_fill_and_time (test_bas.TestOmni) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.013s
+
+OK

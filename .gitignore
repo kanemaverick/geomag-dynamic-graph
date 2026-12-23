@@ -1,0 +1,60 @@
+# Python / 工具
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+.venv*/
+env/
+.mypy_cache/
+.ruff_cache/
+uv.lock
+
+# macOS / 编辑器
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# 原始观测、权重与逐时派生大表：禁止提交（见 DATA_AND_ACKNOWLEDGEMENTS.md）
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.csv.gz
+*.zip
+*.tar
+*.tar.gz
+*.7z
+hourly.npz
+hourly_qc.npz
+hourly_2025.npz
+omni.npz
+polar.npz
+polar5.npz
+forecast.npz
+predictions_test.csv.gz
+*_ensemble_errors.csv.gz
+abg_deltas.csv
+predictions_delta_all_seeds.csv
+
+# 字体二进制：禁止提交
+*.ttf
+*.otf
+*.ttc
+*.woff
+*.woff2
+*.eot
+
+# 临时与构建产物
+*.tmp
+*.bak
+*.log.tmp
+paper/typst-source/output*/
+paper/word-source/output*/
+slides/source/out/
+build/
+dist/

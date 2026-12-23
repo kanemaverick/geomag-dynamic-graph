@@ -1,0 +1,7 @@
+train 2021-12-03T11 2021-12-31T20 682
+val 2022-01-03T11 2022-12-31T20 8698
+test 2023-01-03T11 2023-01-31T20 682
+PASS 6 个未来扰动点与当前值负对照，跨年切分、目标缺测无压缩、配置默认值一致。
+仅审计 CPU 预处理函数。未执行图、网络前向或训练。
+← model/final_test/metadata.json, model/code/exp_gnn_dst/src/{config,dataset}.py
+dataset.py SHA-256 331486ecdbd8ff31ac6fb73736ef3b0b1a53c90e3f56f72bc04c4835b579adb5

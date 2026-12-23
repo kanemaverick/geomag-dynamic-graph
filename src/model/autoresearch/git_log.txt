@@ -1,0 +1,208 @@
+commit b5918cec2479eaeb975bb42d54f1ecd7f3b19488 (HEAD -> main)
+Date:   Wed Dec 23 02:16:37 2026 +0800
+
+    audit: preserve frozen runs, verify UTC alignment and package offline inference
+
+ ERRATA.md                   |   9 +++
+ scripts/audit_offline.py    |  77 +++++++++++++++++++
+ scripts/ensemble_recheck.py |  84 +++++++++++++++++++++
+ scripts/offline_dst.py      | 178 ++++++++++++++++++++++++++++++++++++++++++++
+ scripts/plot_audited.py     | 115 ++++++++++++++++++++++++++++
+ scripts/plot_end_utc.py     |  97 ++++++++++++++++++++++++
+ scripts/replay_search.py    |  50 +++++++++++++
+ scripts/seal.py             | 105 ++++++++++++++++++++++++++
+ scripts/verify_tables.py    | 106 ++++++++++++++++++++++++++
+ 9 files changed, 821 insertions(+)
+
+commit 14ed7e4d17b10ef781527275f3c4f5a43ab8773d
+Date:   Wed Dec 23 01:48:04 2026 +0800
+
+    chore: archive standalone git patches for all 7 AutoResearch iterations and reverts
+
+ .../patches/iter0_baseline_b43b747_config.py       | 57 +++++++++++++++
+ .../patches/iter1_keep_69bbc9e_rmse_loss.patch     | 19 +++++
+ .../patches/iter2_keep_f06978b_reg_lr.patch        | 31 ++++++++
+ .../iter3_discard_a062590_sigmoid_gate.patch       | 82 +++++++++++++++++++++
+ .../patches/iter3_revert_2444010.patch             | 84 ++++++++++++++++++++++
+ .../patches/iter4_discard_78ef7b3_tcn.patch        | 19 +++++
+ .../patches/iter4_revert_83b9575.patch             | 21 ++++++
+ .../iter5_discard_d2c1587_selfloop025.patch        | 19 +++++
+ .../patches/iter5_revert_325f95a.patch             | 21 ++++++
+ .../patches/iter6_discard_0e57781_hdim32.patch     | 19 +++++
+ .../patches/iter6_revert_c65e871.patch             | 21 ++++++
+ 11 files changed, 393 insertions(+)
+
+commit e4656e42b11902586d7db8404b25c9a39f054629
+Date:   Wed Dec 23 01:43:41 2026 +0800
+
+    feat: add 1-to-1 offline warning audit, at-risk 3h cooldown, and post-hoc readout attention interpretation scripts
+
+ autoresearch/loop-261223-0054/evals-summary.md |   2 +-
+ scripts/export_evidence.py                     |   5 +-
+ scripts/run_interpretation.py                  | 648 +++++++++++++++++++++++++
+ scripts/run_warning_audit.py                   | 383 +++++++++++++++
+ 4 files changed, 1036 insertions(+), 2 deletions(-)
+
+commit 70d556742e82dd1b8af9f4ddd70a27c228d7b0bd
+Date:   Wed Dec 23 01:36:37 2026 +0800
+
+    chore: include METHODS_FROZEN.md in evidence packager
+
+ scripts/export_evidence.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 384a6d45b53cc4a8ac4ef13c1faff87741852e67
+Date:   Wed Dec 23 01:29:11 2026 +0800
+
+    log: record frozen-design Original vs QC validation comparison on hourly_qc.npz
+
+ .../loop-261223-0054/qc_val_comparison.json        | 38 ++++++++++++++++++++++
+ 1 file changed, 38 insertions(+)
+
+commit 0f27041abf483b8c10539a7a6aad69876b90eab4 (tag: frozen-design-v1)
+Date:   Wed Dec 23 01:23:09 2026 +0800
+
+    freeze: AutoResearch classic --no-fork complete (2 kept, 4 discarded), add 2023/2024 breakdown and clean evidence packager
+
+ autoresearch/loop-261223-0054/evals-summary.md |  26 +++++++
+ autoresearch/loop-261223-0054/handoff.json     |  35 +++++++++
+ autoresearch/loop-261223-0054/results.tsv      |   9 +++
+ scripts/export_evidence.py                     |  77 ++++++++++++++----
+ scripts/run_ablation.py                        | 104 ++++++++++++++++++++++++-
+ 5 files changed, 233 insertions(+), 18 deletions(-)
+
+commit c65e8716acbcc65c71b712d6d1e33a6462b7e554
+Date:   Wed Dec 23 01:22:29 2026 +0800
+
+    Revert "experiment: reduce hidden_dim from 48 to 32 to curb cross-cycle overfitting"
+    
+    This reverts commit 0e57781f6825e804252d7a5c95aec225fb90db85.
+
+ src/config.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 0e57781f6825e804252d7a5c95aec225fb90db85
+Date:   Wed Dec 23 01:19:06 2026 +0800
+
+    experiment: reduce hidden_dim from 48 to 32 to curb cross-cycle overfitting
+
+ src/config.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 325f95a990a1cbf76a2cf86fa61d175b0bfbfcc8
+Date:   Wed Dec 23 01:19:06 2026 +0800
+
+    Revert "experiment: reduce graph self-loop weight (1.0 -> 0.25) to amplify cross-station r>=0.7 messages"
+    
+    This reverts commit d2c158728a551cd6f22fe7bbb8f79e9a5981a53c.
+
+ src/config.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit d2c158728a551cd6f22fe7bbb8f79e9a5981a53c
+Date:   Wed Dec 23 01:16:00 2026 +0800
+
+    experiment: reduce graph self-loop weight (1.0 -> 0.25) to amplify cross-station r>=0.7 messages
+
+ src/config.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 83b9575e8c2f65bdee90b68b65551b6b45c1844b
+Date:   Wed Dec 23 01:16:00 2026 +0800
+
+    Revert "experiment: replace per-station GRU temporal encoder with causal 2-layer 1D TCN"
+    
+    This reverts commit 78ef7b390bbe835b2a48bdfabce11bdc72d61a5c.
+
+ src/config.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 78ef7b390bbe835b2a48bdfabce11bdc72d61a5c
+Date:   Wed Dec 23 01:12:22 2026 +0800
+
+    experiment: replace per-station GRU temporal encoder with causal 2-layer 1D TCN
+
+ src/config.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 2444010d27e62aef236717615f42e52cc3044754
+Date:   Wed Dec 23 01:12:22 2026 +0800
+
+    Revert "experiment: add sigmoid message gate and A_tilde off-diagonal connectivity scalar in GraphInteractionLayer"
+    
+    This reverts commit a062590d75da3654b499bc1f6661857f36ca6f68.
+
+ src/config.py |  1 -
+ src/models.py | 35 +++++++----------------------------
+ 2 files changed, 7 insertions(+), 29 deletions(-)
+
+commit a062590d75da3654b499bc1f6661857f36ca6f68
+Date:   Wed Dec 23 01:09:08 2026 +0800
+
+    experiment: add sigmoid message gate and A_tilde off-diagonal connectivity scalar in GraphInteractionLayer
+
+ src/config.py |  1 +
+ src/models.py | 35 ++++++++++++++++++++++++++++-------
+ 2 files changed, 29 insertions(+), 7 deletions(-)
+
+commit f06978b44238177a3c8bf30969b73a4069d98ca0
+Date:   Wed Dec 23 01:03:52 2026 +0800
+
+    experiment: stronger regularization (dropout 0.25, wd 1e-3) and lower lr (8e-4)
+
+ src/config.py | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 69bbc9e71c55d3d8c0f722dfec7aeffb7ba34582
+Date:   Wed Dec 23 00:56:56 2026 +0800
+
+    experiment: switch training loss from MSE to horizon-balanced RMSE
+
+ src/config.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit b43b747d0d768b2f265924b031489e8a8abc96c6
+Date:   Wed Dec 23 00:52:40 2026 +0800
+
+    chore: use 48h (2 diurnal cycles) causal baseline so all 50/-50 and 17/-100 events are evaluable with 60h isolation
+
+ src/config.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 1a064653f00557aff18a925e12ce001149f03adf
+Date:   Wed Dec 23 00:47:58 2026 +0800
+
+    perf: vectorized GPU/CPU batch provider and PAP^T permutation
+
+ src/dataset.py |  46 +++++++++++----------
+ src/train.py   | 124 ++++++++++++++++++++++++++++++++++++++-------------------
+ 2 files changed, 107 insertions(+), 63 deletions(-)
+
+commit 4e38f02171230b4e8195abc96a34198dff21b03e
+Date:   Wed Dec 23 00:44:36 2026 +0800
+
+    feat: full-period event accountability and ex-May-2024 sensitivity recompute
+
+ scripts/run_ablation.py |  77 ++++++++++++++++++++++++-
+ src/evaluate.py         | 148 +++++++++++++++++++++++++++++++++++-------------
+ 2 files changed, 183 insertions(+), 42 deletions(-)
+
+commit a45522d8571092d80161e7922c2996cf2ba797df
+Date:   Wed Dec 23 00:43:00 2026 +0800
+
+    init: baseline GNN Dst forecasting, controls, and AutoResearch harness
+
+ .gitignore                 |   8 +
+ scripts/export_evidence.py |  60 +++++
+ scripts/run_ablation.py    | 422 ++++++++++++++++++++++++++++++
+ scripts/run_guard.py       | 170 ++++++++++++
+ scripts/run_verify.py      | 114 ++++++++
+ src/__init__.py            |   1 +
+ src/config.py              |  57 ++++
+ src/dataset.py             | 635 +++++++++++++++++++++++++++++++++++++++++++++
+ src/evaluate.py            | 391 ++++++++++++++++++++++++++++
+ src/models.py              | 448 ++++++++++++++++++++++++++++++++
+ src/plotting.py            | 319 +++++++++++++++++++++++
+ src/train.py               | 435 +++++++++++++++++++++++++++++++
+ tests/test_pipeline.py     | 384 +++++++++++++++++++++++++++
+ 13 files changed, 3444 insertions(+)

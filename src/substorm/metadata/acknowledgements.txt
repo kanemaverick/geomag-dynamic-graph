@@ -1,0 +1,182 @@
+WDC Edinburgh / INTERMAGNET Observatory Data Attributions and Acknowledgements (2022)
+=====================================================================================
+Data Portal: World Data Centre for Geomagnetism (Edinburgh), British Geological Survey
+API Guide: https://wdc.bgs.ac.uk/how-to-guide  |  OpenAPI: https://wdcapi.bgs.ac.uk/openapi.json
+Note on Coordinates: Geographic coordinates in metadata/station_metadata.csv follow the
+  official WDC Observatory GeoJSON API (/metadata/wdc-geojson/); historical .ack text may
+  cite legacy station coordinates (e.g., THL relocation). Geomagnetic dipole latitudes are
+  computed consistently from those API geographic coordinates using IGRF-13 (2020.0).
+Note on Privacy: Individual contact names, personal e-mail addresses, and telephone/fax
+  numbers from raw WDC .ack files have been omitted from this distribution bundle while
+  retaining all observatory/institute attributions and required data-usage acknowledgements.
+
+Standard INTERMAGNET & WDC Acknowledgement:
+  The results presented in this study rely on data collected at magnetic observatories
+  archived at the World Data Centre for Geomagnetism (Edinburgh). We thank the national
+  institutes that support them and INTERMAGNET for promoting high standards of magnetic
+  observatory practice (www.intermagnet.org).
+
+SOPHIE Catalog Attribution:
+  Forsyth, C., Rae, I. J., Coxon, J. C., Freeman, M. P., Jackman, C. M., Gjerloev, J.,
+  & Fazakerley, A. N. (2015). A new technique for determining Substorm Onsets and Phases
+  from Indices of the Electrojet (SOPHIE). JGR Space Physics, 120, 10592-10606.
+  UCL Research Data Repository DOI: https://doi.org/10.5522/04/25671921.v1 (EPT80; SuperMAG SML-derived).
+
+Per-Observatory Attributions (24 Stations):
+-------------------------------------------
+[THL] Qaanaaq (Thule) (geog: 77.470N, -69.227E; IGRF-13 dipole MLAT: 86.81N)
+  Institute: DTU Space, National Space Institute, Technical University of Denmark
+  Attribution: Remote Sensing and Geomagnetism, Danish Meteorological Institute
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[RES] Resolute Bay (geog: 74.690N, -94.895E; IGRF-13 dipole MLAT: 82.52N)
+  Attribution: Geological Survey of Canada
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[HRN] Hornsund (geog: 77.000N, 15.550E; IGRF-13 dipole MLAT: 74.24N)
+  Institute: Institute of Geophysics Polish Academy of Sciences
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[GDH] Qeqertarsuaq (Godhavn) (geog: 69.252N, -53.533E; IGRF-13 dipole MLAT: 77.76N)
+  Institute: DTU Space, National Space Institute, Technical University of Denmark
+  Attribution: Remote Sensing and Geomagnetism, Danish Meteorological Institute
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[BJN] Bear Island (geog: 74.500N, 19.200E; IGRF-13 dipole MLAT: 71.66N)
+  Attribution: University of Tromso, The Auroral Observatory, Norway
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[BRW] Barrow (geog: 71.320N, -156.620E; IGRF-13 dipole MLAT: 70.07N)
+  Institute: United States Geological Survey
+  Attribution: U.S. Geological Survey
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[YKC] Yellowknife (geog: 62.480N, -114.482E; IGRF-13 dipole MLAT: 68.63N)
+  Institute: Geological Survey of Canada
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[FCC] Fort Churchill (geog: 58.759N, -94.088E; IGRF-13 dipole MLAT: 67.28N)
+  Institute: Geological Survey of Canada
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[KIR] Kiruna (geog: 67.843N, 20.420E; IGRF-13 dipole MLAT: 65.55N)
+  Attribution: Swedish Institute of Space Physics, Kiruna
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[CMO] College (geog: 64.870N, -147.860E; IGRF-13 dipole MLAT: 65.63N)
+  Institute: United States Geological Survey
+  Attribution: U.S. Geological Survey
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[LRV] Leirvogur (geog: 64.183N, -21.700E; IGRF-13 dipole MLAT: 68.89N)
+  Attribution: Science Institute, University of Iceland
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[LYC] Lycksele (geog: 64.612N, 18.748E; IGRF-13 dipole MLAT: 62.81N)
+  Institute: Geological Survey of Sweden
+  Attribution: Geological Survey of Sweden (SGU)
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[SIT] Sitka (geog: 57.060N, -135.330E; IGRF-13 dipole MLAT: 60.32N)
+  Institute: United States Geological Survey
+  Attribution: U.S. Geological Survey
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[LER] Lerwick (geog: 60.138N, -1.183E; IGRF-13 dipole MLAT: 61.81N)
+  Institute: British Geological Survey
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: The Lyell Centre
+
+[NUR] Nurmijarvi (geog: 60.510N, 24.660E; IGRF-13 dipole MLAT: 58.04N)
+  Institute: Finnish Meteorological Institute
+  Attribution: Nurmijarvi Geophysical Observatory, Finnish Meteorological Institute
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[UPS] Uppsala (Fiby) (geog: 59.903N, 17.353E; IGRF-13 dipole MLAT: 58.59N)
+  Institute: Geological Survey of Sweden
+  Attribution: Geological Survey of Sweden (SGU)
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[OTT] Ottawa (geog: 45.403N, -75.552E; IGRF-13 dipole MLAT: 54.80N)
+  Institute: Geological Survey of Canada
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[SHU] Shumagin (geog: 55.350N, -160.460E; IGRF-13 dipole MLAT: 54.60N)
+  Institute: United States Geological Survey
+  Attribution: U.S. Geological Survey
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[ESK] Eskdalemuir (geog: 55.314N, -3.206E; IGRF-13 dipole MLAT: 57.55N)
+  Institute: British Geological Survey
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: The Lyell Centre
+
+[NVS] Novosibirsk (Klyuchi) (geog: 54.850N, 83.230E; IGRF-13 dipole MLAT: 46.11N)
+  Institute: The Trofimuk Institute of Petroleum Geology and Geophysics, Siberian Branch of the Russian Academy of Sciences
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[BOU] Boulder (geog: 40.140N, -105.233E; IGRF-13 dipole MLAT: 47.85N)
+  Institute: United States Geological Survey
+  Attribution: U.S. Geological Survey
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[NGK] Niemegk (geog: 52.070N, 12.680E; IGRF-13 dipole MLAT: 51.84N)
+  Institute: GFZ Helmholtz Centre for Geosciences
+  Attribution: GFZ, Potsdam, Germany
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[CLF] Chambon-la-Foret (geog: 48.025N, 2.260E; IGRF-13 dipole MLAT: 49.63N)
+  Institute: Institut de Physique du Globe de Paris
+  Attribution: Institute de Physique du Globe de Paris
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre
+
+[MMB] Memambetsu (geog: 43.910N, 144.190E; IGRF-13 dipole MLAT: 36.15N)
+  Institute: Japan Meterological Agency
+  Attribution: Kakioka Magnetic Observatory, Japan Meteorological Agency http://www.kakioka-jma.go.jp/en/index.html
+  Note: Kakioka Magnetic Observatory, Japan Meteorological Agency
+  Note: http://www.kakioka-jma.go.jp/en/index.html
+  Note: The observatory contact person would highly appreciate a reprint.
+  Note: British Geological Survey
+  Note: The Lyell Centre

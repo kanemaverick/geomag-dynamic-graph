@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.13, pytest-8.4.2, pluggy-1.7.0
+rootdir: .
+configfile: pyproject.toml
+testpaths: tests
+collected 14 items
+
+tests/test_events.py ..                                                  [ 14%]
+tests/test_io_data.py ....                                               [ 42%]
+tests/test_network.py ....                                               [ 71%]
+tests/test_plotting_smoke.py .                                           [ 78%]
+tests/test_stats.py ...                                                  [100%]
+
+============================== 14 passed in 5.41s ==============================

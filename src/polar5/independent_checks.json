@@ -1,0 +1,22 @@
+{
+  "signals_checked": 238,
+  "pair_checks": 542164,
+  "finite": 179442,
+  "undefined": 362722,
+  "max_r_error": 6.661338147750939e-16,
+  "all_catalog_pairs_checked": 2035,
+  "month_boundary_windows": 3,
+  "checked_cached_lags": 116,
+  "pre_dN_bootstrap": {
+    "all": [
+      -0.0025212377555172243,
+      -0.0054036009118184885,
+      0.00048592966745483995
+    ],
+    "night_minus_day": [
+      -0.00797654383228834,
+      -0.015194646280585315,
+      -0.0008941030053121879
+    ]
+  }
+}

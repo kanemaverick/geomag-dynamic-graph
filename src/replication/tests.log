@@ -1,0 +1,11 @@
+test_coverage_all_arms_and_signals (test_replication.ReplicationChecks.test_coverage_all_arms_and_signals) ... ok
+test_difference_in_percentage_points (test_replication.ReplicationChecks.test_difference_in_percentage_points) ... ok
+test_interval_dates (test_replication.ReplicationChecks.test_interval_dates) ... ok
+test_month_bridge (test_replication.ReplicationChecks.test_month_bridge) ... ok
+test_month_year_distinction (test_replication.ReplicationChecks.test_month_year_distinction) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.143s
+
+OK
+

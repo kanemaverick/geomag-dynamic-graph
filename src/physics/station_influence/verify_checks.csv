@@ -1,0 +1,9 @@
+check,status,detail
+pair_counts,PASS,"events=49, quiet=49, at_risk=49, all matched"
+cache_vs_primary_hourly_topology,PASS,"1911 evaluation hours compared, 0 mismatches"
+fast_LOSO_vs_bruteforce_column_deletion,PASS,"26 hours (incl. S2 with all 68 stations), 291 (hour,station) comparisons, 0 mismatches"
+S1_S4_original_counts_vs_primary_summary,PASS,S1: 66 total / 12 cross-lat; S2: 417 total / 19 cross-lat; S3: 218 total / 10 cross-lat; S4: 133 total / 19 cross-lat
+S2_cross_lat_edges_all_incident_to_LRV,PASS,"19 cross-latitude edges in frozen snapshot_edges.csv, 19 incident to LRV"
+S2_deleting_non_LRV_stations_leaves_LRV_edges,PASS,max cross-lat edges removed by a single non-LRV station = 1; deleting LRV leaves 0
+pair_table_means_equal_module_LOSO,PASS,max |difference| over 68 stations x 4 metrics = 1.18e-16
+primary_results_unchanged_during_run,PASS,29 files in results/ hashed before/after; changed=[]

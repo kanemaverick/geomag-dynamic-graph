@@ -1,0 +1,18 @@
+commit 78ef7b390bbe835b2a48bdfabce11bdc72d61a5c
+Date:   Wed Dec 23 01:12:22 2026 +0800
+
+    experiment: replace per-station GRU temporal encoder with causal 2-layer 1D TCN
+
+diff --git a/src/config.py b/src/config.py
+index 421de92..f2aa1c8 100644
+--- a/src/config.py
++++ b/src/config.py
+@@ -33,7 +33,7 @@ class ExperimentConfig:
+     num_gnn_layers: int = 2
+     gnn_use_interaction: bool = True   # Include (h - m) and (h * m) before nonlinearity
+     gnn_pooling: str = "att_max_std"   # "att_max_std" or "att_max_mean"
+-    temporal_encoder: str = "gru"      # "gru" or "tcn"
++    temporal_encoder: str = "tcn"      # "gru" or "tcn"
+     dropout: float = 0.25
+     use_ar_skip: bool = True           # Explicit linear AR skip over past 12h Dst + Dst(t) persistence
+ 

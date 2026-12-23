@@ -1,0 +1,13 @@
+PASS BAS 125 candidates -> 68, first 3 split coverage [0.80059341, 0.70472066, 0.65428374] UTC months 144 trimmed to 98863142 rows, unequal overlaps 34
+  <- basdata/{station_coverage,split_coverage,bas_monthly,different_overlaps,omni_yearly}.csv, bas_source and interfaces; polar5/station_order.csv, replication/monthly_input.csv, both environments and catalogs
+PASS 1997-2004 matched 5522 common/days/months 4017 2338 96 <- replication/selection, pairing, included and counts
+1997-2004 full pre n 4017 pp/day95/month95 [-0.632687, -0.941255, -0.314596, -0.919472, -0.35422]
+1997-2004 full strict_post n 4017 pp/day95/month95 [-4.470846, -4.939074, -4.019799, -5.025814, -3.910127]
+1997-2004 posthoc_omit pre n 3035 pp/day95/month95 [-0.304636, -0.6618, 0.051628, -0.606886, 0.006345]
+1997-2004 posthoc_omit strict_post n 3035 pp/day95/month95 [-3.76355, -4.265861, -3.273327, -4.346983, -3.189152]
+PASS 2006-2008 matched 2035 common/days/months 1224 811 36 <- replication/selection, pairing, included and counts
+PASS polar5 118030 lag records, full-grid pre/strict_post dN and N at r>=.7 in pp [np.float64(-0.252124), np.float64(-1.947899), np.float64(0.436124), np.float64(1.42016)] <- polar5/lag_counts.csv.gz, effects.csv
+2006-2008 full pre n 1224 pp/day95/month95 [-0.797654, -1.519465, -0.08941, -1.470307, -0.159064]
+2006-2008 full strict_post n 1224 pp/day95/month95 [-4.697684, -5.646461, -3.764242, -5.979167, -3.445697]
+PASS 312 published effect rows; day and month cluster bootstrap 5000 draws, seed 20261223 <- replication/event_did_pp.csv.gz, effects.csv and polar5/sector_difference.csv
+PASS 384 rows including year omissions; no raw station data read

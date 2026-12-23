@@ -1,0 +1,6 @@
+PASS model/final_test/predictions_test.csv.gz -> audit/increments.csv and model/recheck/ensemble_metrics.csv
+9 models x 3 horizons, 17482 rows and 198 tail hours each. Persistence increment r undefined.
+          model  horizon_h     n  r_increment  rmse_nT   mae_nT  target_le_nT  n_tail  tail_rmse_nT  tail_mae_nT  tail_bias_nT  tail_sse_share
+gnn_dynamic_obs          1 17482     0.640613 4.003216 2.450475          -100     198     18.527666    11.882125      1.692393        0.242604
+gnn_dynamic_obs          2 17482     0.589788 6.806601 4.195197          -100     198     34.504659    22.319538      7.449098        0.291051
+gnn_dynamic_obs          3 17482     0.535026 9.025519 5.505506          -100     198     48.274843    32.603854     14.477342        0.324020

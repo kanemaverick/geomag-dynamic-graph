@@ -1,0 +1,9 @@
+PASS frozen prepare_dataset vs reconstructed features, perturbation of future B/Dst/SW, split, PAP^T and sensitivity.
+Real subset 2021-12-01T00 2023-01-31T23 probe label 2022-07-03T16 max abs feature / mask / adjacency / prediction changes 0. Subset train stats used for this test only.
+PASS 4 graph masks vs >=10 finite dH, 17482 test windows, nonnegative finite adjacency, observations aligned
+Effective stations min / mean / max 36.0 47.3749 55.0
+Station-hours where effective mask differs from current XYZ validity 9867
+seed 42 CPU minus published, mean/max absolute deviation nT 0.00020228570271558783 0.008346690917974797 RMSE mean3 CPU, published, difference 6.671445753388224 6.671435526234446 1.0227153778075149e-05
+seed 123 CPU minus published, mean/max absolute deviation nT 0.00013999252062054274 0.004604394531241951 RMSE mean3 CPU, published, difference 6.658635192359647 6.658640381232086 -5.188872439276793e-06
+seed 456 CPU minus published, mean/max absolute deviation nT 0.0001989923133304436 0.018795927734402085 RMSE mean3 CPU, published, difference 6.636832050642276 6.63683675423754 -4.703595263499949e-06
+All 157338 dynamic forecast values checked, no fitting.

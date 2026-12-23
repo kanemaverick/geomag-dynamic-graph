@@ -1,0 +1,15 @@
+{
+  "model": "nograph_station_gru",
+  "seed": 456,
+  "num_params": 54283,
+  "best_epoch": 10,
+  "val_rmse_mean3": 4.965107440948486,
+  "val_rmse_h": [
+    3.0499179363250732,
+    5.1335129737854,
+    6.711892604827881
+  ],
+  "train_seconds": 92.41061899997294,
+  "sha256": "bef4204d3451888571d0c33bec388d4a40d6e2b60212820cb1e6bfab47169ff8",
+  "init_sha256": "bb384638d71ad863137eeb4455cd4a38f828e7701b577fab9d354b79e9681475"
+}

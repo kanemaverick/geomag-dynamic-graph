@@ -1,0 +1,15 @@
+{
+  "model": "gnn_static_geo",
+  "seed": 42,
+  "num_params": 91387,
+  "best_epoch": 8,
+  "val_rmse_mean3": 4.94811487197876,
+  "val_rmse_h": [
+    3.0372211933135986,
+    5.107820987701416,
+    6.699301719665527
+  ],
+  "train_seconds": 87.3668887000531,
+  "sha256": "dad62475f17ba6d2ffb49bcd9561066d40ffe03f9b906345479423cdbf4fc843",
+  "init_sha256": "7015110055b9dce2e0f7310c1be5fdaa82eba2249278e1b54f6b848ff5b27fce"
+}

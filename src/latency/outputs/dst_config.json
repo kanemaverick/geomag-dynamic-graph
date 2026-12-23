@@ -1,0 +1,240 @@
+{
+  "target": "dst",
+  "scale_nT": 1.0,
+  "model_order": [
+    "persistence",
+    "ridge_index_sw",
+    "mlp_index_sw",
+    "nograph_station_gru",
+    "gnn_identity",
+    "gnn_static_geo",
+    "gnn_dynamic_perm",
+    "gnn_dynamic_obs"
+  ],
+  "config": {
+    "history_hours": 12,
+    "horizons": [
+      1,
+      2,
+      3
+    ],
+    "baseline_window": 48,
+    "baseline_min_periods": 6,
+    "val_start": "2022-01-01T00",
+    "test_start": "2023-01-01T00",
+    "graph_signal": "dH_1h",
+    "graph_min_overlap": 10,
+    "graph_corr_threshold": 0.7,
+    "graph_threshold_mode": "hard",
+    "graph_corr_power": 1.0,
+    "graph_topk": 0,
+    "graph_norm": "sym",
+    "graph_self_loop": 1.0,
+    "geo_length_scale_km": 3500.0,
+    "hidden_dim": 48,
+    "global_dim": 32,
+    "num_gnn_layers": 2,
+    "gnn_use_interaction": true,
+    "gnn_pooling": "att_max_std",
+    "temporal_encoder": "gru",
+    "dropout": 0.25,
+    "use_ar_skip": true,
+    "epochs": 30,
+    "batch_size": 256,
+    "lr": 0.0008,
+    "weight_decay": 0.001,
+    "grad_clip": 2.0,
+    "early_stop_patience": 9,
+    "loss_type": "rmse",
+    "huber_delta": 15.0,
+    "lr_scheduler": "cosine",
+    "num_threads": 2,
+    "val_seed": 42,
+    "test_seeds": [
+      42,
+      123,
+      456
+    ]
+  },
+  "outputs_nT": true,
+  "ridge_alpha": 100.0,
+  "input_sha256": "495486a4c548f1b5881b793fb3b936ff25e82c915d1c1ddd1bb22d6417e23c89",
+  "plan_sha256": "312191b74e09cbc1c74e012d2acdfef4d4f9d2f97b408df3f87766fe973ad18c",
+  "fields": [
+    "dst",
+    "bz",
+    "speed",
+    "density",
+    "pressure",
+    "time",
+    "B",
+    "codes",
+    "mlat",
+    "mlon",
+    "lat",
+    "lon"
+  ],
+  "training_last": "2021-12-31T23",
+  "validation_last": "2022-12-31T23",
+  "stats": {
+    "node": [
+      [
+        -1.6442139148712158,
+        31.42615509033203
+      ],
+      [
+        -0.10605649650096893,
+        22.417476654052734
+      ],
+      [
+        -0.07143210619688034,
+        25.26236915588379
+      ],
+      [
+        -0.0006906850030645728,
+        20.87777328491211
+      ],
+      [
+        0.0007616434595547616,
+        14.318227767944336
+      ],
+      [
+        0.00011449679004726931,
+        16.399658203125
+      ],
+      [
+        -1.306542992591858,
+        32.17848205566406
+      ],
+      [
+        -0.001098011969588697,
+        21.318466186523438
+      ]
+    ],
+    "global": [
+      [
+        -10.79654598236084,
+        16.318084716796875
+      ],
+      [
+        0.00018250256835017353,
+        3.744403123855591
+      ],
+      [
+        -0.11160806566476822,
+        2.7239584922790527
+      ],
+      [
+        413.1860656738281,
+        91.24004364013672
+      ],
+      [
+        6.387565612792969,
+        4.850146770477295
+      ],
+      [
+        1.8986941576004028,
+        1.3925305604934692
+      ],
+      [
+        1.012717604637146,
+        1.7080409526824951
+      ],
+      [
+        0.4228243827819824,
+        0.7443126440048218
+      ],
+      [
+        1.3151534795761108,
+        0.41117531061172485
+      ]
+    ],
+    "center": 0.0
+  },
+  "codes": [
+    "ABG",
+    "ABK",
+    "AIA",
+    "ASC",
+    "ASP",
+    "BDV",
+    "BMT",
+    "BOU",
+    "BRW",
+    "BSL",
+    "CBB",
+    "CBI",
+    "CKI",
+    "CLF",
+    "CNB",
+    "CSY",
+    "CTA",
+    "ESK",
+    "EYR",
+    "FCC",
+    "FRD",
+    "FRN",
+    "FUQ",
+    "GAN",
+    "GDH",
+    "GNG",
+    "GUA",
+    "GUI",
+    "HBK",
+    "HRN",
+    "HUA",
+    "IQA",
+    "IRT",
+    "IZN",
+    "KDU",
+    "KEP",
+    "KNY",
+    "KNZ",
+    "KOU",
+    "LRM",
+    "LRV",
+    "LSA",
+    "MAW",
+    "MCQ",
+    "MEA",
+    "MMB",
+    "MOS",
+    "NVS",
+    "PET",
+    "PIL",
+    "PPT",
+    "PST",
+    "SBA",
+    "SBL",
+    "SFS",
+    "SHE",
+    "SHU",
+    "SIT",
+    "TAM",
+    "TDC",
+    "THL",
+    "TSU",
+    "TUC",
+    "UPS",
+    "VIC",
+    "VNA",
+    "VSS",
+    "WMQ"
+  ],
+  "python": "3.10.19",
+  "numpy": "1.26.3",
+  "pandas": "2.2.3",
+  "torch": "2.2.1+cu121",
+  "cuda": "12.1",
+  "cudnn": 8801,
+  "device": "NVIDIA GeForce RTX 4070 SUPER",
+  "source_sha256": {
+    "fit.py": "08f1f7c485368b81800c51d90f364a479db3696a07b8e71ca224fab9676b3c39",
+    "prep.py": "a77484350b4e3a74b8be74b1217c7b75b2c3a8f893bfa9135a14c74bde4fae36",
+    "src/__init__.py": "fb6f0fb8e44e41d4d53d7533cb4c06fc1425d79916bb6f1dec912b3bf9facad6",
+    "src/config.py": "a7116373af9ac10f5e31bb5d7aa06c1aaba4c967c34dbb14c33005cbae85ed53",
+    "src/dataset.py": "587bc00bb4b54d07333706513b7532bf44bd3680fd6694cc3c7571f845dbffe5",
+    "src/models.py": "d429ce5b12ed8d319009f466766cc31ba8aa69c16a4c4ca93df0ee4840ba285f",
+    "src/train.py": "50b814175e5fd818d0e28583e86048a3dcdb7c5953c7d70667bcf70ee6a77e71"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gnn_identity",
+  "seed": 123,
+  "num_params": 91387,
+  "best_epoch": 6,
+  "val_rmse_mean3": 4.954705715179443,
+  "val_rmse_h": [
+    3.050318479537964,
+    5.122760772705078,
+    6.691037178039551
+  ],
+  "train_seconds": 77.13323249993846,
+  "sha256": "e1c5d57f4964e60ad387f502c90b2050d17195aee7a3fd75ecc713e7700cd5dd",
+  "init_sha256": "f4e8232d239870daf88056a62e48e7cf8ce54f4ab9d0bb42b8cfa234d1e5fe63"
+}

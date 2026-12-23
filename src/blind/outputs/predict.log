@@ -1,0 +1,20 @@
+dst GUARD {"mask_sha256": "320e913f1d7b678e42229416fa81adf9214af67e8673936a878b73a5aac6193a", "no_node": 0, "no_edge": 0, "node_min": 36, "node_median": 43.0, "node_max": 55, "edge_median": 92.0, "n_windows": 17482, "pairwise_checked": 27336, "target": "dst", "first_input": "2023-01-01T00", "first_t": "2023-01-03T11", "last_t": "2024-12-31T20", "last_label": "2024-12-31T23", "issue_index_sha256": "18785588ba4cf29c04b4873cf3601bbe90139161293be754463f58fb0f37528f"}
+dst mlp_sw 42 finite, aligned, counterfactual invariant 8.174
+dst mlp_sw 123 finite, aligned, counterfactual invariant 8.243
+dst mlp_sw 456 finite, aligned, counterfactual invariant 8.315
+dst nograph_station_gru 42 finite, aligned, counterfactual invariant 9.193
+dst nograph_station_gru 123 finite, aligned, counterfactual invariant 9.979
+dst nograph_station_gru 456 finite, aligned, counterfactual invariant 10.769
+dst gnn_identity 42 finite, aligned, counterfactual invariant 11.612
+dst gnn_identity 123 finite, aligned, counterfactual invariant 12.474
+dst gnn_identity 456 finite, aligned, counterfactual invariant 13.347
+dst gnn_static_geo 42 finite, aligned, counterfactual invariant 14.203
+dst gnn_static_geo 123 finite, aligned, counterfactual invariant 15.04
+dst gnn_static_geo 456 finite, aligned, counterfactual invariant 15.883
+dst gnn_dynamic_perm 42 finite, aligned, counterfactual invariant 16.759
+dst gnn_dynamic_perm 123 finite, aligned, counterfactual invariant 17.656
+dst gnn_dynamic_perm 456 finite, aligned, counterfactual invariant 18.539
+dst gnn_dynamic_obs 42 finite, aligned, counterfactual invariant 19.376
+dst gnn_dynamic_obs 123 finite, aligned, counterfactual invariant 20.218
+dst gnn_dynamic_obs 456 finite, aligned, counterfactual invariant 21.084
+dst HELD_OUT_FINISHED {"mask_sha256": "320e913f1d7b678e42229416fa81adf9214af67e8673936a878b73a5aac6193a", "no_node": 0, "no_edge": 0, "node_min": 36, "node_median": 43.0, "node_max": 55, "edge_median": 92.0, "n_windows": 17482, "pairwise_checked": 27336, "target": "dst", "first_input": "2023-01-01T00", "first_t": "2023-01-03T11", "last_t": "2024-12-31T20", "last_label": "2024-12-31T23", "issue_index_sha256": "18785588ba4cf29c04b4873cf3601bbe90139161293be754463f58fb0f37528f", "counterfactual_forecasts": 314676, "empty_counterfactual_singles": 18, "changed_predictions": 0, "matched_targets": true, "all_finite": true, "issue_mask_without_future_labels_verified": true, "alert_inputs_invariant": true, "history_disabled": true, "dst_delay_hours": null, "counterfactual_alert_ledgers": 64, "sha256": "4901c69d21e20beea64c1310288dee98900986ede3a185973b49b65226eeceb7", "elapsed_s": 21.909715600078925}

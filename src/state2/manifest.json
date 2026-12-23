@@ -1,0 +1,27 @@
+{
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "block_hours": 168,
+  "seed": 20261223,
+  "draws": 5000,
+  "draws_sha256": {
+    "105": "2ed90a4a86034e7dd683cfe8db7ebfa5926044b9e24ac9dd3061f9da9067b2fd",
+    "157": "fb21e9f6a561e302d46a360343e77f0530b99b484a95ebfd73a1f39e2c7f12ec"
+  },
+  "sha256": {
+    "../model/final_test/predictions_test.csv.gz": "4fc8e07a47663c18a8b1a7b82158b497aea0790996b07ebd22bc2f45b4d74879",
+    "../risk/predictions_test_2023_2024.csv.gz": "a25e4871e04a186de74a26035b91d3d381ee597996e5dcd6711bb07a54eb62e0",
+    "../model/recheck/ensemble_metrics.csv": "8c29e8f9c057fa37bebd7e5ed1c4337e067b5d8e7a34fd555f5193bbb4ddb117",
+    "../model/final_test/warning_at_risk_3h_cooldown_ledger.csv": "0c034e9a74f5b4b2cffe9135d4975946bd5011fa54b8c52339c0359ad54fa556",
+    "../model/final_test/warning_at_risk_3h_cooldown_summary.csv": "7f59e840825fd08a575b717d39cfd0cba5170f17e95d3695039d02bdd7b78bd2",
+    "../polar/outputs/ae_evidence.npz": "93248206fd0f4f3951d12eb32a1d5f6adfbb02d0db3fabba6292abf0d01f889d",
+    "../polar/outputs/dst_evidence.npz": "94217b5225563a935d0f63d24a793cc056ae31b369cfbee2eb904abb2ea2081f",
+    "../state/contrasts.csv": "fed3926932f6212f36ec70a0fb708f3559f1f9bc6f5cf37d523c31b23869d725",
+    "rmse.csv": "f4dce3afe6a1e0744379710651294d9cd510db10bc1be97820bf719589674e5c",
+    "contrasts.csv": "a1c4a0aa5bf40ef4f94674d657eda7e85545fcd9b827be3a091a9082ad77230f",
+    "bias.csv": "9ff6c22839136463ecf0fcb1536af87083c52b743e3e61bf596a897ee7817385",
+    "state2.py": "eb110cc5e76ffcf26f6188c8032ea95d3b1723d79535cb5d38c1275f34692b7c",
+    "test_state2.py": "19ce937f254142e8061fa1faae1ff6f697f6df1d03920f879bfa123d6b9d0ea5",
+    "README.md": "ecc4d142149d983bbe78f78344f1f62794c3cdfe9cbf24a7f0f93f71a01ecc8f"
+  }
+}

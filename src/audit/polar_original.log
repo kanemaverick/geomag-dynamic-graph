@@ -1,0 +1,14 @@
+polar/score.py:127: RuntimeWarning: divide by zero encountered in matmul
+polar/score.py:127: RuntimeWarning: overflow encountered in matmul
+polar/score.py:127: RuntimeWarning: invalid value encountered in matmul
+polar/score.py:129: RuntimeWarning: divide by zero encountered in matmul
+polar/score.py:129: RuntimeWarning: overflow encountered in matmul
+polar/score.py:129: RuntimeWarning: invalid value encountered in matmul
+SHA-256 OK 43
+Boundary tests passed
+shared draws sha256 fb21e9f6a561e302d46a360343e77f0530b99b484a95ebfd73a1f39e2c7f12ec
+dst epoch lines 531 seconds through freeze 2008.07
+dst 26242 ensemble dynamic RMSE [2.4903164629535417, 4.25194695736992, 5.404920937846348, 4.04906145272327]
+ae epoch lines 378 seconds through freeze 1421.78
+ae 26242 ensemble dynamic RMSE [72.60555350836219, 105.05379426695697, 118.47960644245889, 98.71298473925935]
+OK {'training': 40, 'events': 209, 'alerts': 64, 'alert_ledger': 7224, 'coverage': 8, 'blocks': 314, 'mean3': 256, 'metrics': 768, 'paired_ci': 896}

@@ -1,0 +1,62 @@
+Authorised archive, original platform (ZIP to H)
+Windows AMD64 3.13.5 NumPy 2.1.3 BLAS mkl-sdl
+03_network_analysis.py LF-SHA256 672cbe2f35e949ea4ef3a5656eeecee9607b0829dd711cb92db6715a9c23e85f
+warning counts in order: divide by zero, overflow, invalid value
+ones float64 7 matmul [0, 0, 0] einsum 0, entries 30
+ones float64 8 matmul [0, 0, 0] einsum 0, entries 30
+ones float64 12 matmul [0, 0, 0] einsum 0, entries 30
+ones float64 24 matmul [0, 0, 0] einsum 0, entries 30
+ones float32 7 matmul [0, 0, 0] einsum 0, entries 30
+ones float32 8 matmul [0, 0, 0] einsum 0, entries 30
+ones float32 12 matmul [0, 0, 0] einsum 0, entries 30
+ones float32 24 matmul [0, 0, 0] einsum 0, entries 30
+ones int64 7 matmul [0, 0, 0] einsum 0, entries 30
+ones int64 8 matmul [0, 0, 0] einsum 0, entries 30
+ones int64 12 matmul [0, 0, 0] einsum 0, entries 30
+ones int64 24 matmul [0, 0, 0] einsum 0, entries 30
+original fixture windows 1 masked 0 active 11 11 valid pairs scored 55 max_abs_dr 3.331e-16
+matmul warnings 0 {'N': [0, 0, 0], 'Sx': [0, 0, 0], 'Sxx': [0, 0, 0], 'Sxy': [0, 0, 0]}
+boundary fixtures windows 5 masked 3 active 0 14 valid pairs scored 121 max_abs_dr 5.551e-17
+matmul warnings 0 {'N': [0, 0, 0], 'Sx': [0, 0, 0], 'Sxx': [0, 0, 0], 'Sxy': [0, 0, 0]}
+results/per_event_table.csv LF-SHA256 5ef51bfd1c00267d86dfb348c0b7073b0b08e16f2a25fa39668c59edf7f77d67
+metadata/download_manifest.csv LF-SHA256 79ef9bb5b8802b9b4b9c40163f5f577d2671c59bd7dc7a772693610240332e93
+selected ['SUB2022_0001', 'SUB2022_0079', 'SUB2022_0210', 'SUB2022_0522']
+verified 24 ZIP digests, expected slots 19392 rows 19392 finite H 18707 float32 H and missing-value masks agree
+sample shape (8, 101, 24) SHA256 d0bb39e82b30127254a4b97939147c9229fbc28cda36a02ead3b54638870112e
+H windows 344 masked 0 active 19 24 valid pairs scored 88022 max_abs_dr 2.331e-15
+matmul warnings 0 {'N': [0, 0, 0], 'Sx': [0, 0, 0], 'Sxx': [0, 0, 0], 'Sxy': [0, 0, 0]}
+dH windows 344 masked 0 active 19 24 valid pairs scored 87917 max_abs_dr 8.882e-16
+matmul warnings 0 {'N': [0, 0, 0], 'Sx': [0, 0, 0], 'Sxx': [0, 0, 0], 'Sxy': [0, 0, 0]}
+matched published cells (six decimals) 40
+PASS numerical comparisons. Warning counts reported separately.
+
+Same in-memory windows on audit platform
+Darwin arm64 3.9.6 NumPy 2.0.2 BLAS accelerate
+03_network_analysis.py LF-SHA256 672cbe2f35e949ea4ef3a5656eeecee9607b0829dd711cb92db6715a9c23e85f
+warning counts in order: divide by zero, overflow, invalid value
+ones float64 7 matmul [0, 0, 0] einsum 0, entries 30
+ones float64 8 matmul [1, 1, 1] einsum 0, entries 30
+ones float64 12 matmul [1, 1, 1] einsum 0, entries 30
+ones float64 24 matmul [1, 1, 1] einsum 0, entries 30
+ones float32 7 matmul [0, 0, 0] einsum 0, entries 30
+ones float32 8 matmul [0, 0, 0] einsum 0, entries 30
+ones float32 12 matmul [0, 0, 0] einsum 0, entries 30
+ones float32 24 matmul [1, 1, 1] einsum 0, entries 30
+ones int64 7 matmul [0, 0, 0] einsum 0, entries 30
+ones int64 8 matmul [0, 0, 0] einsum 0, entries 30
+ones int64 12 matmul [0, 0, 0] einsum 0, entries 30
+ones int64 24 matmul [0, 0, 0] einsum 0, entries 30
+original fixture windows 1 masked 0 active 11 11 valid pairs scored 55 max_abs_dr 3.331e-16
+matmul warnings 12 {'N': [1, 1, 1], 'Sx': [1, 1, 1], 'Sxx': [1, 1, 1], 'Sxy': [1, 1, 1]}
+boundary fixtures windows 5 masked 3 active 0 14 valid pairs scored 121 max_abs_dr 5.551e-17
+matmul warnings 36 {'N': [3, 3, 3], 'Sx': [3, 3, 3], 'Sxx': [3, 3, 3], 'Sxy': [3, 3, 3]}
+results/per_event_table.csv LF-SHA256 5ef51bfd1c00267d86dfb348c0b7073b0b08e16f2a25fa39668c59edf7f77d67
+metadata/download_manifest.csv LF-SHA256 79ef9bb5b8802b9b4b9c40163f5f577d2671c59bd7dc7a772693610240332e93
+selected ['SUB2022_0001', 'SUB2022_0079', 'SUB2022_0210', 'SUB2022_0522']
+sample shape (8, 101, 24) SHA256 d0bb39e82b30127254a4b97939147c9229fbc28cda36a02ead3b54638870112e
+H windows 344 masked 0 active 19 24 valid pairs scored 88022 max_abs_dr 2.331e-15
+matmul warnings 4128 {'N': [344, 344, 344], 'Sx': [344, 344, 344], 'Sxx': [344, 344, 344], 'Sxy': [344, 344, 344]}
+dH windows 344 masked 0 active 19 24 valid pairs scored 87917 max_abs_dr 8.882e-16
+matmul warnings 4128 {'N': [344, 344, 344], 'Sx': [344, 344, 344], 'Sxx': [344, 344, 344], 'Sxy': [344, 344, 344]}
+matched published cells (six decimals) 40
+PASS numerical comparisons. Warning counts reported separately.

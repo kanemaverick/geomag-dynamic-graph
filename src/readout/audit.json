@@ -1,0 +1,80 @@
+{
+  "mask_bits_checked": 19992,
+  "mask_mismatches": 0,
+  "gpu_sector_counts_checked": 980,
+  "gpu_sector_count_mismatches": 0,
+  "gpu_station_counts_checked": 136,
+  "gpu_station_count_mismatches": 0,
+  "event_top1_agreement": 98,
+  "event_top1_n": 98,
+  "max_sector_excess_abs_pp": 0.005322694778442383,
+  "max_station_mean_weight_abs_pp": 0.0002790907663953457,
+  "baseline_cpu_minus_gpu_pp": [
+    {
+      "region": "auroral_65_75",
+      "estimate_pp": 0.00018813476270551632,
+      "ci95_lo_pp": 7.036199070986626e-05,
+      "ci95_hi_pp": 0.00013116918200184458
+    },
+    {
+      "region": "auroral_nightside",
+      "estimate_pp": 0.00015267798182916348,
+      "ci95_lo_pp": 0.0001330718122499186,
+      "ci95_hi_pp": 0.00011392899017592661
+    },
+    {
+      "region": "nightside_18_06",
+      "estimate_pp": -0.00028707543197925567,
+      "ci95_lo_pp": -0.00035155412493992344,
+      "ci95_hi_pp": -0.000263825058937045
+    }
+  ],
+  "prediction_values": 2646,
+  "ensemble_values": 882,
+  "max_seed_abs_nT": 0.006668199951171516,
+  "max_ensemble_abs_nT": 0.002041020751946121,
+  "by_seed_abs_max_nT": [
+    0.0035009716796849943,
+    0.002925509033204321,
+    0.006668199951171516
+  ],
+  "by_arm_ensemble_abs_max_nT": [
+    0.002041020751946121,
+    0.0007064785970047893,
+    0.0017296139322908743
+  ],
+  "source_sha256": {
+    "evidence/model/offline_dst.zip": "660ab9a7b06587ee8b5c443d0f6ead891b98138160a92448925d4116e6d4dcfc",
+    "evidence/model/final_test/predictions_test.csv.gz": "4fc8e07a47663c18a8b1a7b82158b497aea0790996b07ebd22bc2f45b4d74879",
+    "evidence/model/interpretation/event_pre12h_group_attention.csv": "2265f5c37e94eb9c920cb83a9affe03dea623a675c28763033324f4938d30ddf",
+    "evidence/model/interpretation/region_enrichment_summary.csv": "48c22cac7936ca96f32a50672bcc5f3912d768e51686e92b8729fe18aab9de75",
+    "evidence/model/interpretation/station_attention_summary.csv": "889e2fdaff5484f198052aa0f814c33f7f508d8c6dc22b1cd8f77316805f6e96",
+    "evidence/model/interpretation/occlusion_per_timestamp.csv": "9ba41dc16d23120eef21668607452f02eb86be9db6b87347cf0fb6fad7109d21",
+    "evidence/model/code/exp_gnn_dst/scripts/offline_dst.py": "7cbd2b27ab0437de473481dfc44c0263bf409e40ee0d02639fe41f895aefd5fa",
+    "evidence/model/code/exp_gnn_dst/scripts/run_interpretation.py": "57793333f0d928244af318d09717cd769c693ce8c8abaf501856d98b8003780a",
+    "evidence/model/code/exp_gnn_dst/src/config.py": "3b297cea9fb90fb3dd153e1b35c9d25a8eb2600439e1ee63da4b32cc9d315769",
+    "evidence/model/code/exp_gnn_dst/src/dataset.py": "331486ecdbd8ff31ac6fb73736ef3b0b1a53c90e3f56f72bc04c4835b579adb5",
+    "evidence/model/code/exp_gnn_dst/src/models.py": "4283219129813e0d7ffe5eab5173be369a980ec3c49e94bc568a3c0094168a6f",
+    "evidence/model/code/exp_gnn_dst/src/train.py": "1ff31646dfbe8ceab25341b6d5321584f9b06896a215d80448ab58c1577bf6ec",
+    "evidence/model/code/exp_gnn_dst/src/__init__.py": "a5582be20d8e29be7ce5794e9894f01520d6d0b7fa15f0efe445c6fa7df4b276",
+    "study/data/hourly_qc.npz": "38f557e8b96798c68cb6e76bd4c40f37dd16cde8a8b5b44164f3eef08916c9df",
+    "evidence/physics/controls_dst50_nonoverlap.csv": "becfd135fead30a06468764e4adb87674be8edf8debbc5f19fed37ef5e5f4282",
+    "evidence/physics/controls_at_risk_dst50_nonoverlap.csv": "74ef11b4b05d13c4f51d74397cad7f5a012d5f24e21231ce61d03405e57ca4cf"
+  },
+  "python": "3.12.13",
+  "numpy": "2.5.5",
+  "torch": "2.6.0",
+  "pandas": "3.1.2",
+  "device": "cpu",
+  "batch_size": 2,
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "arms": [
+    "event",
+    "quiet",
+    "risk"
+  ]
+}

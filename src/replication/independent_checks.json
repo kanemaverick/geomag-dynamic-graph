@@ -1,0 +1,27 @@
+[
+  {
+    "period": "1997-2004",
+    "isolated_events": 5635,
+    "matched": 5522,
+    "selected": 4017,
+    "days": 2338,
+    "months": 96,
+    "all_controls_rebuilt": true,
+    "both_cluster_schemes": true,
+    "pre_pp": -0.6326866642526591,
+    "strict_post_pp": -4.470845865354973
+  },
+  {
+    "period": "2006-2008",
+    "isolated_events": 2086,
+    "matched": 2035,
+    "selected": 1224,
+    "days": 811,
+    "months": 36,
+    "all_controls_rebuilt": true,
+    "both_cluster_schemes": true,
+    "pre_pp": -0.7976543832288341,
+    "strict_post_pp": -4.697683849427103,
+    "original_rows_reproduced": 6
+  }
+]

@@ -1,0 +1,32 @@
+Training-only scaler matches frozen values.
+Input hashes, UTC alignment, timing metadata, active station selection and global encoding OK.
+Distinct SuperMAG acknowledgments: 1
+split                   test   train     val
+common_minutes           665    1068     481
+segments                  11      18       8
+issue_count              335     528     241
+pre                      165     252     120
+post                     170     276     121
+station_rows           41445   75170   31462
+missing_NEZ_any            0       0       0
+missing_NEZ_partial        0       0       0
+missing_coord_any          0       0       0
+active_node_windows    20879   37133   15688
+step_count            313185  556995  235320
+masked_steps             231    1104     885
+missing_SYMH               0       0       0
+windows_missing_SYMH       0       0       0
+missing_Bz                 5      28      17
+windows_missing_Bz        23     112      55
+missing_V                 62     155      85
+windows_missing_V        204     366     183
+missing_P                 62     155      85
+windows_missing_P        204     366     183
+missing_n                 62     155      85
+windows_missing_n        204     366     183
+cross_5                   55      85      40
+cross_10                 110     170      80
+cross_15                 165     252     120
+station rows per minute min/max 51 84
+distinct common minute lengths {60: 24, 61: 12, 42: 1}
+All 56304 deltas matched to archive UTC, phases, graph sizes. Error sums rebuilt for 5610 groups. PASS

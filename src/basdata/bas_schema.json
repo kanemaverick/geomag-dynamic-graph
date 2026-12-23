@@ -1,0 +1,105 @@
+{
+  "format": "NETCDF4_CLASSIC",
+  "n_variables": 1152,
+  "first": "199701",
+  "last": "200812",
+  "months": 144,
+  "fields": {
+    "r": {
+      "dims": [
+        "filled_bin_data_cols",
+        "filled_bin_data_199701_rows"
+      ],
+      "dtype": "float64",
+      "shape": [
+        1,
+        716211
+      ],
+      "attrs": {}
+    },
+    "theta": {
+      "dims": [
+        "filled_bin_data_cols",
+        "filled_bin_data_199701_rows"
+      ],
+      "dtype": "float64",
+      "shape": [
+        1,
+        716211
+      ],
+      "attrs": {}
+    },
+    "phi": {
+      "dims": [
+        "filled_bin_data_cols",
+        "filled_bin_data_199701_rows"
+      ],
+      "dtype": "float64",
+      "shape": [
+        1,
+        716211
+      ],
+      "attrs": {}
+    },
+    "contrib_stations": {
+      "dims": [
+        "contrib_station_cols",
+        "filled_bin_data_199701_rows"
+      ],
+      "dtype": "|S1",
+      "shape": [
+        3,
+        716211
+      ],
+      "attrs": {}
+    },
+    "colats": {
+      "dims": [
+        "filled_bin_data_cols",
+        "filled_bin_data_199701_rows"
+      ],
+      "dtype": "float64",
+      "shape": [
+        1,
+        716211
+      ],
+      "attrs": {}
+    },
+    "longs": {
+      "dims": [
+        "filled_bin_data_cols",
+        "filled_bin_data_199701_rows"
+      ],
+      "dtype": "float64",
+      "shape": [
+        1,
+        716211
+      ],
+      "attrs": {}
+    },
+    "times": {
+      "dims": [
+        "filled_bin_time_cols",
+        "filled_bin_data_199701_rows"
+      ],
+      "dtype": "float64",
+      "shape": [
+        6,
+        716211
+      ],
+      "attrs": {}
+    },
+    "indices": {
+      "dims": [
+        "filled_bin_data_cols",
+        "filled_bin_indices_199701_rows"
+      ],
+      "dtype": "float64",
+      "shape": [
+        1,
+        716211
+      ],
+      "attrs": {}
+    }
+  }
+}

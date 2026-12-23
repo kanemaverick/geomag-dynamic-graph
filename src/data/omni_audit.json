@@ -1,0 +1,542 @@
+{
+  "time_start_utc": "2012-01-01T00",
+  "time_end_utc": "2024-12-31T23",
+  "total_hours": 113976,
+  "time_convention": "UTC interval start; e.g. 2024-05-11T02 represents hourly mean over [02:00, 03:00) UTC, publishable at 03:00 UTC.",
+  "dst_status_per_nasa_ow_data": {
+    "final": "2012-01-01 to 2020-12-31",
+    "provisional": "2021-01-01 to 2024-12-31 (and through 2026-10-31 in SPDF OMNI2)"
+  },
+  "overall": {
+    "dst": {
+      "valid_hours": 113976,
+      "total_hours": 113976,
+      "coverage": 1.0,
+      "min": -406.0,
+      "p01": -72.0,
+      "median": -8.0,
+      "p99": 19.0,
+      "max": 77.0
+    },
+    "bz": {
+      "valid_hours": 113646,
+      "total_hours": 113976,
+      "coverage": 0.9971046536112866,
+      "min": -42.2,
+      "p01": -8.2,
+      "median": -0.1,
+      "p99": 8.0,
+      "max": 33.7
+    },
+    "speed": {
+      "valid_hours": 113322,
+      "total_hours": 113976,
+      "coverage": 0.9942619498841861,
+      "min": 251.0,
+      "p01": 283.0,
+      "median": 396.0,
+      "p99": 681.0,
+      "max": 1006.0
+    },
+    "density": {
+      "valid_hours": 112832,
+      "total_hours": 113976,
+      "coverage": 0.9899627991857936,
+      "min": 0.1,
+      "p01": 1.0,
+      "median": 5.0,
+      "p99": 25.3,
+      "max": 137.2
+    },
+    "pressure": {
+      "valid_hours": 112824,
+      "total_hours": 113976,
+      "coverage": 0.9898926089703095,
+      "min": 0.04,
+      "p01": 0.37,
+      "median": 1.56,
+      "p99": 7.63,
+      "max": 55.89
+    }
+  },
+  "may_2024_min_dst": {
+    "time_utc_interval_start": "2024-05-11T02",
+    "dst_nT": -406.0,
+    "bz_nT": -20.5,
+    "speed_km_s": 738.0,
+    "pressure_nPa": 48.76
+  },
+  "top_10_storms_min_dst": [
+    {
+      "time_utc_interval_start": "2024-05-11T02",
+      "dst_nT": -406.0
+    },
+    {
+      "time_utc_interval_start": "2024-10-11T01",
+      "dst_nT": -333.0
+    },
+    {
+      "time_utc_interval_start": "2015-03-17T22",
+      "dst_nT": -234.0
+    },
+    {
+      "time_utc_interval_start": "2023-04-24T05",
+      "dst_nT": -213.0
+    },
+    {
+      "time_utc_interval_start": "2015-06-23T04",
+      "dst_nT": -198.0
+    },
+    {
+      "time_utc_interval_start": "2024-08-12T16",
+      "dst_nT": -188.0
+    },
+    {
+      "time_utc_interval_start": "2018-08-26T07",
+      "dst_nT": -176.0
+    },
+    {
+      "time_utc_interval_start": "2015-12-20T22",
+      "dst_nT": -166.0
+    },
+    {
+      "time_utc_interval_start": "2023-03-24T02",
+      "dst_nT": -163.0
+    },
+    {
+      "time_utc_interval_start": "2023-11-05T19",
+      "dst_nT": -163.0
+    }
+  ],
+  "per_year": {
+    "2012": {
+      "n_hours": 8784,
+      "dst": {
+        "valid_hours": 8784,
+        "coverage": 1.0,
+        "min": -145.0,
+        "max": 77.0
+      },
+      "bz": {
+        "valid_hours": 8784,
+        "coverage": 1.0,
+        "min": -19.2,
+        "max": 33.7
+      },
+      "speed": {
+        "valid_hours": 8780,
+        "coverage": 0.9995446265938069,
+        "min": 267.0,
+        "max": 789.0
+      },
+      "density": {
+        "valid_hours": 8700,
+        "coverage": 0.9904371584699454,
+        "min": 0.1,
+        "max": 66.8
+      },
+      "pressure": {
+        "valid_hours": 8700,
+        "coverage": 0.9904371584699454,
+        "min": 0.04,
+        "max": 36.5
+      }
+    },
+    "2013": {
+      "n_hours": 8760,
+      "dst": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -132.0,
+        "max": 43.0
+      },
+      "bz": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -17.4,
+        "max": 14.3
+      },
+      "speed": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": 251.0,
+        "max": 782.0
+      },
+      "density": {
+        "valid_hours": 8752,
+        "coverage": 0.9990867579908675,
+        "min": 0.1,
+        "max": 48.1
+      },
+      "pressure": {
+        "valid_hours": 8752,
+        "coverage": 0.9990867579908675,
+        "min": 0.06,
+        "max": 29.29
+      }
+    },
+    "2014": {
+      "n_hours": 8760,
+      "dst": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -119.0,
+        "max": 46.0
+      },
+      "bz": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -14.9,
+        "max": 24.0
+      },
+      "speed": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": 256.0,
+        "max": 878.0
+      },
+      "density": {
+        "valid_hours": 8499,
+        "coverage": 0.9702054794520548,
+        "min": 0.4,
+        "max": 47.7
+      },
+      "pressure": {
+        "valid_hours": 8499,
+        "coverage": 0.9702054794520548,
+        "min": 0.16,
+        "max": 28.34
+      }
+    },
+    "2015": {
+      "n_hours": 8760,
+      "dst": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -234.0,
+        "max": 45.0
+      },
+      "bz": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -26.2,
+        "max": 20.1
+      },
+      "speed": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": 259.0,
+        "max": 800.0
+      },
+      "density": {
+        "valid_hours": 8730,
+        "coverage": 0.9965753424657534,
+        "min": 0.2,
+        "max": 137.2
+      },
+      "pressure": {
+        "valid_hours": 8726,
+        "coverage": 0.9961187214611872,
+        "min": 0.18,
+        "max": 40.93
+      }
+    },
+    "2016": {
+      "n_hours": 8784,
+      "dst": {
+        "valid_hours": 8784,
+        "coverage": 1.0,
+        "min": -116.0,
+        "max": 47.0
+      },
+      "bz": {
+        "valid_hours": 8783,
+        "coverage": 0.9998861566484517,
+        "min": -20.8,
+        "max": 18.5
+      },
+      "speed": {
+        "valid_hours": 8784,
+        "coverage": 1.0,
+        "min": 261.0,
+        "max": 745.0
+      },
+      "density": {
+        "valid_hours": 8761,
+        "coverage": 0.9973816029143898,
+        "min": 0.6,
+        "max": 61.6
+      },
+      "pressure": {
+        "valid_hours": 8761,
+        "coverage": 0.9973816029143898,
+        "min": 0.27,
+        "max": 17.54
+      }
+    },
+    "2017": {
+      "n_hours": 8760,
+      "dst": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -148.0,
+        "max": 60.0
+      },
+      "bz": {
+        "valid_hours": 8728,
+        "coverage": 0.9963470319634703,
+        "min": -24.2,
+        "max": 17.8
+      },
+      "speed": {
+        "valid_hours": 8754,
+        "coverage": 0.9993150684931507,
+        "min": 264.0,
+        "max": 817.0
+      },
+      "density": {
+        "valid_hours": 8750,
+        "coverage": 0.9988584474885844,
+        "min": 0.2,
+        "max": 78.8
+      },
+      "pressure": {
+        "valid_hours": 8750,
+        "coverage": 0.9988584474885844,
+        "min": 0.1,
+        "max": 24.37
+      }
+    },
+    "2018": {
+      "n_hours": 8760,
+      "dst": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -176.0,
+        "max": 35.0
+      },
+      "bz": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -16.8,
+        "max": 12.0
+      },
+      "speed": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": 272.0,
+        "max": 707.0
+      },
+      "density": {
+        "valid_hours": 8758,
+        "coverage": 0.9997716894977169,
+        "min": 0.8,
+        "max": 61.6
+      },
+      "pressure": {
+        "valid_hours": 8754,
+        "coverage": 0.9993150684931507,
+        "min": 0.25,
+        "max": 12.66
+      }
+    },
+    "2019": {
+      "n_hours": 8760,
+      "dst": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -68.0,
+        "max": 39.0
+      },
+      "bz": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -15.2,
+        "max": 14.0
+      },
+      "speed": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": 259.0,
+        "max": 752.0
+      },
+      "density": {
+        "valid_hours": 8705,
+        "coverage": 0.9937214611872146,
+        "min": 0.7,
+        "max": 58.1
+      },
+      "pressure": {
+        "valid_hours": 8705,
+        "coverage": 0.9937214611872146,
+        "min": 0.24,
+        "max": 14.52
+      }
+    },
+    "2020": {
+      "n_hours": 8784,
+      "dst": {
+        "valid_hours": 8784,
+        "coverage": 1.0,
+        "min": -68.0,
+        "max": 26.0
+      },
+      "bz": {
+        "valid_hours": 8784,
+        "coverage": 1.0,
+        "min": -14.4,
+        "max": 12.5
+      },
+      "speed": {
+        "valid_hours": 8783,
+        "coverage": 0.9998861566484517,
+        "min": 259.0,
+        "max": 701.0
+      },
+      "density": {
+        "valid_hours": 8779,
+        "coverage": 0.9994307832422586,
+        "min": 0.7,
+        "max": 48.3
+      },
+      "pressure": {
+        "valid_hours": 8779,
+        "coverage": 0.9994307832422586,
+        "min": 0.16,
+        "max": 13.9
+      }
+    },
+    "2021": {
+      "n_hours": 8760,
+      "dst": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -105.0,
+        "max": 42.0
+      },
+      "bz": {
+        "valid_hours": 8543,
+        "coverage": 0.9752283105022831,
+        "min": -18.3,
+        "max": 15.9
+      },
+      "speed": {
+        "valid_hours": 8548,
+        "coverage": 0.9757990867579909,
+        "min": 270.0,
+        "max": 762.0
+      },
+      "density": {
+        "valid_hours": 8525,
+        "coverage": 0.9731735159817352,
+        "min": 0.6,
+        "max": 60.4
+      },
+      "pressure": {
+        "valid_hours": 8525,
+        "coverage": 0.9731735159817352,
+        "min": 0.16,
+        "max": 14.11
+      }
+    },
+    "2022": {
+      "n_hours": 8760,
+      "dst": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -92.0,
+        "max": 42.0
+      },
+      "bz": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -20.0,
+        "max": 23.7
+      },
+      "speed": {
+        "valid_hours": 8723,
+        "coverage": 0.9957762557077625,
+        "min": 261.0,
+        "max": 829.0
+      },
+      "density": {
+        "valid_hours": 8723,
+        "coverage": 0.9957762557077625,
+        "min": 0.1,
+        "max": 84.4
+      },
+      "pressure": {
+        "valid_hours": 8723,
+        "coverage": 0.9957762557077625,
+        "min": 0.05,
+        "max": 19.53
+      }
+    },
+    "2023": {
+      "n_hours": 8760,
+      "dst": {
+        "valid_hours": 8760,
+        "coverage": 1.0,
+        "min": -213.0,
+        "max": 40.0
+      },
+      "bz": {
+        "valid_hours": 8712,
+        "coverage": 0.9945205479452055,
+        "min": -32.4,
+        "max": 31.3
+      },
+      "speed": {
+        "valid_hours": 8569,
+        "coverage": 0.9781963470319635,
+        "min": 274.0,
+        "max": 846.0
+      },
+      "density": {
+        "valid_hours": 8569,
+        "coverage": 0.9781963470319635,
+        "min": 0.1,
+        "max": 60.7
+      },
+      "pressure": {
+        "valid_hours": 8569,
+        "coverage": 0.9781963470319635,
+        "min": 0.04,
+        "max": 25.48
+      }
+    },
+    "2024": {
+      "n_hours": 8784,
+      "dst": {
+        "valid_hours": 8784,
+        "coverage": 1.0,
+        "min": -406.0,
+        "max": 71.0
+      },
+      "bz": {
+        "valid_hours": 8752,
+        "coverage": 0.9963570127504554,
+        "min": -42.2,
+        "max": 24.9
+      },
+      "speed": {
+        "valid_hours": 8581,
+        "coverage": 0.9768897996357013,
+        "min": 256.0,
+        "max": 1006.0
+      },
+      "density": {
+        "valid_hours": 8581,
+        "coverage": 0.9768897996357013,
+        "min": 0.4,
+        "max": 87.4
+      },
+      "pressure": {
+        "valid_hours": 8581,
+        "coverage": 0.9768897996357013,
+        "min": 0.26,
+        "max": 55.89
+      }
+    }
+  }
+}

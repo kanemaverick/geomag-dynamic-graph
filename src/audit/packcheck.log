@@ -1,0 +1,12 @@
+打包阶段文本模式与清单检查，执行 python audit/packcheck.py 可重新扫描。
+补丁在内存严格重放并回到冻结版本，未用 Git 仓库。
+iter1_keep_69bbc9e_rmse_loss.patch
+iter2_keep_f06978b_reg_lr.patch
+iter3_discard_a062590_sigmoid_gate.patch
+iter3_revert_2444010.patch
+iter4_discard_78ef7b3_tcn.patch
+iter4_revert_83b9575.patch
+iter5_discard_d2c1587_selfloop025.patch
+iter5_revert_325f95a.patch
+iter6_discard_0e57781_hdim32.patch
+iter6_revert_c65e871.patch

@@ -1,0 +1,18 @@
+commit d2c158728a551cd6f22fe7bbb8f79e9a5981a53c
+Date:   Wed Dec 23 01:16:00 2026 +0800
+
+    experiment: reduce graph self-loop weight (1.0 -> 0.25) to amplify cross-station r>=0.7 messages
+
+diff --git a/src/config.py b/src/config.py
+index 421de92..83024d5 100644
+--- a/src/config.py
++++ b/src/config.py
+@@ -24,7 +24,7 @@ class ExperimentConfig:
+     graph_corr_power: float = 1.0      # Exponent on positive correlation weight
+     graph_topk: int = 0                # 0 = dense non-negative; >0 keeps top-k positive neighbors per node
+     graph_norm: str = "sym"            # "sym" (D^-1/2 (A + lam I) D^-1/2) or "row" (D^-1 (A + lam I))
+-    graph_self_loop: float = 1.0       # Self-loop weight added before normalization
++    graph_self_loop: float = 0.25      # Self-loop weight added before normalization
+     geo_length_scale_km: float = 3500.0  # Distance decay scale for static geographic graph
+ 
+     # Model architecture (shared across matched GNN variants)

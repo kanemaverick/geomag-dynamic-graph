@@ -1,0 +1,26 @@
+{
+  "physics_sha256": {
+    "forecast_features.csv.gz": "1771b8254f71307210c0aed82e9ba3273c2183cbdb511c2aeee476468d541a4c",
+    "controls_dst50_nonoverlap.csv": "becfd135fead30a06468764e4adb87674be8edf8debbc5f19fed37ef5e5f4282",
+    "controls_at_risk_dst50_nonoverlap.csv": "74ef11b4b05d13c4f51d74397cad7f5a012d5f24e21231ce61d03405e57ca4cf"
+  },
+  "val_test_dst_le_f8_sha256": "19850e583ef707865ac9adabb40911baa503d3878424ec03890a269f8b87c1d7",
+  "train_mask_u1_sha256": "963765695feba7882ee6aafcd3847c4a09ce17a4688ebbe02fa29f993aaaa3eb",
+  "csv_sha256": {
+    "risk_audit.csv": "5bfad57b8559e283bb37b3f1705e2185600d7afde093e9ca6718761f34f3a4d1",
+    "alert_summary.csv": "65f76c9650c3ca3cfad5585cf952d2ef29c80cfc68994f7f383f35e8f44797b1",
+    "alerts.csv": "a1a2f00424212069606e588275bb3f6fca63c1c71167047bee0295937a653509",
+    "events.csv": "164919e8ef44e6f24110ffcfad5fbecc8f9799d31ed6428ff68aeb4c7b331b33",
+    "peak_timing.csv": "4848e88a78320af65d5dc1edb47714bfbe7cdab85383098aeccd3840170a620c",
+    "pair_peaks.csv": "790bb4963c1730ea68c7d77800e13fed6e100e65475e3265cfc8f1fc9846705b",
+    "paired_ci.csv": "041bece3c7c144ef94bf65fdf25514d05484808befb4d536ee7e0c96fad960f9",
+    "train_eligible_runs.csv": "a805f3466548fd153f3dd8a1fd4d95b996656559f7ff32a514893c1b16230b9a",
+    "thresholds.csv": "ab21f95b2ccb4ae055fe8a638fc193e7f4f1e0406132802477a635726a05611b"
+  },
+  "npz_array_sha256": {
+    "time_hours_since_1970_le_i8": "a11269c4b2043ea1477c705848e7e63983d9700439960b003f68c3fe2fad1a56",
+    "dst_le_f8": "2787bc27e74633d4eed94063f8d4ccb8dbd2d6cdfac927dc356a733acd7e0e56"
+  },
+  "numpy": "2.0.2",
+  "python": "3.9.6"
+}

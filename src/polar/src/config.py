@@ -1,0 +1,56 @@
+"""Centralized experiment configuration for frozen BAS replay."""
+
+from __future__ import annotations
+
+from dataclasses import asdict, dataclass
+from typing import Tuple
+
+
+@dataclass
+class ExperimentConfig:
+    # Data & windowing
+    history_hours: int = 12
+    horizons: Tuple[int, int, int] = (1, 2, 3)
+    baseline_window: int = 48          # Causal rolling median window (hours, 2 diurnal cycles) for local centering
+    baseline_min_periods: int = 6      # Minimum finite hours for causal rolling median
+    val_start: str = "2005-01-01T00"
+    test_start: str = "2006-01-01T00"
+
+    graph_signal: str = 'dN_1h'      # 12 consecutive changes of QD north, 13 endpoints
+    graph_min_overlap: int = 10        # Minimum mutually finite hours in 12-step window
+    graph_corr_threshold: float = 0.7  # Keep edges with r >= threshold
+    graph_threshold_mode: str = "hard" # "hard": r if r>=thr else 0 (positive weight); "soft": max(0, r-thr)
+    graph_corr_power: float = 1.0      # Exponent on positive correlation weight
+    graph_topk: int = 0                # 0 = dense non-negative; >0 keeps top-k positive neighbors per node
+    graph_norm: str = "sym"            # "sym" (D^-1/2 (A + lam I) D^-1/2) or "row" (D^-1 (A + lam I))
+    graph_self_loop: float = 1.0       # Self-loop weight added before normalization
+    qd_length_scale_km: float = 3500.0  # Distance decay scale for static QD proxy graph
+
+    # Model architecture (shared across matched GNN variants)
+    hidden_dim: int = 48
+    global_dim: int = 32
+    num_gnn_layers: int = 2
+    gnn_use_interaction: bool = True   # Include (h - m) and (h * m) before nonlinearity
+    gnn_pooling: str = "att_max_std"   # "att_max_std" or "att_max_mean"
+    temporal_encoder: str = "gru"      # "gru" or "tcn"
+    dropout: float = 0.25
+    use_ar_skip: bool = True           # Explicit linear AR skip over past 12h Index + Index(t) persistence
+
+    # Training hyperparameters
+    epochs: int = 30
+    batch_size: int = 256
+    lr: float = 8.0e-4
+    weight_decay: float = 1e-3
+    grad_clip: float = 2.0
+    early_stop_patience: int = 9
+    loss_type: str = "rmse"            # "mse", "rmse", or "huber"
+    huber_delta: float = 15.0
+    lr_scheduler: str = "cosine"       # "cosine" or "plateau"
+    num_threads: int = 2
+
+    # Seeds
+    val_seed: int = 42
+    test_seeds: Tuple[int, ...] = (42, 123, 456)
+
+    def to_dict(self) -> dict:
+        return asdict(self)

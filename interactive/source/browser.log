@@ -1,0 +1,16 @@
+Chromium 158.0.8127.18
+Viewport {"width":1440,"scrollW":1440,"pageH":956,"plot":[[1368,187],[433,208]],"bad":[]}
+Viewport {"width":1366,"scrollW":1366,"pageH":783,"plot":[[1244,144],[448,175]],"bad":[]}
+Viewport {"width":1280,"scrollW":1280,"pageH":751,"plot":[[1178,132],[422,154]],"bad":[]}
+Viewport {"width":1024,"scrollW":1024,"pageH":729,"plot":[[984,144],[357,116]],"bad":[]}
+Viewport {"width":960,"scrollW":960,"pageH":1418,"plot":[[920,156],[920,184]],"bad":[]}
+Viewport {"width":768,"scrollW":768,"pageH":1374,"plot":[[728,208],[728,184]],"bad":[]}
+Viewport {"width":700,"scrollW":700,"pageH":1429,"plot":[[668,188],[668,168]],"bad":[]}
+Viewport {"width":360,"scrollW":360,"pageH":1263,"plot":[[336,188],[336,168]],"bad":[]}
+Viewport {"width":320,"scrollW":320,"pageH":1277,"plot":[[296,188],[296,168]],"bad":[]}
+Viewport {"width":390,"scrollW":390,"pageH":1274,"plot":[[358,188],[358,168]],"bad":[]}
+Viewport {"width":1440,"scrollW":1440,"pageH":956,"plot":[[1368,187],[433,208]],"bad":[]}
+PASS dialogs, keyboard, step/play/pause, station selection, time presets, both plots
+PASS {"links":15706,"crossings":2366,"tests":162,"hours":144}
+External requests [] console/page errors []
+PASS all tested viewports and offline checks

@@ -1,0 +1,7 @@
+# BAS replay, Python 3.10.19, CUDA 12.1 wheel. Direct scientific dependencies only.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.2.1+cu121
+numpy==1.26.3
+scipy==1.14.1
+pandas==2.2.3
+matplotlib==3.9.2

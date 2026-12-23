@@ -1,0 +1,41 @@
+diff --git a/src/dataset.py b/src/dataset.py
+index e5b085a..3a4beb5 100644
+--- a/src/dataset.py
++++ b/src/dataset.py
+@@ -446,8 +446,12 @@ def compute_dynamic_corr_adj_batch(
+     corr = torch.where(ok_denom, cov / torch.clamp(denom, min=1e-6), torch.zeros_like(cov))
+     corr = torch.clamp(corr, -1.0, 1.0).to(torch.float32)
+ 
+-    # Non-negative weights
+-    if threshold_mode == "hard":
++    # Mechanism sensitivity only. Signed and absolute graphs have the same retained pairs.
++    if threshold_mode in ("absolute", "signed"):
++        assert corr_power == 1.0 and topk == 0
++        kept = torch.where(corr.abs() >= corr_threshold, corr, torch.zeros_like(corr))
++        w = kept.abs() if threshold_mode == "absolute" else kept
++    elif threshold_mode == "hard":
+         w = torch.where(corr >= corr_threshold, torch.clamp(corr, min=0.0), torch.zeros_like(corr))
+     elif threshold_mode == "soft":
+         w = torch.clamp(corr - corr_threshold, min=0.0)
+@@ -527,7 +531,7 @@ def normalize_adj_batch(
+     eye = torch.eye(N, device=adj.device, dtype=adj.dtype).unsqueeze(0)
+     # Self-loop only on valid nodes so invalid nodes remain strictly 0
+     a = adj + (self_loop * eye * node_valid.unsqueeze(2))
+-    deg = a.sum(dim=-1)  # (B, N)
++    deg = a.abs().sum(dim=-1)  # Abs-degree, identical to sum on the original controls.
+     if norm == "sym":
+         deg_inv_sqrt = torch.where(deg > 1e-8, torch.pow(deg, -0.5), torch.zeros_like(deg))
+         a_norm = a * deg_inv_sqrt.unsqueeze(2) * deg_inv_sqrt.unsqueeze(1)
+diff --git a/src/train.py b/src/train.py
+index f2c0bb2..80a205d 100644
+--- a/src/train.py
++++ b/src/train.py
+@@ -384,6 +384,8 @@ def train_single_model(
+ 
+         val_pred_ep, val_y_ep = predict_neural(model, model_name, provider, "val", cfg, perm_seed=seed)
+         val_rmse_h, val_mean = compute_horizon_rmse(val_pred_ep, val_y_ep)
++        print("EPOCH",model_name,cfg.graph_threshold_mode,seed,epoch,optimizer.param_groups[0]["lr"],
++              *val_rmse_h.tolist(),val_mean,flush=True)
+ 
+         if cfg.lr_scheduler == "cosine":
+             scheduler.step()

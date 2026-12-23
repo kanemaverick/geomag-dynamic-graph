@@ -1,0 +1,27 @@
+{
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "block_hours": 168,
+  "blocks": 157,
+  "seed": 20261223,
+  "draws": 5000,
+  "draws_sha256": "fb21e9f6a561e302d46a360343e77f0530b99b484a95ebfd73a1f39e2c7f12ec",
+  "sha256": {
+    "../polar/outputs/ae_evidence.npz": "93248206fd0f4f3951d12eb32a1d5f6adfbb02d0db3fabba6292abf0d01f889d",
+    "../polar/outputs/dst_evidence.npz": "94217b5225563a935d0f63d24a793cc056ae31b369cfbee2eb904abb2ea2081f",
+    "../polar/tables/blocks.csv": "547650665b3870df6f586e9c80d5ab3ddac6780c17b3bf3575424c459f47e56d",
+    "../polar/tables/events.csv": "a1db922bdae8f3246d6511179b39e1695ae31b991b442612b4be674ebcc87a2b",
+    "../polar/tables/alerts.csv": "30e9b806241d12a9dfdb35763670979645cff7e412c69f66f1ffc8043ab1ade3",
+    "../polar/tables/alert_ledger.csv": "cea44038425fc83c69399ed11e3ef822fc3d46c010c8fc3493c05f6555e8e2c9",
+    "../polar/tables/metrics.csv": "ba0bac38c9adc9058614286e2dd2400bcbe75e587eb103de1308a25db8ed42c1",
+    "../polar/tables/mean3.csv": "080910a8ed791517d70a06dd25bd1e73e84d3e8e5245ac05a049cfa283b97844",
+    "../polar/tables/paired_ci.csv": "2e043cb6d0305c37bb407576c0930f573c189869620c5cffd0baf01cfdb8c554",
+    "rmse.csv": "01dfdc5dc2a177c96745700989e43becb6949c832a34401c678eee527325af9f",
+    "contrasts.csv": "fed3926932f6212f36ec70a0fb708f3559f1f9bc6f5cf37d523c31b23869d725",
+    "early_overlap.csv": "68fbf0b04795234701656eecce86cae4e84e11150122269444ac6436f684ad95",
+    "opportunities.csv": "55da076e400f6a699c4b03015aae98439b48f779e472ca348829de82fc8ec370",
+    "state.py": "45d105886a9fd5bbbafad307399e52c7f355181500ebd08acd2a0789f687b5ec",
+    "test_state.py": "92acb41b9c2978d54a238bae2f20ae269c0213e5549d045e39eb96a09e0dc4d2",
+    "README.md": "71723b9c959f1987a08b02fa168dce9e48b7221bb7998e4ef43ab2067929a3dc"
+  }
+}

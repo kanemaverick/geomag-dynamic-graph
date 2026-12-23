@@ -1,0 +1,4 @@
+PASS 1911 counted endpoints, 147 group records, 49 paired events, 10000 joint bootstrap draws
+PASS 5 reconstructed tables and original count file sha256, tolerance 2e-14
+Primary effect,metric,n_events,far,near,change,ci95_low,ci95_high
+event_minus_at_risk,D0_minus_E,49,-0.0035235805107751727,0.015219721004422588,0.01874330151519776,-0.0066487338263758276,0.04511660866479687

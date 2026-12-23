@@ -1,0 +1,21 @@
+{
+  "dst_gnn_dynamic_obs_123.npz": "bd6500ff8baa2fc00e0b3a32bbf4a8270f6092883f8635abba615c075de8ae5a",
+  "dst_gnn_dynamic_obs_42.npz": "29162db1f9132107dd680029e7d4a8c02547dafc2ea1f0dc8343b9b01ae0bdd9",
+  "dst_gnn_dynamic_obs_456.npz": "283e7fbcb5a0accfb13ac0a4ddcc491ea10508abfb2fb1eb123807a43e10712f",
+  "dst_gnn_dynamic_perm_123.npz": "49043143f1fcc69e4d00c3314163de377289ee2b0aa82e8f0eba149db3e5987f",
+  "dst_gnn_dynamic_perm_42.npz": "ec6ca488c375a21179c071f98ee458f73a6dd6f73cf183306b29923d9b6d499b",
+  "dst_gnn_dynamic_perm_456.npz": "c9d6c2f4172efe7547abe6ca602e49bfc0aa1fafbcc9211dfd60bc9fe2b2fddd",
+  "dst_gnn_identity_123.npz": "81450c5eb9664cdb6fc921ecc4f72ae6cb88e44252d47abcd8c4c5c387c2ce89",
+  "dst_gnn_identity_42.npz": "e5bb7f128e2c527a4d9da40c1426e1529dc4cd34214ac1728af69572cd2378d1",
+  "dst_gnn_identity_456.npz": "3bdbf6032abb0da8a05274df03af5d0934289f9e423a19ee99c239df49478e20",
+  "dst_gnn_static_qd_123.npz": "86d3c8bde6be277b1c40e689cd31005408d9bea17f42024b8f18d2a3a893b424",
+  "dst_gnn_static_qd_42.npz": "6a7acca0b8a4828861ec641eb214d73b6032adad180a8bd031fa60d624c5481c",
+  "dst_gnn_static_qd_456.npz": "8627cf36f88e0e0d5b24ea31ca6f98afc744232295dfc59e36a7c854f9a3cb64",
+  "dst_mlp_index_sw_123.npz": "430c6021de41757951aed39cdacc9aa2b00ac507f41622ccff51d2d8f12f0c74",
+  "dst_mlp_index_sw_42.npz": "e9f5e844de32892a559e701ec042109e2728949dd2b363f78b1dd97baf1486e0",
+  "dst_mlp_index_sw_456.npz": "5019078962d584cee9a5e389789cefd4b10afc2feceadfeb8e10e1704ef7b2b3",
+  "dst_nograph_station_gru_123.npz": "a73878fb8857aacc0a59e9e7e1f571095032981e3c77190aa297a579bad4c3ce",
+  "dst_nograph_station_gru_42.npz": "73e8bd6e2dfb052bb3217d55893d670642cd312dc9418027febad54ca1bf3dfb",
+  "dst_nograph_station_gru_456.npz": "3084a852be31ed335414643ef9f981483834a2adeb1dab21e710d708e67fdaac",
+  "dst_ridge_index_sw_0.npz": "10ccf1110799cee17969e63cc223859795c3628ca8672961f94dc667f6a521f0"
+}

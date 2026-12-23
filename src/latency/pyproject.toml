@@ -1,0 +1,17 @@
+[project]
+name = "geomag-latency"
+version = "0.1.0"
+description = "WDC latency replay"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy>=1.26,<3.0",
+    "scipy>=1.12",
+    "pandas>=2.2",
+    "matplotlib>=3.8",
+    "torch>=2.2,<2.7",
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+pythonpath = ["."]

@@ -1,0 +1,4 @@
+PASS polar_ae origins A/B/C 7448 18260 534 H23 n 353 ME delta nT -9.517931 95% [-10.78322011  -8.31821408]
+PASS polar_dst origins A/B/C 879 25279 84 H23 n 56 ME delta nT 0.036119 95% [-0.44737868  0.54147984]
+PASS wdc_dst origins A/B/C 2412 14921 149 H23 n 99 ME delta nT -0.733793 95% [-1.01994773 -0.44668526]
+PASS state, state2 manifests, 96 RMSE, 72 paired contrasts, 12 bias rows and polar overlaps

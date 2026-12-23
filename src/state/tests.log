@@ -1,0 +1,11 @@
+test_direct_event_and_error_arithmetic (__main__.Delivered) ... ok
+test_early_overlap_by_timestamp (__main__.Delivered) ... ok
+test_independent_ae_identity_draws (__main__.Delivered) ... ok
+test_calendar_not_compacted (__main__.Rules) ... ok
+test_empty_stratum_and_rmse_rule (__main__.Rules) ... ok
+test_future_label_only_filters_scoring (__main__.Rules) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.175s
+
+OK

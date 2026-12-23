@@ -1,0 +1,7 @@
+Python 3.9.6 NumPy 2.0.2 single thread, batch hours 128
+PASS archive and frozen inputs checked, exact physics/forecast density agreement
+PASS 15070 original old/new denominators, edge counts, densities and jumps
+PASS 143 triggers x 4 pair/edge masks independently centered, 128 alerts identical
+PASS integer identity 15070/15070, max floating absolute error 5.941427905220564e-17
+All alerts: {'group': 'alerts', 'n': 128, 'triggers': 128, 'alerts': 128, 'hits': 11, 'false_alarms': 117, 'changed_support': 9, 'frames_with_drops': 0, 'dropped_pairs': 0, 'I_gt_O': 112, 'I_gt_half': 112, 'O_gt_half': 15, 'abs_R_gt_half': 0, 'I_gt_half_fraction': 0.875}
+S2: {'release_utc': '2024-05-10T18:00:00Z', 'J': 0.336655592469546, 'I': 0.3388704318936877, 'O': -0.0022148394241417496, 'R': 0.0}

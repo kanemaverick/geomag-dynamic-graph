@@ -1,0 +1,18 @@
+window 13 of 105120
+window 32013 of 105120
+window 64013 of 105120
+window 96013 of 105120
+{'year': 2005, 'nc_sha256': '334a5ab113c27a3417155ae2702b60c07a87e5da6aaae89dea9864ba5d72aae1', 'polar_sha256': '630759f6022bf39c92106fdea237db66a608a2585194594e4459f5ee584c4af2', 'plan_sha256': 'bf9d9bf64f7c67cb06d1d49775a1b906c5d8aaafc1c8fc94e329967681f99f26', 'first_legal': '2005-01-01T01:55Z', 'last_legal': '2005-12-31T23:40Z', 'legal': 105094, 'eligible': 76121, 'missing_ref_on_score': 0, 'scalar': {'signals_checked': 24, 'pair_checks': 54672, 'finite': 23609, 'undefined': 31063, 'max_r_error': 6.661338147750939e-16}, 'perturb': {'checked': 22, 'valid': 19, 'missing': 3, 'max_change': 0.0}, 'threads': 1, 'elapsed_seconds': 87.63, 'python': '3.13.7', 'numpy': '2.3.3', 'netCDF4': '1.7.2'}
+
+exposure {'all_events': 725, 'legal_events': 725, 'covered_events': 549, 'opportunities': {0: 176, 3: 536, 1: 7, 2: 6}, 'unknown_removed': 0, 'unscored_legal': 28973, 'all_legal_positive_ticks': 2175, 'seed': 20261223, 'nboot': 5000}
+calendar bootstrap 1000
+calendar bootstrap 2000
+calendar bootstrap 3000
+calendar bootstrap 4000
+calendar bootstrap 5000
+primary {'metric': 'S_ap_minus_rate', 'estimate': np.float64(0.0008065647387588588), 'low': np.float64(-0.001140032037818292), 'high': np.float64(0.004121987891718031), 'n': 76121, 'positives': 1627, 'blocks': 53, 'valid_draws': 5000, 'primary': 1}
+alarms {'method': 'S', 'denominator': 'all', 'h1_n': np.int64(36545), 'q99': np.float64(0.25034592567859454), 'h2_n': np.int64(39576), 'triggers': np.int64(486), 'issues': 226, 'hits': 8, 'false_alarms': 218, 'events': 403, 'misses': 395, 'POD': 0.019851116625310174, 'FAR': 0.9646017699115044, 'CSI': 0.01288244766505636, 'daily_issues': 1.2282608695652173, 'median_lead_min': 7.0} {'method': 'activity', 'denominator': 'all', 'h1_n': np.int64(36545), 'q99': np.float64(109.84818922096841), 'h2_n': np.int64(39576), 'triggers': np.int64(244), 'issues': 103, 'hits': 0, 'false_alarms': 103, 'events': 403, 'misses': 403, 'POD': 0.0, 'FAR': 1.0, 'CSI': 0.0, 'daily_issues': 0.5597826086956522, 'median_lead_min': ''}
+
+SOPHIE {'scope': '2005-only', 'rows': 7028, 'phase2': 2579, 'flag0': 2139, 'after_phase1': 1443, 'since_any180': 725, 'boundary': 0, 'unknown': 0, 'no_quiet': 0, 'spacing': 16, 'matched': 709, 'matched_days': 322}
+{'region': 'night_minus_day', 'n': 429, 'days': 269, 'months': 12, 'did_pp': np.float64(-0.8113790228902336), 'day_low_pp': np.float64(-1.8591447226436537), 'day_high_pp': np.float64(0.22616308233204144), 'month_low_pp': np.float64(-1.7142603642904872), 'month_high_pp': np.float64(0.13521332587541723)}
+

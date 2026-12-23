@@ -1,0 +1,4 @@
+model,threshold,n_events,eligible,raw,alerts,hits,misses,false_alarms,h1,h2,h3,early,different_lead_vs_gpu
+gpu,-50,50,16476,84,46,33,17,13,23,8,2,10,0
+cpu,-50,50,16476,84,46,33,17,13,23,8,2,10,0
+drop,-50,50,16476,84,46,33,17,13,23,8,2,10,0

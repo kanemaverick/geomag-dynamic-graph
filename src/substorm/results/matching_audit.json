@@ -1,0 +1,63 @@
+{
+  "total_isolated_events_in_grid": 522,
+  "matched_events": 488,
+  "unmatched_events": 34,
+  "unique_controls": 488,
+  "without_replacement_verified": true,
+  "min_inter_control_separation_min": 180,
+  "median_day_gap": 3.0,
+  "max_day_gap": 29,
+  "quiet_rule": "No SOPHIE Phase==2 onset and no active Phase==2 interval within +/-90 min of control UTC",
+  "min_control_separation_rule_min": 180,
+  "equinox_mar_sep_matched": 90,
+  "sophie_source": {
+    "filename": "SOPHIEdataset.csv",
+    "md5": "82f9fcf273a8d0300492ee3ee7dee848",
+    "url": "https://ndownloader.figshare.com/files/45803754",
+    "doi": "https://doi.org/10.5522/04/25671921.v1",
+    "ept": 80,
+    "derived_from": "SuperMAG SML index (not raw stations)",
+    "full_catalog_monotonic": false,
+    "year_2022_non_monotonic_rows": 1,
+    "year_2022_non_monotonic_note": "Single duplicate pair at 2022/07/07-00:15:00 (Phase 1) & 00:36:00 (Phase 3) with SML_min='*******'; zero Phase==2 events affected.",
+    "star_missing_intervals_2022": [
+      {
+        "start_utc": "2022-07-06T23:51:00Z",
+        "end_utc": "2022-07-07T12:30:00Z"
+      }
+    ],
+    "boundary_excluded_utc": [
+      "2022-01-01T00:35:00Z"
+    ],
+    "unmatched_breakdown": {
+      "total_unmatched": 34,
+      "zero_strict_quiet_candidates": 7,
+      "exhausted_by_no_replacement_or_180m_sep": 27
+    },
+    "star_gap_intersection_matched": {
+      "events_hitting_star_pm90m": 0,
+      "controls_hitting_star_pm90m": 2,
+      "pairs_hitting_star_pm90m": 2,
+      "pairs_on_jul6_7": 4,
+      "affected_event_ids_star_pm90m": [
+        "SUB2022_0176",
+        "SUB2022_0187"
+      ]
+    }
+  },
+  "monthly_matched_counts": {
+    "1": 30,
+    "2": 24,
+    "3": 30,
+    "4": 17,
+    "5": 23,
+    "6": 21,
+    "7": 48,
+    "8": 61,
+    "9": 60,
+    "10": 63,
+    "11": 53,
+    "12": 58
+  },
+  "n_unique_event_dates_matched": 260
+}
