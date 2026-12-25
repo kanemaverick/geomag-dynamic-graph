@@ -1,0 +1,9 @@
+year,delay,rule,model,crossing,prev_h,lead_h
+2015,station1,cool3,full,2015-03-17T08,1,0
+2015,station1,cool3,short_only,2015-03-17T08,1,0
+2015,station1,merge24,full,2015-03-17T08,1,0
+2015,station1,merge24,short_only,2015-03-17T08,1,0
+2021,on_time,cool3,short_only,2021-04-17T05,0,1
+2021,chain1,cool3,short_only,2021-04-17T05,2,0
+2021,chain1,merge24,short_only,2021-04-17T05,2,0
+2021,station1,cool3,short_only,2021-04-17T05,0,1
