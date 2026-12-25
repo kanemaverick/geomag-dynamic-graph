@@ -17,7 +17,7 @@
 
 ## 模块索引
 
-以下索引包含原离线包的 26 个模块和后续新增的 `early_alert`、`station_gain`、`quiet_alert` 和 `jump_followup`。新增模块独立复算，未计入原离线包的文件清单与校验值。
+以下索引包含原离线包的 26 个模块和后续新增的 `early_alert`、`station_gain`、`quiet_alert`、`jump_followup` 和 `jump_evolution`。新增模块独立复算，未计入原离线包的文件清单与校验值。
 
 | 模块 | 内容 | 主要入口 |
 |---|---|---|
@@ -29,6 +29,7 @@
 | [`station_gain`](station_gain/README.md) | 台站能否提供额外预警信息，比较同族模型、驱动类型、急始和越线阶段 | [结果](station_gain/RESULTS.md)、[复核记录](../docs/module-reports/station_gain/README.md)、`test_gain.py` |
 | [`quiet_alert`](quiet_alert/README.md) | Bz 未持续南向且 Dst 未明显净降时的台站预警，约束虚警并逐年回放 | [结果](quiet_alert/RESULTS.md)、[复核记录](../docs/module-reports/quiet_alert/README.md)、`test_quiet.py` |
 | [`jump_followup`](jump_followup/README.md) | 多站正跳后 24 小时成暴与回落随访，逐年检查三小时预警和虚警 | [结果](jump_followup/RESULTS.md)、[复核记录](../docs/module-reports/jump_followup/README.md)、`test_jump.py` |
+| [`jump_evolution`](jump_evolution/README.md) | 正跳后四小时的南向驱动增强、纬度响应与回落速度，检验跨年虚警 | [结果](jump_evolution/RESULTS.md)、[复核记录](../docs/module-reports/jump_evolution/README.md)、`test_evolution.py` |
 | `risk` | 附录探索性检验：宏观网络量对 3 小时内 Dst ≤ −50 nT 首次越线概率的边际贡献 | `code/`、`REPORT.md`、`metrics_summary.csv` |
 | `blind` | 不读取历史 Dst 的独立回放对照 | `prep.py`、`fit.py`、`predict.py`、`score.py`、`verify.py` |
 | `latency` | 延迟 1 小时发布的独立回放对照 | 同 `blind` 结构，`verify.py` |
