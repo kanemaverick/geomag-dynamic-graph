@@ -94,3 +94,51 @@ def test_first_audit():
             g = table[(table.rule==rule)&(table.year<2025)]
             assert (diff[name]>0).sum()-(diff.K>0).sum()==(
                 g[g.model==name].early.sum()-g[g.model=='K'].early.sum())
+
+
+@pytest.mark.parametrize('num,through,count,delta,excess', [
+    (2, 71, 839, (7, 2, -1), {2024: 2}),
+    (3, 72, 851, (9, 2, -3), {2024: 2}),
+    (4, 74, 875, (8, 2, 8), {2022: 1, 2023: 1, 2024: 7}),
+])
+def test_wind_review(num, through, count, delta, excess):
+    import json
+    import pandas as pd
+    from audit_wind import TABLES, paired
+    from relay import rank, signal, verdict
+    d = TABLES / f'b{num:04d}'
+    frozen = json.loads((d / 'frozen.json').read_text())
+    lines = (TABLES / 'development.jsonl').read_text().splitlines()[:through]
+    records = [r for line in lines for r in json.loads(line)['rows']]
+    assert len(lines) == frozen['through'] == through
+    assert len(records) == len({canonical(r['params']) for r in records}) == count == frozen['unique']
+    assert sum(r['scores'] is None for r in records) == 3
+    best = max((r for r in records if r['scores']), key=lambda r: rank(r['scores']))
+    assert best == frozen['best'] and signal(best['scores'])
+    w = pd.read_csv(d / 'warnings.csv')
+    assert not verdict(w, frozen)
+    assert (w.false == w.g_false + w.other_false).all() and (w.n == w.hits + w.missed).all()
+    table = pd.read_csv(d / 'ablation.csv')
+    assert len(table) == 154 and not table.duplicated(['year', 'rule', 'model']).any()
+    pd.testing.assert_frame_equal(pd.DataFrame(paired(table)), pd.read_csv(d / 'paired.csv'))
+    history = table[(table.rule == 'cool3') & (table.year < 2025)]
+
+    def select(model):
+        return history[history.model == model].set_index('year')
+
+    c = select('proposal')
+    diff = c.select_dtypes('number') - select('previous').select_dtypes('number')
+    assert tuple(diff[['early', 'hits', 'false']].sum()) == delta
+    assert diff[diff.false > 0].false.to_dict() == excess
+    assert (c.false - select('K').false == c.new_false_k - c.gone_false_k).all()
+    assert (c.early - select('add').early).sum() == 1
+    assert (select('protect').false == select('K').false).all()
+    events = pd.read_csv(d / 'ablation_events.csv')
+    for rule in ('cool3', 'merge24'):
+        for year in range(2015, 2026):
+            changes = events[(events.rule == rule) & (events.year == year)]
+            g = table[(table.rule == rule) & (table.year == year)].set_index('model')
+            for label in ('protect', 'add', 'proposal'):
+                for cutoff, key in ((0, 'hits'), (1, 'early'), (2, 'two')):
+                    assert ((changes[label] >= cutoff).sum() - (changes.K >= cutoff).sum()
+                            == g.loc[label, key] - g.loc['K', key])
