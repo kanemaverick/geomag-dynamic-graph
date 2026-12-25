@@ -17,12 +17,15 @@
 
 ## 模块索引
 
+以下索引包含原离线包的 26 个模块和后续新增的 `early_alert`。新增模块独立复算，未计入原离线包的文件清单与校验值。
+
 | 模块 | 内容 | 主要入口 |
 |---|---|---|
 | `data` | WDC Edinburgh 68 站 + OMNI2 小时数据管线、选站、QC 与审计 | `scripts/build_hourly.py`、`scripts/select_stations.py`、`tests/test_data_interface.py` |
 | `physics` | 台站相关网络物理验证：事件配对、超叠加历元、有向滞后、站影响与图快照 | `code/scripts/run_physics.py`、`code/src/geomag_physics/`、`tests/` |
 | `model` | 主实验：图神经网络 Dst 1–3 小时预报（2012–2024，WDC 68 站） | `code/exp_gnn_dst/scripts/`、`code/exp_gnn_dst/src/`、`tests/test_pipeline.py` |
 | `extension` | 追加研究：2025 外推、缺站屏蔽（masked_2324）、带符号边与绝对值边 | `code/experiment.py`、`code/infer.py`、`code/score.py`、`code/test_plan.py` |
+| [`early_alert`](early_alert/README.md) | Dst 首次越线的提前预警，比较四个分类器、物理模型及原图模型，核对虚警与发报延迟 | [结果](early_alert/RESULTS.md)、[复核记录](../docs/module-reports/early_alert/README.md)、`test_early.py` |
 | `risk` | 附录探索性检验：宏观网络量对 3 小时内 Dst ≤ −50 nT 首次越线概率的边际贡献 | `code/`、`REPORT.md`、`metrics_summary.csv` |
 | `blind` | 不读取历史 Dst 的独立回放对照 | `prep.py`、`fit.py`、`predict.py`、`score.py`、`verify.py` |
 | `latency` | 延迟 1 小时发布的独立回放对照 | 同 `blind` 结构，`verify.py` |

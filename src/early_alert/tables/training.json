@@ -1,0 +1,15 @@
+{
+  "train_rows": 80430,
+  "positives_per_horizon": [
+    172,
+    172,
+    170
+  ],
+  "last_training_label": "2021-12-31T23",
+  "features": {
+    "sw_linear": 25,
+    "sw_boost": 51,
+    "station_linear": 55,
+    "station_trees": 114
+  }
+}
