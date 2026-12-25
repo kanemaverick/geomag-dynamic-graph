@@ -17,7 +17,7 @@
 
 ## 模块索引
 
-以下索引包含原离线包的 26 个模块和后续新增的 `early_alert`、`station_gain`、`quiet_alert`、`jump_followup`、`jump_evolution`、`jump_clock`、`jump_escalation`、`arrival_delay`、`async_alert`、`uncertain_alert` 和 `autonomous_alert`。新增模块独立复算，未计入原离线包的文件清单与校验值。
+以下索引包含原离线包的 26 个模块和后续新增的 `early_alert`、`station_gain`、`quiet_alert`、`jump_followup`、`jump_evolution`、`jump_clock`、`jump_escalation`、`arrival_delay`、`async_alert`、`uncertain_alert`、`autonomous_alert` 和 `hour_delay`。新增模块独立复算，未计入原离线包的文件清单与校验值。
 
 | 模块 | 内容 | 主要入口 |
 |---|---|---|
@@ -36,6 +36,7 @@
 | [`async_alert`](async_alert/README.md) | 多路异步输入、断更补估及延迟发报的逐年对照 | [结果](async_alert/RESULTS.md)、[复核记录](../docs/module-reports/async_alert/README.md)、`test_async.py` |
 | [`uncertain_alert`](uncertain_alert/README.md) | Dst 补估区间、过早发报与跨年虚警控制 | [结果](uncertain_alert/RESULTS.md)、[复核记录](../docs/module-reports/uncertain_alert/README.md)、`test_bands.py` |
 | [`autonomous_alert`](autonomous_alert/README.md) | 连续候选筛选、发报条件与后期年度复核 | [结果](autonomous_alert/RESULTS.md)、[复核记录](../docs/module-reports/autonomous_alert/README.md)、`test_search_batch.py` |
+| [`hour_delay`](hour_delay/README.md) | Dst 晚一小时的跨年预警与漏报分解 | [结果](hour_delay/RESULTS.md)、[复核记录](../docs/module-reports/hour_delay/README.md)、`test_one_hour.py` |
 | `risk` | 附录探索性检验：宏观网络量对 3 小时内 Dst ≤ −50 nT 首次越线概率的边际贡献 | `code/`、`REPORT.md`、`metrics_summary.csv` |
 | `blind` | 不读取历史 Dst 的独立回放对照 | `prep.py`、`fit.py`、`predict.py`、`score.py`、`verify.py` |
 | `latency` | 延迟 1 小时发布的独立回放对照 | 同 `blind` 结构，`verify.py` |
