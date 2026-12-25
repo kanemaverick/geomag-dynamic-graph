@@ -8,11 +8,13 @@
 
 ## 如何复算
 
-Python 3.12 和[已有依赖](../early_alert/requirements.txt)。在本目录运行，CACHE、SOURCE、WORK 分别指向[第四轮](../jump_followup/README.md)、[第九轮](../async_alert/README.md)、[第十轮](../uncertain_alert/README.md)离线缓存。需要可信的逐年模型、异步输入和补估模型。第二条核对开发成绩。公开封存结果后，可给第二条末尾追加一个新目录以复算各批冻结排名、年度报表及逐时标量判定。测试只需合成输入。
+Python 3.12 和[已有依赖](../early_alert/requirements.txt)。在本目录运行，CACHE、SOURCE、WORK 分别指向[第四轮](../jump_followup/README.md)、[第九轮](../async_alert/README.md)、[第十轮](../uncertain_alert/README.md)离线缓存。需要可信的逐年模型、异步输入和补估模型。第二条核对开发成绩。第三条在新目录 OUT 中检查封存排名、年度报表和逐时标量决策。第四条另存第一批事后对照和不确定性，不能用于选优。测试只需公开表和合成输入。
 
 ```sh
 python -B -m pytest -q test_relay.py
 python -B verify_relay.py "$CACHE" "$SOURCE" "$WORK" tables/development.jsonl
+python -B verify_relay.py "$CACHE" "$SOURCE" "$WORK" tables/development.jsonl "$OUT"
+python -B audit_first.py "$CACHE" "$SOURCE" "$WORK" "$OUT/extra"
 ```
 
 [开发记录](tables/development.jsonl)每行一代，family 为证据编号，rows 是跨代去重后的候选，gen 从 1 开始。scores 为 null 表示某年原始触发超过 104。其余指标同[前轮](../hour_delay/README.md)，稳定性扰动对象改为直接分和已越线风险。比较早期表现时应同时检查 bad 和 jbad，不能只看合计虚警。
