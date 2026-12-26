@@ -47,3 +47,22 @@ python -B -m conditional_alert.tests.test_isolation
 ## R02 开发边界登记
 
 [设计说明](../../../src/conditional_alert/R02.md)列出四条独立开发路线及同族对照。2026 年 12 月 26 日登记范围，部分 R01 开发结果此前已见。已对照七个评价年与各自的训练、验证截止日，核对首次越线与补报策略的不同输入要求。本次文档提交不含 R02 模型成绩，代码、实际参数与核验范围另行记录。
+
+## R02 四个计算包的合成核验
+
+在上述公开目录中执行以下命令。Python 3.12.10、NumPy 1.26.4、SciPy 1.14.1、scikit-learn 1.6.1，数值库单线程。
+
+```sh
+python -B -m unittest discover -s src/conditional_alert/r02 -t src
+python -B -m unittest discover -s src/conditional_alert/tests -t src
+python -B src/conditional_alert/check_history.py
+```
+
+|包|测试通过数|检查内容|
+|---|---:|---|
+|台站条件残差|6|季度前推、掩码、交互和参数求解|
+|直接预测时间窗|6|五类状态、支持度、同宽对照与概率守恒|
+|时效与可靠性|8|延迟窗口、缺测、共享参数和样本权重|
+|补报净收益|13|前推边界、局部等待分支、合并前动作和冷却损失|
+
+本批 33 项全过，无跳过。原有 67 项测试和历史表 234 个加总仍通过。将公开核心和开发实现按函数比对，忽略说明、诊断消息和记录输出后，四包分别有 10、13、9、8 个同名函数或类的主体一致。原先从本地清单读取的配置改为包内常量，核对了参数值。合成核验只覆盖实现行为，不能代替逐年独立复核。详见[各包输入及限制](../../../src/conditional_alert/r02/README.md)。

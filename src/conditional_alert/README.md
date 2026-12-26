@@ -59,3 +59,5 @@ python -B src/conditional_alert/check_history.py
 ## 并行开发路线
 
 [R02 研究设计](R02.md)分别检验台站条件残差、直接时间窗分类、时效鲁棒性与补报净收益。该轮使用已见开发年份，独立于 R01 原九组策略选型。路线登记不代表验证结果。
+
+四个模型的公开核心、依赖版本与新增合成测试见[运行说明](r02/README.md)。从根目录执行 `python -B -m unittest discover -s src/conditional_alert/r02 -t src`。
