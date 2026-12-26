@@ -78,3 +78,10 @@ view 的 on 表示台站准时。仅 timing 另列 late1 和 out3，分别指站
 - `n_events,n_eligible` 为全年事件数与合资格小时数。`raw,raw_bad` 为冷却前的原始触发和空触发数。`issued` 为实际发报数或链数。`early,two,hits,missed` 为至少提前一小时、提前两小时、命中和漏报场次。`false,g_false,other_false` 为虚警总数与正跳窗内、窗外虚警，按实际首发或链首分组。链内匹配用实际触发时刻。
 - [r04_pairs.csv](r04_pairs.csv) 有 14 个同路线配对 × 7 年 × 两种规则，共 196 行。增加 `ref` 标明对照。`gained,lost` 为按同一事件键匹配的新增与丢失提前场数。`d_early,d_hits,d_false` 为主臂减对照，正的虚警差表示虚警增加。
 - [检查程序](../check_r04.py)使用上述两表和 [hist_year.csv](hist_year.csv) 的开发年参照。程序检查分母、计数关系与配对可行性，输出去一年差和相对 A、J 的年度失败条件。汇总表不能重建具体事件身份、阈值或完整触发序列。
+
+## R05 年度与配对表
+
+- [r05_year.csv](r05_year.csv) 沿用 R04 字段。键为 `route,arm,view,rule,year`，`view=on` 表示按预设时钟可见。计有 19 个臂位、7 年、两套动作规则，共 266 行。四处 `joint` 均为 [R04 同一参照](r04_year.csv)，去重后 16 种方法、224 行。`cool3` 为三小时冷却，`merge24_same_raw` 对相同原始触发另作 24 小时合并。
+- `n_events,n_eligible` 为事件数和合资格小时数。`raw,raw_bad,issued` 为原始触发、空触发和实发或链数。`early,two,hits,missed` 分别为提前、提前两小时、命中和漏报场次。`false,g_false,other_false` 为虚警及其中正跳窗内、窗外次数，按实发或链首分组。链内匹配按实际触发时刻计提前。
+- [r05_pairs.csv](r05_pairs.csv) 增加 `ref`。15 组同路线配对 × 7 年 × 两种规则，共 210 行。`gained,lost` 逐场配对新增与丢失的提前，`d_early,d_hits,d_false` 分别为主臂减对照的提前、命中和虚警差。虚警差为正表示变差。
+- [核查程序](../check_r05.py)还读取 [hist_year.csv](hist_year.csv) 中的开发年和上轮联合参照。程序核分母、计数、参照一致性、配对可行性、去掉一年后的净差以及相对 A、J 逐年失败条件。汇总表无法重建具体事件身份、阈值或完整触发序列。
