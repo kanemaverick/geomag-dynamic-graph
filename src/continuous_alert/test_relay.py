@@ -179,3 +179,28 @@ def test_source_wind_clock():
     np.testing.assert_array_equal(evidence[6], [1., 1.5, 0.])
     np.testing.assert_array_equal(evidence[7], [1.5, 0., 2.5])
     np.testing.assert_array_equal(evidence[1], [10., -12.5, 17.5])
+
+
+def test_repeat_freeze():
+    import json
+    from audit_wind import TABLES
+    from relay import rank
+    g = [json.loads(line) for line in (TABLES / 'development.jsonl').read_text().splitlines()[:118]]
+    prior, repeated = (json.loads((TABLES / name / 'frozen.json').read_text())
+                       for name in ('b0004', 'b0005'))
+    assert prior['through'] + 1 == repeated['first'] == 75
+    assert repeated['through'] == len(g) == 118 and not repeated['new']
+    assert repeated['best'] == prior['best']
+    records = [r for gen in g for r in gen['rows']]
+    assert len(records) == len({tuple(r['params']) for r in records}) == repeated['unique'] == 1394
+    assert all(r['params'][5] < 6 for r in records)
+    key = lambda r: rank(r['scores'])
+    assert max((r for r in records if r['scores']), key=key) == prior['best']
+    block = [r for r in records if r['gen'] >= 75]
+    valid = [r for r in block if r['scores']]
+    eligible = [r for r in valid if not r['scores']['bad'] and not r['scores']['jbad']]
+    assert (len(block), len(valid), len(eligible)) == (519, 516, 318)
+    assert sum(key(r) == key(prior['best']) for r in valid) == 2
+    for family, count in enumerate([38, 46, 108, 69, 42, 15]):
+        assert sum(r['params'][0] == family for r in eligible) == count
+    assert not (TABLES / 'b0005' / 'warnings.csv').exists()
