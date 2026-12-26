@@ -21,9 +21,9 @@ def test_decision():
     raw = [rng.random(120)>.6 for _ in range(4)]
     raw += [rng.random(120),rng.random(120),rng.normal(-50,5,120),rng.random(120),
             rng.random(120)>.1,rng.random(120),rng.random(120)>.7,rng.random(120)>.6]
-    data = (*raw,[rng.random(120)*1000 for _ in range(6)])
+    data = (*raw,[rng.uniform(-1,hi,120) for hi in (1000,60,30,30,1000,1000,2,2)])
     for i in range(6):
-        for j in range(6):
+        for j in range(11):
             for h in range(5):
                 row = [i,j%4,60,30,h,j,450,50,20,100,60]
                 assert mask(data,row).tolist()==list(scalar(data,row))
@@ -142,3 +142,40 @@ def test_wind_review(num, through, count, delta, excess):
                 for cutoff, key in ((0, 'hits'), (1, 'early'), (2, 'two')):
                     assert ((changes[label] >= cutoff).sum() - (changes.K >= cutoff).sum()
                             == g.loc[label, key] - g.loc['K', key])
+
+
+def test_conditional_sources():
+    # Prior wind, low latitudes, cross latitude, strong acceleration, supported fallback.
+    off = np.zeros(8, dtype=bool)
+    on = ~off
+    a = off.copy()
+    a[-1] = True
+    ok = on.copy()
+    ok[-2] = False
+    zero = off.astype(float)
+    one = on.astype(float)
+    delta = np.array([0, 0, 0, 25, 0, 0, 30, 30])
+    low = np.array([0, 10, 0, 0, 20, 19, 20, 20])
+    cross = np.array([0, 0, 10, 0, 0, 20, 20, 20])
+    prior = np.array([1, 0, 0, 0, 0, 0, 1, 1])
+    now = np.array([0, 0, 0, 0, 1, .99, 2, 2])
+    evidence = (one, delta, low, cross, zero, zero, prior, now)
+    data = (a, off, off, off, one, zero, zero, one, ok, one, off, off, evidence)
+    for source, expected in enumerate(([0], [1, 4, 5], [2, 5], [0, 1, 2, 4, 5], [3, 4]), 6):
+        row = [0, 2, 101, 0, 0, source, 500, 20, 0, 0, 1]
+        assert canonical(row) == tuple(row)
+        assert np.flatnonzero(mask(data, row)).tolist() == expected
+        assert list(scalar(data, row)) == mask(data, row).tolist()
+    row[5] = 11
+    assert canonical(row) is None
+
+
+def test_source_wind_clock():
+    active = np.ones(3, dtype=bool)
+    wind = dict(bz=np.array([[-3., -2., 4.], [1., -3., -2.], [-5., 1., -3.]]),
+                speed=np.full((3, 3), 500.))
+    fold = SimpleNamespace(p={'direct25': active}, f={'wind': wind, 'x': np.zeros((3, 43))})
+    evidence = expand(fold, (active, active.astype(float), active), active)[-1]
+    np.testing.assert_array_equal(evidence[6], [1., 1.5, 0.])
+    np.testing.assert_array_equal(evidence[7], [1.5, 0., 2.5])
+    np.testing.assert_array_equal(evidence[1], [10., -12.5, 17.5])

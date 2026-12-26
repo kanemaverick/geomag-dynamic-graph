@@ -10,7 +10,8 @@ from reasons import audit
 def scalar(inputs,row):
     family,base,dr,dq,shield,source,minimum,ar,aq,offset,cut = row
     *streams,evidence = inputs
-    for a,j,p,b,q,r,m,h,ok,v,gate,k,u,ev in zip(*streams,evidence[0],evidence[family]):
+    for i, values in enumerate(zip(*streams,evidence[0],evidence[family])):
+        a,j,p,b,q,r,m,h,ok,v,gate,k,u,ev = values
         if not ok:
             yield False
             continue
@@ -24,7 +25,22 @@ def scalar(inputs,row):
             keep = True
         if shield==4 and a and gate and r<.2:
             keep = True
-        eligible = (True,not (a or j or p or b),a and not j,p or b,not j,gate)[source]
+        silent = not (a or j or p or b)
+        if source < 6:
+            eligible = (True,silent,a and not j,p or b,not j,gate)[source]
+        else:
+            change,low,cross,prior,now = (evidence[t][i] for t in (1,2,3,6,7))
+            if source==6:
+                eligible = prior>=1
+            elif source==7:
+                eligible = low>=10
+            elif source==8:
+                eligible = cross>=10
+            elif source==9:
+                eligible = prior>=1 or low>=10 or cross>=10
+            else:
+                eligible = change>=25 or (now>=1 and (cross>=20 or low>=20))
+            eligible = silent and eligible
         extra = (eligible and v>=minimum/1000 and r<ar/100 and q>=aq/100
                  and (offset==999 or m+h*offset/100>-50) and ev>=cut)
         yield bool(keep or extra)

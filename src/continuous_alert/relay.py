@@ -11,7 +11,7 @@ import one_hour
 from one_hour import DEV, FIELDS, save, evaluate, failure, rank, signal, verdict
 
 LIMITS = (range(1001),range(-100,301),range(101),range(101),range(-200,1001),range(-200,1001))
-DOMAIN = (range(6),range(4),range(102),range(101),range(5),range(6),
+DOMAIN = (range(6),range(4),range(102),range(101),range(5),range(11),
           range(1001),range(102),range(101),(*range(-100,101),999))
 TRIALS = ((6,-10),(6,10),(7,-5),(7,5))
 
@@ -37,7 +37,8 @@ def expand(fold,inputs,k):
     x = fold.f['x']
     e = wind['speed'][:,:3]*np.maximum(0,-wind['bz'][:,:3])/1000
     inc = np.where(ok & np.r_[False,ok[:-1]],np.diff(v,prepend=0)*1000,-np.inf)
-    evidence = (u*1000,(e[:,0]-e[:,1:].mean(axis=1))*10,x[:,41],x[:,31],inc,(v-u)*1000)
+    evidence = (u*1000,(e[:,0]-e[:,1:].mean(axis=1))*10,x[:,41],x[:,31],inc,(v-u)*1000,
+                e[:,1],e[:,0])
     return (*inputs,k,evidence)
 
 
@@ -59,7 +60,15 @@ def mask(inputs,row):
     keep = seed & (r<dr/100) & (q>=dq/100)
     keep |= (False,seed&(v>=.95)&(r<.35),a&(v>=.98)&(r<.10),
              a&(v>=.97)&(evidence[0]>=970)&(r<.20),a&gate&(r<.20))[shield]
-    add = (ok,~(a|j|p|b),a&~j,p|b,~j,gate)[source]
+    silent = ~(a|j|p|b)
+    if source < 6:
+        add = (ok,silent,a&~j,p|b,~j,gate)[source]
+    else:
+        _,delta,low,cross,_,_,prior,now = evidence
+        support = (prior>=1,low>=10,cross>=10,
+                   (prior>=1)|(low>=10)|(cross>=10),
+                   (delta>=25)|((now>=1)&((low>=20)|(cross>=20))))
+        add = silent & support[source-6]
     extra = add & (v>=minimum/1000) & (r<ar/100) & (q>=aq/100) & (evidence[family]>=cut)
     if offset!=999:
         extra &= m+offset*h/100 > -50
