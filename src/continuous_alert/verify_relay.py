@@ -10,9 +10,14 @@ from reasons import audit
 def scalar(inputs,row):
     family,base,dr,dq,shield,source,minimum,ar,aq,offset,cut = row
     *streams,evidence = inputs
+    mode = source
+    if mode >= 11:
+        source = {11: 1, 12: 7, 13: 10, 14: 1, 15: 7, 16: 10}[mode]
+    pending = None
     for i, values in enumerate(zip(*streams,evidence[0],evidence[family])):
         a,j,p,b,q,r,m,h,ok,v,gate,k,u,ev = values
         if not ok:
+            pending = None
             yield False
             continue
         seed = (a,j,k,j or k)[base]
@@ -43,6 +48,16 @@ def scalar(inputs,row):
             eligible = silent and eligible
         extra = (eligible and v>=minimum/1000 and r<ar/100 and q>=aq/100
                  and (offset==999 or m+h*offset/100>-50) and ev>=cut)
+        if mode >= 11:
+            due = (pending is not None and evidence[8][i] and silent and q >= pending
+                   and v >= minimum/1000 and r < ar/100
+                   and (offset == 999 or m+h*offset/100 > -50))
+            pending = None
+            if extra and not keep and not gate and q < .50:
+                if mode <= 13:
+                    pending = q
+                extra = False
+            extra = extra or due
         yield bool(keep or extra)
 
 

@@ -45,3 +45,5 @@ python -B audit_wind.py "$CACHE" "$SOURCE" "$WORK" "$OUT/wind"
 第五批首次出现重复冻结。[冻结记录](tables/b0005/frozen.json)中 new 为 false，复算时应核对当时的累计计数、排名和首次入选批次。年度、事件、虚警及开关复核见[第四批](tables/b0004/warnings.csv)。
 
 第六批同样重复冻结。运行 test_relay.py 中的 test_sixth_matched_sources 可从开发记录核对完整六来源配对、缺组、同源保留条件及排名。仅按当代实际记录配对，不从历史提案补齐。
+
+[等待一小时试验](DESIGN.md)允许第 157 代起用来源 11–16，依次为来源 1、7、10 的等一小时复查版本和只取消版本。按实际发报的整小时时钟核对相邻关系，超时不追发。此前的数字提案与规则语义保持不变。

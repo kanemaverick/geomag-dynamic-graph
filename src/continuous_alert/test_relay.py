@@ -21,9 +21,9 @@ def test_decision():
     raw = [rng.random(120)>.6 for _ in range(4)]
     raw += [rng.random(120),rng.random(120),rng.normal(-50,5,120),rng.random(120),
             rng.random(120)>.1,rng.random(120),rng.random(120)>.7,rng.random(120)>.6]
-    data = (*raw,[rng.uniform(-1,hi,120) for hi in (1000,60,30,30,1000,1000,2,2)])
+    data = (*raw,[rng.uniform(-1,hi,120) for hi in (1000,60,30,30,1000,1000,2,2)] + [rng.random(120)>.2])
     for i in range(6):
-        for j in range(11):
+        for j in range(17):
             for h in range(5):
                 row = [i,j%4,60,30,h,j,450,50,20,100,60]
                 assert mask(data,row).tolist()==list(scalar(data,row))
@@ -38,7 +38,7 @@ def test_evidence_timing():
     def series(n):
         wind = dict(bz=np.full((n,24),-2.),speed=np.full((n,24),500.))
         wind['bz'][0,0] = -4
-        f = SimpleNamespace(p={'direct25':v[:n]},f={'wind':wind,'x':np.ones((n,43))})
+        f = SimpleNamespace(p={'direct25':v[:n]},f={'wind':wind,'x':np.ones((n,43)), 'issue':np.arange(n), 'time':np.arange(n).astype('datetime64[h]')})
         return expand(f,(ok[:n],v[:n],ok[:n]),ok[:n])[-1]
     full = series(40)
     assert full[1][0]==10 and full[4][3]==-np.inf and full[4][4]==pytest.approx(200)
@@ -166,7 +166,7 @@ def test_conditional_sources():
         assert canonical(row) == tuple(row)
         assert np.flatnonzero(mask(data, row)).tolist() == expected
         assert list(scalar(data, row)) == mask(data, row).tolist()
-    row[5] = 11
+    row[5] = 17
     assert canonical(row) is None
 
 
@@ -174,8 +174,10 @@ def test_source_wind_clock():
     active = np.ones(3, dtype=bool)
     wind = dict(bz=np.array([[-3., -2., 4.], [1., -3., -2.], [-5., 1., -3.]]),
                 speed=np.full((3, 3), 500.))
-    fold = SimpleNamespace(p={'direct25': active}, f={'wind': wind, 'x': np.zeros((3, 43))})
+    fold = SimpleNamespace(p={'direct25': active}, f={'wind': wind, 'x': np.zeros((3, 43)),
+                           'issue': np.arange(3), 'time': np.array([0, 1, 3], dtype='datetime64[h]')})
     evidence = expand(fold, (active, active.astype(float), active), active)[-1]
+    np.testing.assert_array_equal(evidence[8], [False, True, False])
     np.testing.assert_array_equal(evidence[6], [1., 1.5, 0.])
     np.testing.assert_array_equal(evidence[7], [1.5, 0., 2.5])
     np.testing.assert_array_equal(evidence[1], [10., -12.5, 17.5])
@@ -247,3 +249,38 @@ def test_sixth_matched_sources():
             for metric in ('early', 'hits', 'false', 'raw_bad', 'bad', 'jbad'):
                 assert groups[x][i][metric] == groups[y][i][metric]
     assert paired == 41
+
+@pytest.mark.parametrize("source", [11, 12, 13])
+def test_one_tick_hold(source):
+    n = 20
+    zero = np.zeros(n)
+    one = np.ones(n)
+    off = zero.astype(bool)
+    ok, adjacent, gate, a, k = [off.copy() for _ in range(5)]
+    ok[:] = adjacent[:] = True
+    adjacent[[0, 3]] = False
+    ok[5] = False
+    gate[6] = a[9] = k[16] = True
+    q, risk, v, center = [x.copy() for x in (one*.3, zero, one, zero)]
+    q[7] = .5
+    q[11] = .2
+    risk[13] = .2
+    v[15] = .49
+    center[19] = -50
+    score = zero.copy()
+    score[::2] = 900
+    score[7] = 900
+    evidence = (score, one*30, one*10, zero, zero, zero, zero, zero, adjacent)
+    data = (a, off, off, off, q, risk, center, one, ok, v, gate, k, evidence)
+    row = [0, 2, 101, 0, 0, source, 500, 20, 0, 0, 800]
+    for code, expected in ((source, [1, 6, 7, 16]), (source+3, [6, 7, 16]),
+                           ({11: 1, 12: 7, 13: 10}[source],
+                            [0, 2, 4, 6, 7, 8, 10, 12, 14, 16, 18])):
+        row[5] = code
+        assert canonical(row) == tuple(row)
+        active = mask(data, row)
+        assert np.flatnonzero(active).tolist() == expected
+        assert list(scalar(data, row)) == active.tolist()
+        for stop in (1, 2, 7, 11, 19):
+            short = (*[s[:stop] for s in data[:-1]], tuple(x[:stop] for x in evidence))
+            np.testing.assert_array_equal(mask(short, row), active[:stop])
