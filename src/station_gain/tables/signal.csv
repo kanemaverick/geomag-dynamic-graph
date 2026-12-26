@@ -1,0 +1,3 @@
+model,rule,threshold,n,raw,early,two,hits,false
+lr_signal,cool3,0.9132669100756664,21,49,11,3,15,9
+lr_signal,merge24,0.9228514325894817,21,45,11,5,14,5

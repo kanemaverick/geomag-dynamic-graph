@@ -1,0 +1,53 @@
+{
+  "best": {
+    "gen": 8,
+    "params": [
+      2,
+      0,
+      60,
+      20,
+      100,
+      65,
+      20,
+      3
+    ],
+    "scores": [
+      {
+        "early": 0,
+        "hits": 0,
+        "false": -5,
+        "raw_bad": -19,
+        "g_false": -2,
+        "other_false": -3,
+        "bad": 0,
+        "gain": 0,
+        "lost": 0,
+        "more": 0,
+        "below": 0,
+        "over": 0,
+        "te": 0,
+        "th": 0,
+        "tf": -5
+      },
+      {
+        "early": 4,
+        "hits": 5,
+        "false": -17,
+        "raw_bad": -46,
+        "g_false": -2,
+        "other_false": -15,
+        "bad": 0,
+        "gain": 3,
+        "lost": 0,
+        "more": 0,
+        "below": 0,
+        "over": 0,
+        "te": 2,
+        "th": 6,
+        "tf": -5
+      }
+    ]
+  },
+  "stop": "generation_cap",
+  "unique": 96
+}

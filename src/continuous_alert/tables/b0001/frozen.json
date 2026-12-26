@@ -1,0 +1,1 @@
+{"best": {"gen": 16, "params": [2, 2, 101, 0, 2, 5, 840, 24, 0, 0, 40], "scores": {"early": 3, "hits": 3, "false": -10, "raw_bad": -32, "g_false": -3, "other_false": -7, "bad": 0, "gain": 2, "lost": 0, "more": 0, "below": 0, "over": 0, "jbad": 0, "je": 3, "jh": 3, "jf": -5, "leave": 1, "stable": 4}}, "unique": 540, "through": 46, "first": 1, "new": true}
