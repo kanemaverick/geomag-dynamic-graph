@@ -1,4 +1,6 @@
-# HIST 汇总表
+# 预警汇总表
+
+## HIST 历史对照
 
 [hist_year.csv](hist_year.csv) 的键为 year、rule、model，覆盖十个评价年。[hist_period.csv](hist_period.csv) 改用 period、rule、model。dev、seen、all 分别表示 2015–2021、已见的 2022–2024 和完整十年。两表来自同一套评价记录。
 
@@ -14,3 +16,29 @@ model 为既有对照 A 或保留系统 J。cool3 采用三小时冷却。merge2
 |false、g_false、other_false|未匹配实发数、按首发落在旧正跳门控窗内和窗外的虚警数|
 
 仅保留汇总所需的 13 个数值字段。未附原始序列、逐时触发、模型文件或事件明细。使用限制与来源见[数据和致谢](../../../DATA_AND_ACKNOWLEDGEMENTS.md)。
+
+## R01 开发年表
+
+以下三表只覆盖七个开发评价年。分母在同一年保持一致。每一行都是同一年度在给定模型或策略下的一次评价。不同模型、口径和扰动的行不能合计为更多事件。NA 表示不适用或不可用，不能改成 0。
+
+- [dev_arms.csv](dev_arms.csv) 共 588 行。键为 year、mask_id、view、control、seed、arm。main 和 subset 为主网与可用性子集，dst1 为 Dst 迟到一小时，station1 另加台站晚到一小时。发报时刻 t，Dst 最晚到 t−2，风到 t−1，台站在 dst1 到 t−1、station1 到 t−2。real 是真实输入，shift 为过去供体，noise 为伪值。N/N 和 S/N 分别在两段和仅未来段使用替代响应。两位编号见[检验方案](../DESIGN.md)。
+- [dev_pairs.csv](dev_pairs.csv) 共 616 行，在前述键后加入参照 ref。gained、lost 按同一年度事件键统计新增和失去的提前场次。d_ 列取 arm 减 ref。净增可以从年表复加，个别事件的归属需要另有逐场记录。
+- [dev_system.csv](dev_system.csv) 共 1,197 行。键为 year、rule、variant、m、r、perturb。五个策略为 main、去掉等待的 noV、取消收益条件的 noU、仅取消的 cancel_only 和仅增加的 add_only。base 为原配置，其余四组扰动仅列三小时冷却下的主策略。A、J 基准用历史年表同年同行规则，不重复收录。val_combo 列只报告组合策略在验证年的实际计数，独立模型的 104/10 预算不套用在组合上。24 小时合并口径下不适用的冷却归因保持 NA。
+
+|字段|含义|
+|---|---|
+|status、wait_status|本行计算和等待支持状态|
+|n_events、n_eligible|全年事件数、合资格时点数|
+|n_positive_hours、n_positive_events|提前目标为正的合资格时点数及其对应的不同事件数|
+|val_c、c、val_、val11_、val_combo_|验证年单臂门槛及验证年单臂、11 臂、组合发报计数。延时复用准时门槛，val_raw、val_issued、val_false 为该门槛在延迟验证输入上重放的实际计数|
+|ap、brier_E、brier_H、brier_R|提前目标的平均精度及提前、命中、已越线三个目标的概率均方误差|
+|crps_Z、coverage90|迟到 Dst 预测分布的连续排名概率得分与中心 90% 区间覆盖率|
+|issue_rate|实发数除以合资格时点数|
+|stale、soon、blocked|空触发落在越线后一小时、越线前三至五小时的次数，以及虽有原始提前触发却未实际提前的事件数|
+|j_blocked_hits、j_blocked_early|保留的 J 动作受冷却阻挡，对应的原命中与原提前事件数|
+|j_lost_hits、j_lost_early|上项中实际失去命中或提前的事件数|
+|gained_vs_j、lost_vs_j|与 J 相比新增与丢失的提前事件数，含筛除和冷却等影响|
+
+其余计数字段同 HIST。运行 [check_development.py](../check_development.py) 可核年度键、分母、计数恒等式、配对净差、验证预算、扰动和原定排序。脚本不重建逐时预测、完整配对身份或拟合数据。
+
+三张表中的验证计数均按三小时冷却统计。即使评价行采用 24 小时合并，val_combo_ 仍取该行策略在验证年的原始触发，再按三小时冷却计算实发与虚警。评价年的实发、命中和虚警按该行 rule 统计。

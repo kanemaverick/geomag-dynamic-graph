@@ -63,3 +63,7 @@ python -B src/conditional_alert/check_history.py
 四个模型的公开核心、依赖版本与新增合成测试见[运行说明](r02/README.md)。从根目录执行 `python -B -m unittest discover -s src/conditional_alert/r02 -t src`。
 
 [R03 配对检验](R03.md)在已见开发数据上逐项检验保留站值主效应、只重分配近窗概率和全网缺测时关闭站值附加项。对补报训练另列早年动作记录的必要性。
+
+## 复算 R01 开发年表
+
+在仓库根执行 `python -B src/conditional_alert/check_development.py`，可从[三张开发年表](tables/README.md#r01-开发年表)核对台站配对差、逐年约束、扰动与九组策略排序。脚本只用 Python 标准库。见[开发期的两项检验](RESULTS.md#r01-开发期的两项检验)。
