@@ -52,7 +52,7 @@
 
 |模块|研究问题|入口|
 |---|---|---|
-|[conditional_alert](conditional_alert/README.md)|Dst 迟到一小时，如何区分台站对迟到量补估和未来首次越线的贡献|[检验方案](conditional_alert/DESIGN.md) · [核验记录](../docs/module-reports/conditional_alert/README.md)|
+|[conditional_alert](conditional_alert/README.md)|Dst 迟到一小时，如何区分台站对迟到量补估和未来首次越线的贡献|[三轮结果](conditional_alert/RESULTS.md) · [检验方案](conditional_alert/DESIGN.md) · [核验记录](../docs/module-reports/conditional_alert/README.md)|
 
 ## 典型离线复核命令
 

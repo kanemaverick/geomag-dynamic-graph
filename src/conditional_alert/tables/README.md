@@ -59,3 +59,15 @@ view 的 on 表示台站准时。仅 timing 另列 late1 和 out3，分别指站
 [check_r02.py](../check_r02.py) 检查字段、完整性、历史基准、计数与分母，并计算相同年度的差及去一年敏感性。后者仅从总差扣除该年，不重新训练。年度总数不能恢复逐场身份、发报序列或当时可见的特征。
 
 24 小时合并时，一条链只计一次发报。首次触发时刻用于确定发报时间和虚警所属的历史门控窗，命中提前量按链内实际匹配事件的触发时刻计算。两种时刻可能不同。
+
+## R03 配对检验年表
+
+[r03_year.csv](r03_year.csv) 共 364 行。各结构检验同样使用 route、arm、view、rule、year 作键。n_events 表示全年事件数，计数字段同历史对照。两种口径分别为三小时冷却与同触发 24 小时合并。g_false、other_false 以虚警首发时刻按历史门控事后分组。只在 fallback 路线另列 late1 和 out3，定义见[R03 方案](../R03.md)。
+
+|route|主比较|其他对照|
+|---|---|---|
+|response|raw_main 减 innovation，替换主效应，保留残差交互|wind、coverage、raw、pseudo|
+|allocation|S_q 减 S，固定近窗总概率|M、N42_q、W|
+|fallback|guard 减 plain，关闭整个台站附加项|wind、coverage、noise|
+
+[check_r03.py](../check_r03.py) 从年表复核同样本、同触发计数、主比较、去一年总差与虚警增加年份。若两臂年度总数一致，仍需检查逐时掩码和同一事件的匹配才能说明原因。没有补报训练行。

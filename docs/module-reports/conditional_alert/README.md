@@ -101,3 +101,27 @@ python -B src/conditional_alert/check_history.py
 在仓库根执行 `python -B src/conditional_alert/check_r02.py`，复算 420 行的分母、计数、历史参照和同触发敏感性。三项新增测试覆盖逐年虚警与去一年总差、缺失和重复的条目、原始触发或历史基准改变。前述复核从分数或动作出发，公开程序只用年表。
 
 420 行共 5,040 个计数。4,340 项与独立年度记录直接相符。其余 700 项来自前三条路线的 350 行，按虚警首发时刻与开发期历史门控逐一重算窗内和窗外虚警。链首与链内实际命中时刻分开核对，计数一致。未逐项从原始观测重建所有上游特征与类别概率。
+
+## R03 年度对照的核验
+
+三条路线分别检验主效应、概率分配和全缺测保护。使用同一批已见开发数据。先按锁定分数核对验证门槛与两种事件口径，另复核五类质量、可见站数和全缺测时的回退。原始触发复算涉及 182 组模型与评价年度，三小时冷却和 24 小时合并各形成 182 行。未重新训练全部模型。
+
+从仓库根运行 `python -B src/conditional_alert/check_r03.py`，核实 364 行年表的配对、分母、年度差及敏感性。三项新增测试分别检验逐年配对、成对缺失与分组加总、缺行和无站基线漂移。年表无法反推出自然全缺测时刻或逐场动作。补报前提未满足，未填写绩效行。
+
+R03 年表的 4,368 项计数逐项核对，虚警分组只使用发报动作固定后的首发时刻与历史门控。保留压缩后的原站值作主效应时，相对全残差模型的三小时冷却虚警逐年差依次为 +1、−5、+1、+1、+2、−1、−10。虽然合计少 11 次，仅 2021 年就减少 10 次，仍有四年增加。
+
+### 当前公开版的完整检查
+
+在仓库根执行以下命令。R01 基础目录含三轮新增的九项年表测试。所有测试仅用人工输入。四个表格检查程序只读公开汇总。
+
+```sh
+python -B -m unittest discover -s src/conditional_alert/tests -t src
+python -B -m unittest discover -s src/conditional_alert/r02 -t src
+python -B -m unittest discover -s src/conditional_alert/r03 -t src
+python -B src/conditional_alert/check_history.py
+python -B src/conditional_alert/check_development.py
+python -B src/conditional_alert/check_r02.py
+python -B src/conditional_alert/check_r03.py
+```
+
+三个目录分别通过 76、33、16 项，共 125 项。历史表 234 个分期加总与三轮 2,401、420、364 行开发记录通过公开程序的检查。不同口径、模型和轮次共享事件，记录行数不代表独立样本量。

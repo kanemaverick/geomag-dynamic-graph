@@ -2,7 +2,16 @@
 
 研究问题是，已知太阳风和可见的历史 Dst 后，台站读数能否帮助区分两种情形。一种是 Dst 已经越线，观测还未送达。另一种是 Dst 仍在阈值以上，接下来一至两小时才会首次越线。两者需要的发报决策不同。
 
-本模块给出 R01 的计算核心、预先固定的对照和不依赖观测的合成测试。当前发布范围见[结果和限制](RESULTS.md)，详细规则见[方案](DESIGN.md)，复跑记录见[模块核验](../../docs/module-reports/conditional_alert/README.md)。
+**现有开发证据支持保留 J。** 在 2015–2021 已见年份，台站读数能使部分事件提前发报，但尚未证明在每年虚警均不增加的条件下有稳定增益。新候选未进入后期评测。旧系统的十年回放另列。
+
+|检验|结果与核查入口|
+|---|---|
+|历史参照|[A 与 J 的历史重放](RESULTS.md#历史参照重放hist) · [年度复算](check_history.py)|
+|R01 台站信息和组合策略|[两阶段消融、逐年限制与未入选原因](RESULTS.md#r01-开发期的两项检验) · [方案](DESIGN.md)|
+|R02 四条并行路线|[不同模型与各自参照的差](RESULTS.md#r02-四条并行路线的开发比较) · [四个计算包](r02/README.md)|
+|R03 固定结构复测|[主效应、时间分配和全缺测保护](RESULTS.md#r03-三项结构复测) · [三个计算包](r03/README.md)|
+
+详见[结果和限制](RESULTS.md)、[年表与字段](tables/README.md)和[核验记录](../../docs/module-reports/conditional_alert/README.md)。按年汇总可直接复算。完整重训需要另行取得数据。
 
 ## 复跑
 
@@ -71,3 +80,7 @@ python -B src/conditional_alert/check_history.py
 ## 复算 R02 配对差
 
 在仓库根执行 `python -B src/conditional_alert/check_r02.py`，可从[并行路线年表](tables/README.md#r02-并行路线年表)和历史对照表复算[开发比较](RESULTS.md#r02-四条并行路线的开发比较)。只用 Python 标准库。
+
+## 复算 R03 结构对比
+
+在仓库根执行 `python -B src/conditional_alert/check_r03.py`，可用标准库核对[年度表](tables/README.md#r03-配对检验年表)里的预设配对和年度差。缺测保护的情景、自然样本支持与外推限制见[结构复测结果](RESULTS.md#r03-三项结构复测)。
