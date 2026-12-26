@@ -41,3 +41,11 @@ print(out["R"].shape, out["E"].shape)
 ```
 
 真实历史回放另需按授权取得的逐时地磁台站观测、太阳风和 Dst，按折生成的站网与质控掩码，以及历史系统的冻结规则和逐年模型。数据来源与重建见[数据说明](../../data/README.md)和[致谢](../../DATA_AND_ACKNOWLEDGEMENTS.md)。公开版不分发原始观测、逐时预测、历史权重或私有目录适配器。仅用仓库中的合成数据无法复算历史发报成绩。
+
+## 旧系统的独立重放
+
+[历史对照结果](RESULTS.md#历史参照重放hist)和[汇总表说明](tables/README.md)列出 A、J 在 2015–2024 年的对照。用以下命令可从年度计数再算分期总数和成对区间。命令从仓库根目录执行，不调用观测或模型。
+
+```sh
+python -B src/conditional_alert/check_history.py
+```
