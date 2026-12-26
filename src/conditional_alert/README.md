@@ -2,4 +2,42 @@
 
 研究问题是，已知太阳风和可见的历史 Dst 后，台站读数能否帮助区分两种情形。一种是 Dst 已经越线，观测还未送达。另一种是 Dst 仍在阈值以上，接下来一至两小时才会首次越线。两者需要的发报决策不同。
 
-本页登记开发前固定的检验方案。请先阅读[方案与判据](DESIGN.md)和[核验记录](../../docs/module-reports/conditional_alert/README.md)。方法登记不包含历史效果结论。
+本模块给出 R01 的计算核心、预先固定的对照和不依赖观测的合成测试。当前发布范围见[结果和限制](RESULTS.md)，详细规则见[方案](DESIGN.md)，复跑记录见[模块核验](../../docs/module-reports/conditional_alert/README.md)。
+
+## 复跑
+
+推荐使用 Python 3.12、NumPy 1.26.4 和 SciPy 1.14.1。在仓库根目录执行以下命令。测试只在内存中生成数据，无需网络、GPU 或权重。
+
+```sh
+python -B -m unittest discover -s src/conditional_alert/tests -t src
+cd src
+python -B -m conditional_alert.tests.test_isolation
+```
+
+第二条程序用固定参数推导各时距的解析概率，并分别改变覆盖率和站值。输出的是程序检查结果，不能用于估计磁暴提前率。
+
+## 文件和输入
+
+|文件|用途|
+|---|---|
+|[features.py](features.py)、[station_audit.py](station_audit.py)|按可见时钟生成太阳风、可见 Dst 与台站特征，核对按年冻结的入网条件、缺测和差分|
+|[slot_contract.json](slot_contract.json)、[feature_names.json](feature_names.json)|统一 49 列的名称、位置和风险模型使用的 12 个语义列|
+|[inputs.py](inputs.py)、[fit.py](fit.py)|可见特征与监督标签分开传入，拟合 Student t 分布、条件风险和分类对照|
+|[predict.py](predict.py)、[audit.py](audit.py)|传播迟到观测的不确定性，校验概率质量、分布误差、验证预算和积分点数敏感性|
+|[policy.py](policy.py)、[development.py](development.py)、[ranking.py](ranking.py)|生成等待收益标签，按小时回放发报，按固定年度规则比较九组系统候选|
+|[tests](tests/)|合成输入、梯度与边界检查、对照组隔离、冷却和去一年比较|
+
+在 `src` 下可以用以下小例子检查模型接口。训练和演示输入都是人工构造的，打印值仅检验接口。
+
+```python
+from conditional_alert.tests.examples import synthetic
+from conditional_alert.fit import fit_components
+from conditional_alert.predict import predict
+
+training, visible, *_ = synthetic()
+components = fit_components(training, "S", references=False)
+out = predict(components, components, visible, points=32)
+print(out["R"].shape, out["E"].shape)
+```
+
+真实历史回放另需按授权取得的逐时地磁台站观测、太阳风和 Dst，按折生成的站网与质控掩码，以及历史系统的冻结规则和逐年模型。数据来源与重建见[数据说明](../../data/README.md)和[致谢](../../DATA_AND_ACKNOWLEDGEMENTS.md)。公开版不分发原始观测、逐时预测、历史权重或私有目录适配器。仅用仓库中的合成数据无法复算历史发报成绩。
