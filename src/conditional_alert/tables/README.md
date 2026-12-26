@@ -42,3 +42,20 @@ model 为既有对照 A 或保留系统 J。cool3 采用三小时冷却。merge2
 其余计数字段同 HIST。运行 [check_development.py](../check_development.py) 可核年度键、分母、计数恒等式、配对净差、验证预算、扰动和原定排序。脚本不重建逐时预测、完整配对身份或拟合数据。
 
 三张表中的验证计数均按三小时冷却统计。即使评价行采用 24 小时合并，val_combo_ 仍取该行策略在验证年的原始触发，再按三小时冷却计算实发与虚警。评价年的实发、命中和虚警按该行 rule 统计。
+
+## R02 并行路线年表
+
+[r02_year.csv](r02_year.csv) 有 420 行。键为 route、arm、view、rule、year。每个组合仅含 2015–2021 七个开发年。n_events 与历史表 n 同义，其他计数字段沿用上文。rule 只列 cool3 与 merge24_same_raw。下面的名称对应[各模型的输入与实现](../r02/README.md)。
+
+|route|主模型及对照|
+|---|---|
+|innovation|innovation 为条件残差及交互，innovation_no_interaction 去交互。另有 wind、coverage、raw 和 pseudo|
+|windows|S 为站值，M 为仅覆盖，W 为风和可见 Dst，N42 为等宽伪值|
+|timing|s_robust 为双时钟配对训练并按覆盖率衰减站值，s_now 只用准时输入训练，s_pair 为不加权的配对模型，m 为仅覆盖，n_pair 为伪值|
+|supplement|net 为学习补报净收益，fixed 为固定补报，mean_change 将变化项固定为训练均值，A、J 是历史基准|
+
+view 的 on 表示台站准时。仅 timing 另列 late1 和 out3，分别指站值额外晚一小时、逐个时点抹去全网最近三小时输入。g_false 和 other_false 按虚警首发时刻分组，前三条路线的两列分组由独立回放记录的虚警首发时刻与历史门控另行交叉计算。门控只作事后分组，不参与新分数拟合。
+
+[check_r02.py](../check_r02.py) 检查字段、完整性、历史基准、计数与分母，并计算相同年度的差及去一年敏感性。后者仅从总差扣除该年，不重新训练。年度总数不能恢复逐场身份、发报序列或当时可见的特征。
+
+24 小时合并时，一条链只计一次发报。首次触发时刻用于确定发报时间和虚警所属的历史门控窗，命中提前量按链内实际匹配事件的触发时刻计算。两种时刻可能不同。

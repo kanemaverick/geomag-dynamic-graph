@@ -67,3 +67,7 @@ python -B src/conditional_alert/check_history.py
 ## 复算 R01 开发年表
 
 在仓库根执行 `python -B src/conditional_alert/check_development.py`，可从[三张开发年表](tables/README.md#r01-开发年表)核对台站配对差、逐年约束、扰动与九组策略排序。脚本只用 Python 标准库。见[开发期的两项检验](RESULTS.md#r01-开发期的两项检验)。
+
+## 复算 R02 配对差
+
+在仓库根执行 `python -B src/conditional_alert/check_r02.py`，可从[并行路线年表](tables/README.md#r02-并行路线年表)和历史对照表复算[开发比较](RESULTS.md#r02-四条并行路线的开发比较)。只用 Python 标准库。
