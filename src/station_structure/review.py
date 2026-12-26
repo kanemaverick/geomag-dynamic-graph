@@ -93,8 +93,8 @@ def interactions(summary, draws):
     return pd.DataFrame(rows)
 
 
-def review(paths, out, phase=False, aux=False):
-    assert not (phase and aux)
+def review(paths, out, phase=False, aux=False, pulse=False):
+    assert sum((phase, aux, pulse)) <= 1
     views = ('base', 'mask', 'signal', 'residual', 'relocated') if phase else VIEWS
     families = ('binary', 'phase') if phase else ('linear', 'gate')
     primary_name = 'phase_residual' if phase else 'gate_space'
@@ -105,6 +105,11 @@ def review(paths, out, phase=False, aux=False):
         families = ('gate', 'aux')
         primary_name = 'aux_space'
         comparisons = ('J', 'gate_space', 'aux_base', 'aux_mask', 'aux_shuffle')
+    if pulse:
+        views = ('base', 'mask', 'space', 'shuffle', 'order')
+        families = ('gate', 'pulse')
+        primary_name = 'pulse_space'
+        comparisons = ('J', 'gate_space', 'pulse_base', 'pulse_mask', 'pulse_shuffle', 'pulse_order')
     tab = pd.concat([pd.read_csv(out / f'annual_{year}.csv', float_precision='round_trip')
                      for year in (2015, 2022)], ignore_index=True)
     records = tab.set_index(['year', 'rule', 'model'])
@@ -174,4 +179,5 @@ def review(paths, out, phase=False, aux=False):
 
 if __name__ == '__main__':
     cache, source, work, out = map(Path, sys.argv[1:5])
-    review((cache, source, work), out, phase='--phase' in sys.argv[5:], aux='--aux' in sys.argv[5:])
+    review((cache, source, work), out, phase='--phase' in sys.argv[5:], aux='--aux' in sys.argv[5:],
+           pulse='--pulse' in sys.argv[5:])

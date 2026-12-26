@@ -39,3 +39,16 @@ python -B -m pytest -q test_structure.py
 ```
 
 [机制表](tables/delayed/mechanisms.csv)按年和输入分别统计全部合资格小时及整小时提前机会中的有效回归目标数 n、绝对误差和与均值，单位 nT。持续性假定变化为零。hours 与 early_hours 是全体合资格小时和提前机会数。AP 在全年合资格小时上计算，同一输入同年两行重复给出该年的 AP，汇总时每年只计一次。[交互表](tables/delayed/interactions.csv)用空间表征的辅助学习增量减去相应对照的增量。正的虚警差代表更多虚警。
+
+## 第四批 · 回落和再次增强
+
+[预登记](PULSE_DESIGN.md) · [结果](PULSE_RESULTS.md) · [实现](pulse.py)
+
+沿用第一批环境及缓存，OUT4 为新的仓库外目录。先核对开发期验证门槛和复用组，再运行后期。
+
+```sh
+python -B pulse.py "$QC" "$SOURCE" "$OUT1" "$OUT4" 2015 2021
+python -B pulse.py "$QC" "$SOURCE" "$OUT1" "$OUT4" 2022 2024
+python -B review.py "$CACHE" "$SOURCE" "$WORK" "$OUT4" --pulse
+python -B -m pytest -q test_structure.py test_pulse.py
+```
