@@ -49,3 +49,9 @@ print(out["R"].shape, out["E"].shape)
 ```sh
 python -B src/conditional_alert/check_history.py
 ```
+
+## 如何检验发报时刻
+
+[metrics.py](metrics.py) 按小时回放单臂预测，提供平均精度 AP、Brier 分数、可靠性分箱与按年配对重抽样。`choose` 只用于前一年的验证集，固定所选门槛后再调用 `apply_cutoff` 评价下一年。`replay` 接收已经确定的原始触发布尔向量，禁止把无资格时点提前从时钟删除。
+
+从仓库根目录执行 `python -B -m unittest discover -s src/conditional_alert/tests -t src -p test_metrics.py`，可用人工事件逐项对比单臂、模型验证和系统回放的输出。参见[合并时刻示例](RESULTS.md#人工事件的冷却与合并)。
