@@ -204,3 +204,46 @@ def test_repeat_freeze():
     for family, count in enumerate([38, 46, 108, 69, 42, 15]):
         assert sum(r['params'][0] == family for r in eligible) == count
     assert not (TABLES / 'b0005' / 'warnings.csv').exists()
+
+def test_sixth_matched_sources():
+    import json
+    from collections import defaultdict
+    from audit_wind import TABLES
+    from relay import rank
+    repeated = json.loads((TABLES / 'b0006' / 'frozen.json').read_text())
+    prior = json.loads((TABLES / 'b0004' / 'frozen.json').read_text())
+    assert not repeated['new'] and repeated['best'] == prior['best']
+    assert (repeated['first'], repeated['through'], repeated['unique']) == (119, 154, 1823)
+    lines = (TABLES / 'development.jsonl').read_text().splitlines()[118:154]
+    groups = defaultdict(dict)
+    passed = ties = paired = 0
+
+    def eligible(s):
+        return s['bad'] == s['jbad'] == 0
+
+    for gen, line in enumerate(lines, 119):
+        for r in json.loads(line)['rows']:
+            p, s = r['params'], r['scores']
+            key = (gen, *p[:5], *p[6:])
+            assert s and p[5] not in groups[key]
+            groups[key][p[5]] = s
+            passed += eligible(s)
+            ties += rank(s) == rank(prior['best']['scores'])
+            assert rank(s) <= rank(prior['best']['scores'])
+    assert len(groups) == 72 and sum(map(len, groups.values())) == 429
+    assert (passed, ties) == (201, 3)
+    ids = (1, 6, 7, 8, 9, 10)
+    complete = [g for g in groups.values() if set(g) == set(ids)]
+    assert len(complete) == 69
+    assert [sum(eligible(g[i]) for g in complete) for i in ids] == [29, 35, 35, 31, 29, 37]
+    assert all(eligible(g[i]) for g in complete if eligible(g[1]) for i in ids)
+    assert [sum(g[i]['early'] >= g[1]['early'] and g[i]['false'] < g[1]['false']
+                for g in complete) for i in ids] == [0, 7, 6, 7, 21, 24]
+    for gen in range(148, 155):
+        x, y = [k for k in groups if k[0] == gen]
+        assert [i for i in range(len(x)) if x[i] != y[i]] in ([3], [4])
+        for i in groups[x].keys() & groups[y].keys():
+            paired += 1
+            for metric in ('early', 'hits', 'false', 'raw_bad', 'bad', 'jbad'):
+                assert groups[x][i][metric] == groups[y][i][metric]
+    assert paired == 41
