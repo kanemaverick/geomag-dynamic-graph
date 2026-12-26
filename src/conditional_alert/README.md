@@ -84,3 +84,7 @@ python -B src/conditional_alert/check_history.py
 ## 复算 R03 结构对比
 
 在仓库根执行 `python -B src/conditional_alert/check_r03.py`，可用标准库核对[年度表](tables/README.md#r03-配对检验年表)里的预设配对和年度差。缺测保护的情景、自然样本支持与外推限制见[结构复测结果](RESULTS.md#r03-三项结构复测)。
+
+## R04 发报时机与年度约束
+
+[拟合前的四项配对方案](R04.md)固定主要输入，分别检验年度损失、首次越线路径、场内排序和三小时冷却。本轮只研究已见开发年份。
