@@ -11,7 +11,7 @@ import one_hour
 from one_hour import DEV, FIELDS, save, evaluate, failure, rank, signal, verdict
 
 LIMITS = (range(1001),range(-100,301),range(101),range(101),range(-200,1001),range(-200,1001))
-DOMAIN = (range(6),range(4),range(102),range(101),range(5),range(17),
+DOMAIN = (range(6),range(4),range(102),range(101),range(5),range(21),
           range(1001),range(102),range(101),(*range(-100,101),999))
 TRIALS = ((6,-10),(6,10),(7,-5),(7,5))
 
@@ -63,7 +63,9 @@ def mask(inputs,row):
     keep |= (False,seed&(v>=.95)&(r<.35),a&(v>=.98)&(r<.10),
              a&(v>=.97)&(evidence[0]>=970)&(r<.20),a&gate&(r<.20))[shield]
     mode = source
-    if mode >= 11:
+    if mode >= 17:
+        source = 1
+    elif mode >= 11:
         source = (1, 7, 10)[(mode - 11) % 3]
     silent = ~(a|j|p|b)
     if source < 6:
@@ -77,7 +79,17 @@ def mask(inputs,row):
     extra = add & (v>=minimum/1000) & (r<ar/100) & (q>=aq/100) & (evidence[family]>=cut)
     if offset!=999:
         extra &= m+offset*h/100 > -50
-    if mode >= 11:
+    if mode >= 17:
+        # Contemporaneous corroboration. Never release a held candidate later.
+        _, _, low, cross, _, _, prior, now, adjacent = evidence
+        usable = adjacent & np.r_[False, ok[:-1]]
+        wind_up = (now >= 1) & (now > prior)
+        low_up = (low >= 10) & (low > np.r_[0., low[:-1]])
+        cross_up = (cross >= 10) & (cross > np.r_[0., cross[:-1]])
+        ground_up = low_up | cross_up
+        support = (wind_up, ground_up, wind_up & ground_up, wind_up | ground_up)[mode - 17]
+        extra &= gate | (q >= .50) | (usable & support)
+    elif mode >= 11:
         # Only a genuinely new, off-window proposal may be held for one tick.
         hold = ok & extra & ~keep & ~gate & (q < .50)
         extra = extra & ~hold

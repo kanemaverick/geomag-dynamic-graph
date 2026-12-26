@@ -23,7 +23,7 @@ def test_decision():
             rng.random(120)>.1,rng.random(120),rng.random(120)>.7,rng.random(120)>.6]
     data = (*raw,[rng.uniform(-1,hi,120) for hi in (1000,60,30,30,1000,1000,2,2)] + [rng.random(120)>.2])
     for i in range(6):
-        for j in range(17):
+        for j in range(21):
             for h in range(5):
                 row = [i,j%4,60,30,h,j,450,50,20,100,60]
                 assert mask(data,row).tolist()==list(scalar(data,row))
@@ -166,7 +166,7 @@ def test_conditional_sources():
         assert canonical(row) == tuple(row)
         assert np.flatnonzero(mask(data, row)).tolist() == expected
         assert list(scalar(data, row)) == mask(data, row).tolist()
-    row[5] = 17
+    row[5] = 21
     assert canonical(row) is None
 
 
@@ -335,3 +335,38 @@ def test_seventh_delay_pairs():
     for g in complete:
         if eligible(g[1]):
             assert g[1]['early'] <= min(g[0]['early'], g[2]['early'])
+
+def test_immediate_confirmation():
+    n = 14
+    off = np.zeros(n, dtype=bool)
+    zero, one = np.zeros(n), np.ones(n)
+    ok, adjacent = ~off, ~off
+    ok[7] = False
+    adjacent[[0, 5]] = False
+    q, gate, a, k = zero.copy(), off.copy(), off.copy(), off.copy()
+    q[9] = .5
+    gate[10] = True
+    a[11] = True
+    k[12] = True
+    prior, now = zero.copy(), zero.copy()
+    now[[0, 1, 3, 5, 6, 8, 11]] = 1
+    prior[6] = 1
+    now[13] = .99
+    low = np.array([10, 0, 10, 11, 11, 12, 12, 0, 20, 0, 0, 20, 0, 9.])
+    cross = zero.copy()
+    cross[6] = 10
+    evidence = (one*900, zero, low, cross, zero, zero, prior, now, adjacent)
+    data = (a, off, off, off, q, zero, zero, one, ok, one, gate, k, evidence)
+    expected = {1: [0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 13],
+                14: [9, 10, 12], 17: [1, 3, 9, 10, 12],
+                18: [2, 3, 6, 9, 10, 12], 19: [3, 9, 10, 12],
+                20: [1, 2, 3, 6, 9, 10, 12]}
+    for source, indices in expected.items():
+        row = [0, 2, 101, 0, 0, source, 500, 20, 0, 0, 800]
+        assert canonical(row) == tuple(row)
+        active = mask(data, row)
+        assert np.flatnonzero(active).tolist() == indices
+        assert list(scalar(data, row)) == active.tolist()
+        for stop in range(1, n):
+            short = (*[s[:stop] for s in data[:-1]], tuple(x[:stop] for x in evidence))
+            np.testing.assert_array_equal(mask(short, row), active[:stop])

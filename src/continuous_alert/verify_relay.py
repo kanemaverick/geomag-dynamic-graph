@@ -11,7 +11,9 @@ def scalar(inputs,row):
     family,base,dr,dq,shield,source,minimum,ar,aq,offset,cut = row
     *streams,evidence = inputs
     mode = source
-    if mode >= 11:
+    if mode >= 17:
+        source = 1
+    elif mode >= 11:
         source = {11: 1, 12: 7, 13: 10, 14: 1, 15: 7, 16: 10}[mode]
     pending = None
     for i, values in enumerate(zip(*streams,evidence[0],evidence[family])):
@@ -48,7 +50,15 @@ def scalar(inputs,row):
             eligible = silent and eligible
         extra = (eligible and v>=minimum/1000 and r<ar/100 and q>=aq/100
                  and (offset==999 or m+h*offset/100>-50) and ev>=cut)
-        if mode >= 11:
+        if mode >= 17:
+            if extra and not gate and not (q >= .50):
+                extra = False
+                if i and evidence[8][i] and streams[8][i-1]:
+                    wind = evidence[7][i] >= 1 and evidence[7][i] > evidence[6][i]
+                    ground = any(series[i] >= 10 and series[i-1] < series[i]
+                                 for series in (evidence[2], evidence[3]))
+                    extra = {17: wind, 18: ground, 19: wind and ground, 20: wind or ground}[mode]
+        elif mode >= 11:
             due = (pending is not None and evidence[8][i] and silent and q >= pending
                    and v >= minimum/1000 and r < ar/100
                    and (offset == 999 or m+h*offset/100 > -50))
