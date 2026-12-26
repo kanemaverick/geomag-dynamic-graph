@@ -284,3 +284,54 @@ def test_one_tick_hold(source):
         for stop in (1, 2, 7, 11, 19):
             short = (*[s[:stop] for s in data[:-1]], tuple(x[:stop] for x in evidence))
             np.testing.assert_array_equal(mask(short, row), active[:stop])
+
+def test_seventh_delay_pairs():
+    import json
+    from collections import defaultdict, Counter
+    from audit_wind import TABLES
+    from relay import rank
+    prior, frozen = (json.loads((TABLES / name / 'frozen.json').read_text())
+                     for name in ('b0004', 'b0007'))
+    assert not frozen['new'] and frozen['best'] == prior['best']
+    assert (frozen['first'], frozen['through'], frozen['unique']) == (155, 199, 2360)
+    lines = (TABLES / 'development.jsonl').read_text().splitlines()[154:199]
+    groups = defaultdict(dict)
+    modes = ((1, 11, 14), (7, 12, 15), (10, 13, 16))
+    total = valid = passed = 0
+
+    def eligible(s):
+        return s['bad'] == s['jbad'] == 0
+
+    for gen, line in enumerate(lines, 155):
+        for r in json.loads(line)['rows']:
+            p, s = r['params'], r['scores']
+            total += 1
+            if s:
+                valid += 1
+                passed += eligible(s)
+                assert rank(s) < rank(frozen['best']['scores'])
+            if gen < 157:
+                assert p[5] <= 10
+                continue
+            triple = next(t for t in modes if p[5] in t)
+            key = (gen, *p[:5], triple[0], *p[6:])
+            index = triple.index(p[5])
+            assert index not in groups[key]
+            groups[key][index] = s
+    assert (total, valid, passed) == (537, 536, 210)
+    assert len(groups) == 171 and all(len(g) == 3 for g in groups.values())
+    assert [k[0] for k, g in groups.items() if not all(g.values())] == [188]
+    complete = [g for g in groups.values() if all(g.values())]
+    assert Counter(tuple(eligible(g[i]) for i in range(3)) for g in complete) == {
+        (False, False, False): 104, (True, True, True): 60, (False, False, True): 6}
+
+    def changes(i, j):
+        return [sum((g[i][metric] - g[j][metric]) * sign > 0 for g in complete)
+                for metric in ('early', 'hits', 'false', 'raw_bad') for sign in (1, -1)]
+
+    assert changes(1, 0) == [3, 51, 1, 59, 0, 114, 0, 119]
+    assert changes(1, 2) == [12, 7, 11, 0, 46, 0, 46, 0]
+    assert changes(2, 0) == [3, 51, 1, 59, 0, 122, 0, 125]
+    for g in complete:
+        if eligible(g[1]):
+            assert g[1]['early'] <= min(g[0]['early'], g[2]['early'])
