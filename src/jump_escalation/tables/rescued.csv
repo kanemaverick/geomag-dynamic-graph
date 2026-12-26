@@ -1,0 +1,6 @@
+year,model,event,issued,upgraded,blocker,held
+2017,low_joint,2017-09-14T18,2017-09-14T17,True,2017-09-14T15,False
+2021,low_normal,2021-04-17T05,2021-04-17T04,False,2021-04-17T02,True
+2021,low_joint,2021-04-17T05,2021-04-17T04,False,2021-04-17T02,True
+2021,low_joint,2021-08-27T18,2021-08-27T16,True,2021-08-27T15,False
+2024,low_normal,2024-08-12T04,2024-08-12T03,False,2024-08-12T01,True

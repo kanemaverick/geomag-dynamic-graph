@@ -17,12 +17,28 @@
 
 ## 模块索引
 
+以下索引包含原离线包的 26 个模块和后续新增的 `early_alert`、`station_gain`、`quiet_alert`、`jump_followup`、`jump_evolution`、`jump_clock`、`jump_escalation`、`arrival_delay`、`async_alert`、`uncertain_alert`、`autonomous_alert`、`hour_delay`、`continuous_alert` 和 `station_structure`。新增模块独立复算，未计入原离线包的文件清单与校验值。
+
 | 模块 | 内容 | 主要入口 |
 |---|---|---|
 | `data` | WDC Edinburgh 68 站 + OMNI2 小时数据管线、选站、QC 与审计 | `scripts/build_hourly.py`、`scripts/select_stations.py`、`tests/test_data_interface.py` |
 | `physics` | 台站相关网络物理验证：事件配对、超叠加历元、有向滞后、站影响与图快照 | `code/scripts/run_physics.py`、`code/src/geomag_physics/`、`tests/` |
 | `model` | 主实验：图神经网络 Dst 1–3 小时预报（2012–2024，WDC 68 站） | `code/exp_gnn_dst/scripts/`、`code/exp_gnn_dst/src/`、`tests/test_pipeline.py` |
 | `extension` | 追加研究：2025 外推、缺站屏蔽（masked_2324）、带符号边与绝对值边 | `code/experiment.py`、`code/infer.py`、`code/score.py`、`code/test_plan.py` |
+| [`early_alert`](early_alert/README.md) | Dst 首次越线的提前预警，比较四个分类器、物理模型及原图模型，核对虚警与发报延迟 | [结果](early_alert/RESULTS.md)、[复核记录](../docs/module-reports/early_alert/README.md)、`test_early.py` |
+| [`station_gain`](station_gain/README.md) | 台站能否提供额外预警信息，比较同族模型、驱动类型、急始和越线阶段 | [结果](station_gain/RESULTS.md)、[复核记录](../docs/module-reports/station_gain/README.md)、`test_gain.py` |
+| [`quiet_alert`](quiet_alert/README.md) | Bz 未持续南向且 Dst 未明显净降时的台站预警，约束虚警并逐年回放 | [结果](quiet_alert/RESULTS.md)、[复核记录](../docs/module-reports/quiet_alert/README.md)、`test_quiet.py` |
+| [`jump_followup`](jump_followup/README.md) | 多站正跳后 24 小时成暴与回落随访，逐年检查三小时预警和虚警 | [结果](jump_followup/RESULTS.md)、[复核记录](../docs/module-reports/jump_followup/README.md)、`test_jump.py` |
+| [`jump_evolution`](jump_evolution/README.md) | 正跳后四小时的南向驱动增强、纬度响应与回落速度，检验跨年虚警 | [结果](jump_evolution/RESULTS.md)、[复核记录](../docs/module-reports/jump_evolution/README.md)、`test_evolution.py` |
+| [`jump_clock`](jump_clock/README.md) | 正跳后 1–3、4–6、7–24 小时首次越线风险，检验候报和冷却阻塞 | [结果](jump_clock/RESULTS.md)、[复核记录](../docs/module-reports/jump_clock/README.md)、`test_clock.py` |
+| [`jump_escalation`](jump_escalation/README.md) | 分段风险、分级候报和冷却升级的批量对照及独立核算 | [结果](jump_escalation/RESULTS.md)、[复核记录](../docs/module-reports/jump_escalation/README.md)、`test_batch.py` |
+| [`arrival_delay`](arrival_delay/README.md) | 台站与整链延迟下的重训、发报时钟及逐场挽回核对 | [结果](arrival_delay/RESULTS.md)、[复核记录](../docs/module-reports/arrival_delay/README.md)、`test_arrival.py` |
+| [`async_alert`](async_alert/README.md) | 多路异步输入、断更补估及延迟发报的逐年对照 | [结果](async_alert/RESULTS.md)、[复核记录](../docs/module-reports/async_alert/README.md)、`test_async.py` |
+| [`uncertain_alert`](uncertain_alert/README.md) | Dst 补估区间、过早发报与跨年虚警控制 | [结果](uncertain_alert/RESULTS.md)、[复核记录](../docs/module-reports/uncertain_alert/README.md)、`test_bands.py` |
+| [`autonomous_alert`](autonomous_alert/README.md) | 连续候选筛选、发报条件与后期年度复核 | [结果](autonomous_alert/RESULTS.md)、[复核记录](../docs/module-reports/autonomous_alert/README.md)、`test_search_batch.py` |
+| [`hour_delay`](hour_delay/README.md) | Dst 晚一小时的跨年预警与漏报分解 | [结果](hour_delay/RESULTS.md)、[复核记录](../docs/module-reports/hour_delay/README.md)、`test_one_hour.py` |
+| [`continuous_alert`](continuous_alert/README.md) | Dst 晚一小时的独立补报与连续研究 | [结果](continuous_alert/RESULTS.md)、[复核记录](../docs/module-reports/continuous_alert/README.md)、`test_relay.py` |
+| [`station_structure`](station_structure/README.md) | 台站空间特征、双分支网络与逐年重训 | [结果](station_structure/RESULTS.md)、[复核记录](../docs/module-reports/station_structure/README.md)、`test_structure.py` |
 | `risk` | 附录探索性检验：宏观网络量对 3 小时内 Dst ≤ −50 nT 首次越线概率的边际贡献 | `code/`、`REPORT.md`、`metrics_summary.csv` |
 | `blind` | 不读取历史 Dst 的独立回放对照 | `prep.py`、`fit.py`、`predict.py`、`score.py`、`verify.py` |
 | `latency` | 延迟 1 小时发布的独立回放对照 | 同 `blind` 结构，`verify.py` |

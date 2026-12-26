@@ -1,0 +1,7 @@
+rule,metric,reference,total,low,high,min_leave,max_leave
+cool3,early,shuffle,1,-7.0,10.0,-2,3
+cool3,hits,shuffle,13,-5.0,35.0,4,15
+cool3,false,shuffle,-8,-28.0,12.024999999999636,-14,0
+merge24,early,shuffle,2,-6.0,11.0,-1,4
+merge24,hits,shuffle,12,-6.0,35.0,3,14
+merge24,false,shuffle,0,-12.0,13.0,-4,3
