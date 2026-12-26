@@ -46,6 +46,14 @@
 | `aecheck` | AE 与 OMNI/京都数据一致性复核 | `aecheck/`（见模块 README）、`monthly.csv`、`RESULTS_ZH.md` |
 | `audit` | 跨模块独立复核与打包审计（31 项离线检查） | `verify_all.py`、`package.py`、`packcheck.py`、`README.md`、`REPRODUCE.md` |
 
+## 后续独立模块
+
+下列工作在原 26 个离线模块之后开展，单独记录核验范围。
+
+|模块|研究问题|入口|
+|---|---|---|
+|[conditional_alert](conditional_alert/README.md)|Dst 迟到一小时，如何区分台站对迟到量补估和未来首次越线的贡献|[检验方案](conditional_alert/DESIGN.md) · [核验记录](../docs/module-reports/conditional_alert/README.md)|
+
 ## 典型离线复核命令
 
 ```sh
