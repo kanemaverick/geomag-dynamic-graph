@@ -24,3 +24,18 @@ python -B -m pytest -q test_structure.py
 [门控网络](dual.py)将 25 项基础输入编码为 16 维，将每个尺度的 21 维输入用共享线性层和 SiLU 编码为 8 维，再将三个尺度投影至 12 维。驱动编码与三尺度覆盖率生成 12 个 sigmoid 门值。融合层与基础输入的线性支路共同打分。[第二批](phase.py)只在训练段逐站拟合风场响应回归，四分类使用 softmax，未到的 Dst 仅定义监督标签。
 
 [逐年训练](experiment.py)保留私有预测供[独立复核](review.py)，不保存模型到仓库。annual.csv 记录验证预算、门槛和测试统计。paired.csv 的得失对 J 计算。changes.csv 只记录存在不同结果的事件，−1 代表漏报，0 代表零提前。false_changes.csv 为主候选与 J 不同的虚警首发时刻。uncertainty.csv 以年份为单位配对重抽十年 5,000 次，种子 42，给出差值分位数及去任一年范围。所有年份已见，区间未校正选优，不能推断上线效果。数据来源与引用见[致谢](../../DATA_AND_ACKNOWLEDGEMENTS.md)。
+
+## 第三批 · Dst 辅助监督
+
+[预登记](AUX_DESIGN.md) · [结果与机制检验](AUX_RESULTS.md) · [训练](delayed.py)
+
+沿用第一批环境及缓存，OUT3 为新的仓库外目录。第一批预测须与原代码、观测与时钟匹配。使用下列命令，开发期验收后再运行后期。
+
+```sh
+python -B delayed.py "$QC" "$SOURCE" "$OUT1" "$OUT3" 2015 2021
+python -B delayed.py "$QC" "$SOURCE" "$OUT1" "$OUT3" 2022 2024
+python -B review.py "$CACHE" "$SOURCE" "$WORK" "$OUT3" --aux
+python -B -m pytest -q test_structure.py
+```
+
+[机制表](tables/delayed/mechanisms.csv)按年和输入分别统计全部合资格小时及整小时提前机会中的有效回归目标数 n、绝对误差和与均值，单位 nT。持续性假定变化为零。hours 与 early_hours 是全体合资格小时和提前机会数。AP 在全年合资格小时上计算，同一输入同年两行重复给出该年的 AP，汇总时每年只计一次。[交互表](tables/delayed/interactions.csv)用空间表征的辅助学习增量减去相应对照的增量。正的虚警差代表更多虚警。

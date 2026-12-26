@@ -18,12 +18,16 @@ class Dual(nn.Module):
         self.output = nn.Sequential(nn.Linear(28, 12), nn.SiLU(), nn.Linear(12, 1))
         self.skip = nn.Linear(25, 1)
 
-    def forward(self, x):
+    def joint(self, x):
         u, s = x[:, :25], x[:, 25:].reshape(-1, 3, 21)
         history = self.driver(u)
         local = self.pool(self.station(s).flatten(1))
         weight = torch.sigmoid(self.reliability(torch.cat((history, s[:, :, :3].flatten(1)), 1)))
-        return (self.output(torch.cat((history, weight*local), 1)) + self.skip(u)).flatten()
+        hidden = self.output[1](self.output[0](torch.cat((history, weight*local), 1)))
+        return (self.output[2](hidden) + self.skip(u)).flatten(), hidden
+
+    def forward(self, x):
+        return self.joint(x)[0]
 
 
 def fit_gate(x, y, w, test, seed):
