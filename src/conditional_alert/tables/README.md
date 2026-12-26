@@ -71,3 +71,10 @@ view 的 on 表示台站准时。仅 timing 另列 late1 和 out3，分别指站
 |fallback|guard 减 plain，关闭整个台站附加项|wind、coverage、noise|
 
 [check_r03.py](../check_r03.py) 从年表复核同样本、同触发计数、主比较、去一年总差与虚警增加年份。若两臂年度总数一致，仍需检查逐时掩码和同一事件的匹配才能说明原因。没有补报训练行。
+
+## R04 年度与配对表
+
+- [r04_year.csv](r04_year.csv) 收录 18 个臂、7 年、两套动作规则的 252 个计数位置。键为 `route,arm,view,rule,year`。`view=on` 表示台站按规定时钟可见。`cool3` 为主口径，`merge24_same_raw` 对同一批原始触发按 24 小时合并。模型名和对照顺序见[拟合前方案](../R04.md)。
+- `n_events,n_eligible` 为全年事件数与合资格小时数。`raw,raw_bad` 为冷却前的原始触发和空触发数。`issued` 为实际发报数或链数。`early,two,hits,missed` 为至少提前一小时、提前两小时、命中和漏报场次。`false,g_false,other_false` 为虚警总数与正跳窗内、窗外虚警，按实际首发或链首分组。链内匹配用实际触发时刻。
+- [r04_pairs.csv](r04_pairs.csv) 有 14 个同路线配对 × 7 年 × 两种规则，共 196 行。增加 `ref` 标明对照。`gained,lost` 为按同一事件键匹配的新增与丢失提前场数。`d_early,d_hits,d_false` 为主臂减对照，正的虚警差表示虚警增加。
+- [检查程序](../check_r04.py)使用上述两表和 [hist_year.csv](hist_year.csv) 的开发年参照。程序检查分母、计数关系与配对可行性，输出去一年差和相对 A、J 的年度失败条件。汇总表不能重建具体事件身份、阈值或完整触发序列。
