@@ -165,3 +165,5 @@ python -B src/conditional_alert/check_r03.py
 [R08 预登记](../../../src/conditional_alert/R08.md)固定两项主比较、七折计分、假分区和条件诊断，复用前两轮的拟合时钟与发报规则。
 
 [R08 可移植实现](../../../src/conditional_alert/r08/README.md)的 31 项合成测试通过，覆盖缺区回退、尺度、系数方程、固定置换及交互。尚不能从测试判断开发年预警收益。
+
+[R09 设计](../../../src/conditional_alert/R09.md)已核对前推截止年、时钟、固定配对和年度约束。三条路线独立复拟同一主候选，重合的拟合不作重复证据。
