@@ -147,3 +147,7 @@ python -B src/conditional_alert/check_r03.py
 ## R06 方法登记
 
 2026 年 12 月 27 日在拟合前核对[成对实验](../../../src/conditional_alert/R06.md)的共同样本、按折输入、两项主要比较和错时对照。限定于 2015–2021 已见开发年，三小时冷却为主口径。
+
+## R06 数值核验
+
+[共同实现](../../../src/conditional_alert/r06/README.md)可用 `python -B -m unittest discover -s src/conditional_alert/r06 -t src` 运行。14 项合成测试核对可见时钟、背景、掩码和两类优化器。连同此前各目录共 233 项通过，原有六项年度检查通过。本次只提交算法与测试。
