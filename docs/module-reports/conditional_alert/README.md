@@ -171,3 +171,5 @@ python -B src/conditional_alert/check_r03.py
 [R09 数值实现](../../../src/conditional_alert/r09/README.md)的 22 项合成测试已通过。检查涵盖连续小时差分、标签与权重、梯度、替代输入及驱动项。真实回放另需离线封存数据。
 
 [R10 设计](../../../src/conditional_alert/R10.md)在上一年验证时约束发报量，评价年不截断。等次数排名只作离线诊断。
+
+[R10 可移植实现](../../../src/conditional_alert/r10/README.md)的 36 项合成测试通过。验证时只让既定策略受 A 的相应计数约束，全年排名与发报过程分开。测试范围限纯函数。
