@@ -114,3 +114,14 @@ view 的 on 表示台站准时。仅 timing 另列 late1 和 out3，分别指站
 - `r08_errors.csv` 140 行，连续四臂、七年、五种 `horizon`。−1、0、1、2 为相对发报小时，`net3` 为预测的两端之差减实测的两端之差。`n` 是共同完整样本数，`sae`、`sse` 分别是绝对误差和与平方误差和。先合计再除以样本数，后者再开平方。每臂每步全年份共用 56,435 行。
 - `r08_groups.csv` 112 行，按两项主比较、两种规则、七年、四类分别报。`sync`、`ready_zero`、`unready` 分别为就绪且分区幅度为正、就绪且为零、未就绪。`no_chance` 表示没有合资格提前时点的事件。按先 e−2、再 e−1 取最早合资格时点。`events` 为场数，`q_early`、`ref_early`、`kept`、`gained`、`lost` 分别为 Q 早报、参照早报、共有、新增及丢失的早报。每个比较和规则分开核足 107 场，不能跨比较相加。
 - `eligible` 为按实际时点分组的合资格小时数，共 56,453 个。`q_false`、`ref_false` 为分别按实际虚警首发或链首分组的次数。无机会组没有对应的时点，三项均记 `NA`。它们和事件组使用不同分母。
+
+## R09 前推融合
+
+[研究设计](../R09.md)说明 2015—2021 开发回放、前推截止年、评分和验收规则。[核验脚本](../check_r09.py)按键检查以下六表。A 仅指 R05 additive，Q 为 R08 sectors/Q。历史原 A 记 HIST_A，历史数值仍从 hist_year.csv 的 A 行读取。以 cool3 为主，merge24_same_raw 保持相同的原始触发并按相邻差不超过 24 小时合链。F 在三条路线重复拟合，汇总时不重复累加。
+
+- [r09_year.csv](r09_year.csv) 有 252 行。route、arm、rule、year 标明路线、评分、规则与评价年。n_events、n_eligible 为事件和合资格小时。raw、raw_bad 是触发总数和未覆盖越线窗口的触发数。issued、early、two、hits、missed、false 分别为实际发报、提前至少一小时、提前两小时、命中、漏报和虚警，g_false 与 other_false 拆分沿用历史正跳窗口径。提前一小时为 early−two，当小时为 hits−early，总提前小时为 early+two。
+- [r09_pairs.csv](r09_pairs.csv) 有 252 行。ref_route、ref 为参照，route、arm 为主臂。n 后第一位为参照状态，第二位为主臂状态。m、0、1、2 对应漏报、当小时、提前一小时和两小时。每个配对每个规则单独核足 107 场。不要跨配对或规则累加场数。
+- [r09_flow.csv](r09_flow.csv) 有 21 行。主规则下 A、Q、F 分别按年度列出 no_opportunity 无合资格提前时点、not_triggered 有机会但未触发、blocked 有提前触发却被冷却挡住、early 已早报四类事件。opportunity、fire 分别是有机会和有提前触发的事件数，k 为全年原始触发小时数。
+- [r09_groups.csv](r09_groups.csv) 有 56 行。每年每条规则按 A、Q 实际早报事后分组，both、a_only、q_only、neither 依次为都早、仅 A 早、仅 Q 早、都没早。events 为组内事件数，missed、zero、one、two 为 F 对这些事件的四种结果。空组计数为 0，不计算比率。这些分组不参与选阈。
+- [r09_overlap.csv](r09_overlap.csv) 有 252 行。键同配对表。common_raw、common_issued、common_false 分别数双方同一时刻触发、实发和虚警。链式口径按链首。是否命中同一场另看配对表。
+- [r09_intervals.csv](r09_intervals.csv) 有 40 行。18 对加 F 对 HIST_A、J，按两种规则分列。min_omit 为每次删去一个年份后最小早报差。early、hits、false、hours 为主臂减参照的早报、命中、虚警、总提前小时差。lo 和 hi 是按七个年份等概率有放回配对抽七次、重复 20,000 组的 2.5% 和 97.5% 线性分位数。抽样引擎为 NumPy PCG64，种子 20261227。七年重抽只描述开发年敏感性。
