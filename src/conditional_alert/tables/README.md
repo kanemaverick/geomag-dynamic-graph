@@ -85,3 +85,12 @@ view 的 on 表示台站准时。仅 timing 另列 late1 和 out3，分别指站
 - `n_events,n_eligible` 为事件数和合资格小时数。`raw,raw_bad,issued` 为原始触发、空触发和实发或链数。`early,two,hits,missed` 分别为提前、提前两小时、命中和漏报场次。`false,g_false,other_false` 为虚警及其中正跳窗内、窗外次数，按实发或链首分组。链内匹配按实际触发时刻计提前。
 - [r05_pairs.csv](r05_pairs.csv) 增加 `ref`。15 组同路线配对 × 7 年 × 两种规则，共 210 行。`gained,lost` 逐场配对新增与丢失的提前，`d_early,d_hits,d_false` 分别为主臂减对照的提前、命中和虚警差。虚警差为正表示变差。
 - [核查程序](../check_r05.py)还读取 [hist_year.csv](hist_year.csv) 中的开发年和上轮联合参照。程序核分母、计数、参照一致性、配对可行性、去掉一年后的净差以及相对 A、J 逐年失败条件。汇总表无法重建具体事件身份、阈值或完整触发序列。
+
+## R06 新增台站一小时信息的配对比较
+
+限 2015—2021 开发年。见[设计](../R06.md)和[年度核对程序](../check_r06.py)。在仓库根目录运行 `python -B src/conditional_alert/check_r06.py`，同时读取原有 `hist_year.csv` 中对应七年的 A、J 参照。程序从三张汇总表重算配对、误差与年度判据。重建时钟、拟合、选阈和逐场身份核对需要本地原档。
+
+- `route` 取 continuous（连续回归排序）、window（近窗 H）、background（背景与负对照 H）、early_loss（目标比较，臂名前缀标明 H 或 E）。`arm` 见设计。20 个执行位置含 4 个重复验证，按 16 个不同配置解释。`rule` 取 cool3 或 merge24_same_raw。`year` 均为评价年。
+- [r06_year.csv](r06_year.csv) 有 280 行。`n_events` 是全年场数，`n_eligible` 为合资格小时数。`raw`、`raw_bad`、`issued` 为原始触发、空触发、冷却或合并后发报。`early` 含 `two`，分别为至少提前一小时、提前两小时的场数。`hits` 包括零提前，`missed` 为漏报，`false` 为虚警次数。`g_false` 与 `other_false` 为既有正跳诊断窗内外的虚警，分组只作事后诊断。
+- [r06_pairs.csv](r06_pairs.csv) 有 350 行。21 个同路线配对和 4 个跨路线配对，各含两规则、七年。`ref_route` 和 `ref` 标记参照。`nXY` 的 X 为参照状态，Y 为当前状态，m、0、1、2 依次表示漏报、零提前、提前一小时、提前两小时。这 16 格之和是当年事件数。虚警不占事件格。
+- [r06_errors.csv](r06_errors.csv) 有 245 行。`n`、`sae`、`sse` 分别为样本数、绝对误差和、平方误差和。`horizon` 为 −1、0、1、2 时是连续 Dst 的共同时点，合并后用 Σsae/Σn 和 √(Σsse/Σn) 求 MAE、RMSE，单位 nT。H 或 E 为各自的二元目标，Brier 分数为 Σsse/Σn，取全部合资格时点。禁止将回归排序分数当概率，或用不同目标的 Brier 直接评优。
