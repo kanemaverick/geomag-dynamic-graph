@@ -1,0 +1,13 @@
+{
+  "budget": 5,
+  "model": "obrien_tuned",
+  "threshold": 57.144065856933594,
+  "events": 21,
+  "raw": 48,
+  "hits": 17,
+  "early": 13,
+  "two": 3,
+  "false": 5,
+  "false3": 10,
+  "primary": 1
+}

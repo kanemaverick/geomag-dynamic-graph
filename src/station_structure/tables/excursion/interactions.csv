@@ -1,0 +1,13 @@
+rule,metric,reference,total,low,high,min_leave,max_leave
+cool3,early,net,-5,-20.0,10.0,-8,-1
+cool3,early,reverse,-5,-16.0,7.0,-8,-2
+cool3,hits,net,-16,-47.0,16.0,-24,-4
+cool3,hits,reverse,-7,-22.0,8.0,-11,-3
+cool3,false,net,-44,-78.0,-16.0,-46,-27
+cool3,false,reverse,-11,-37.0,15.0,-18,-2
+merge24,early,net,-11,-28.0,5.0,-15,-5
+merge24,early,reverse,-6,-18.0,7.0,-10,-3
+merge24,hits,net,-19,-52.0,15.0,-28,-6
+merge24,hits,reverse,-6,-23.0,10.0,-10,-1
+merge24,false,net,-15,-31.02499999999999,2.0,-18,-10
+merge24,false,reverse,-6,-21.0,9.0,-9,-1

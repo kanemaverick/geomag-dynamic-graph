@@ -1,0 +1,39 @@
+{
+  "best": {
+    "gen": 12,
+    "params": [
+      6,
+      1,
+      64,
+      6,
+      -76,
+      50,
+      35,
+      7,
+      97,
+      2
+    ],
+    "scores": {
+      "early": 1,
+      "hits": 1,
+      "false": -10,
+      "raw_bad": -32,
+      "g_false": -3,
+      "other_false": -7,
+      "bad": 0,
+      "gain": 1,
+      "lost": 0,
+      "more": 0,
+      "below": 0,
+      "over": 0,
+      "jbad": 0,
+      "je": 1,
+      "jh": 1,
+      "jf": -5,
+      "leave": 0,
+      "stable": 4
+    }
+  },
+  "stop": "plateau",
+  "unique": 204
+}

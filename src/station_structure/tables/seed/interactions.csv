@@ -1,0 +1,13 @@
+rule,metric,family,total,low,high,min_leave,max_leave
+cool3,early,old,18,3.0,34.0,12,20
+cool3,early,new,-15,-30.0,-1.0,-17,-10
+cool3,hits,old,32,13.0,51.0,25,33
+cool3,hits,new,-15,-32.0,2.0,-18,-10
+cool3,false,old,5,-23.0,35.0,-5,11
+cool3,false,new,-15,-41.0,11.0,-21,-6
+merge24,early,old,19,6.0,33.0,13,20
+merge24,early,new,-17,-32.0,-3.0,-18,-11
+merge24,hits,old,31,13.0,49.0,24,32
+merge24,hits,new,-13,-30.0,4.0,-16,-8
+merge24,false,old,0,-18.0,20.0,-7,4
+merge24,false,new,-7,-28.0,11.0,-11,1
