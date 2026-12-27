@@ -125,3 +125,18 @@ view 的 on 表示台站准时。仅 timing 另列 late1 和 out3，分别指站
 - [r09_groups.csv](r09_groups.csv) 有 56 行。每年每条规则按 A、Q 实际早报事后分组，both、a_only、q_only、neither 依次为都早、仅 A 早、仅 Q 早、都没早。events 为组内事件数，missed、zero、one、two 为 F 对这些事件的四种结果。空组计数为 0，不计算比率。这些分组不参与选阈。
 - [r09_overlap.csv](r09_overlap.csv) 有 252 行。键同配对表。common_raw、common_issued、common_false 分别数双方同一时刻触发、实发和虚警。链式口径按链首。是否命中同一场另看配对表。
 - [r09_intervals.csv](r09_intervals.csv) 有 40 行。18 对加 F 对 HIST_A、J，按两种规则分列。min_omit 为每次删去一个年份后最小早报差。early、hits、false、hours 为主臂减参照的早报、命中、虚警、总提前小时差。lo 和 hi 是按七个年份等概率有放回配对抽七次、重复 20,000 组的 2.5% 和 97.5% 线性分位数。抽样引擎为 NumPy PCG64，种子 20261227。七年重抽只描述开发年敏感性。
+
+## R10 发报量约束
+
+[研究设计](../R10.md)给出 2015—2021 七折开发期、模型、可见时钟及验证选阈。各表由[核验脚本](../check_r10.py)读取。A 是第五轮 additive，Q 是第八轮 Q，F 为第九轮原融合。历史参照 HIST_A、J 来自 hist_year.csv 的 A、J。主规则 cool3 的冷却间隔为三小时。merge24_same_raw 用同一批原始触发按相邻差不超过 24 小时合链。重复的执行位置只用于跨路线复核。
+
+- [r10_year.csv](r10_year.csv) 有 308 行。route、arm、rule、year 标明路线、策略、规则与评价年。n_events、n_eligible 为事件和合资格小时。raw、raw_bad 是触发总数和未覆盖越线窗口的触发数。issued、early、two、hits、missed、false 分别为实际发报或链首、提前至少一小时、提前两小时、命中、漏报和虚警。g_false、other_false 以原有正跳窗分列虚警。提前一小时为 early−two，当小时为 hits−early，总提前小时为 early+two。
+- [r10_pairs.csv](r10_pairs.csv) 有 322 行。以 ref_route、ref 为参照，route、arm 为比较对象。n 加两个字符，前者为参照的状态，后者为比较对象的状态。m、0、1、2 分别为漏报、当小时、提前一小时、提前两小时。每一格按事件计。
+- [r10_overlap.csv](r10_overlap.csv) 有 322 行。common_raw、common_issued、common_false 分别统计两策略同刻原始触发、实发或链首、虚警。共同命中场数要从转移矩阵计算。cool3 下 raw−issued 是被冷却挡住的触发次数。
+- [r10_budget.csv](r10_budget.csv) 有 154 行。每个位置和年份列出原始触发 raw、冷却实发 issued、虚警 false。anchor 是上一年 A 采用标准法所得的三个实际计数，cap 是各策略验证时适用的上限，val 是其验证实绩，eval 是次年实绩。标准 raw 上限 104，故未单独限制实发时其逻辑上限也为 104。标准虚警上限为 10。评价年不适用这些上限。
+- [r10_rank.csv](r10_rank.csv) 有 35 行。每年只在合资格时点做离线等次数排序，有限零分也可入选。tied 是全体合资格中等于最后入选分数的时点数，selected_tied 为其中入选数。issued 固定为 16，其余字段同年度表。此处各时点需知道全年排名。
+- [r10_false.csv](r10_false.csv) 有 42 行。三小时规则实发虚警先分出 previous 即 t−1 首次越线，余按下一次越线时点分为 next3_6、next7_24。未见者按有无完整 24 小时随访分为 none24、short。只在同年内判断。
+- [r10_changes.csv](r10_changes.csv) 有 21 行。P 对 A、F、V 的虚警以实发时点求集合差和交集。new、removed、same 分别为新增、消除、同刻，后缀为相同的五类。均为事后描述。
+- [r10_intervals.csv](r10_intervals.csv) 有 50 行。23 个岗内配对及 P 对两项历史参照，每种规则各一行。差值均按比较对象减参照。min_omit 为删去任一年后早报净差的最小值，d_raw、d_issued 为触发差和实发差。early、hits、false、hours、issued 加后缀 lo、hi 表示按年成对重抽总差的 2.5% 和 97.5% 分位数。pass_r09、pass_r10 分列原判据和增加总实发约束的判据，retain_f 仅在 P/F 检查保住早报且减少虚警。1 为通过，0 表示未通过或不适用。仅主规则参与判定。
+
+核验脚本检查表间关系和既有对照，不能从汇总计数重建原始评分、门槛或事件身份。
