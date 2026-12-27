@@ -143,3 +143,7 @@ python -B src/conditional_alert/check_r03.py
 ## R05 计算与接口检查
 
 [四项实现](../../../src/conditional_alert/r05/README.md)按拟合前登记单独核对。在仓库根执行 `python -B -m unittest discover -s src/conditional_alert/r05 -t src`。误差缩放、逐年分库、站值交互、尾部损失各通过 7、8、9、12 项。另有 3 项跨包测试，检查首达计数与质量传递、关闭站值交互和负例损失的数值。合计 39 项，连同此前各目录共 214 项，无跳过。原有五个年度核查程序通过。本次只提交实现和合成检查。
+
+## R06 方法登记
+
+2026 年 12 月 27 日在拟合前核对[成对实验](../../../src/conditional_alert/R06.md)的共同样本、按折输入、两项主要比较和错时对照。限定于 2015–2021 已见开发年，三小时冷却为主口径。
