@@ -104,3 +104,13 @@ view 的 on 表示台站准时。仅 timing 另列 late1 和 out3，分别指站
 - [r07_flow.csv](r07_flow.csv) 共 21 行。三小时冷却的 C、S、B 各七年。`opportunity` 为有提前发报资格的场数，`fire` 为有原始提前触发的场数，`blocked` 为提前触发均被挡住的场数，`early` 为最终早报场数。`k` 是所有合资格小时的原始触发总次数。
 - [r07_rank.csv](r07_rank.csv) 共 21 行。S/C、B/C、B/S 各七年。`both_opportunity` 和 `no_opportunity` 区分有无共同提前机会。其余排名统计只含有机会的场次。`rank_up/same/down` 按最佳名次是否前移、不变、后移计场。`inside/straddles/outside` 按新臂同分名次区间与参照 K 的相对位置计场，末位 ≤K 为在内，首位 >K 为在外，其余跨界。`sum_dk` 是对有机会的每场重复计入当年 ΔK 后的和，不能当作年度总触发次数差。`sum_rank_gain` 为参照名次减新名次之和，`sum_dm` 是两者之和，即逐场 Δ(K−r) 的总和。
 - `gained/lost` 记录早报新增及丢失。`lost_without_fire/lost_blocked` 按新臂没有原始提前触发、触发均被挡住划分丢失。`lost_inside/outside/straddles` 按参照 K 划分同一批丢失。`gain_without_ref_fire/gain_ref_blocked` 按参照臂未提前触发或触发被挡划分新增。排名仅在发报锁定后计算。
+
+## R08　低磁纬分区与混合降幅
+
+[预登记](../R08.md)　[结果](../RESULTS.md)　[核对程序](../check_r08.py)。六表只含已见开发年份的汇总。运行 `python -B src/conditional_alert/check_r08.py` 复算年度计数、配对、验收、分组和误差汇总。不能从表内还原逐时评分、首次越线时刻或再训练模型。
+
+- `r08_year.csv` 280 行、`r08_pairs.csv` 266 行，沿用 R07 同类字段。`sectors` 为主分类，`residual` 为连续预测，`placebo` 检查空间归属，`wind` 为太阳风交互。前两条路线同名臂的拟合目标不同。sectors 与 placebo 的 Q 为独立复现，统计配置时只计一次。配对以参照为行、新模型为列，m、0、1、2 分别表示漏报、越线当小时、提前 1 小时和提前 2 小时。
+- `r08_flow.csv` 21 行与 `r08_rank.csv` 14 行沿用 R07 同类字段，只针对主分类 C、P、Q 及 Q/P、Q/C。年度排名仅作事后诊断。三小时冷却主判与 24 小时链式敏感性使用相同原始触发。
+- `r08_errors.csv` 140 行，连续四臂、七年、五种 `horizon`。−1、0、1、2 为相对发报小时，`net3` 为预测的两端之差减实测的两端之差。`n` 是共同完整样本数，`sae`、`sse` 分别是绝对误差和与平方误差和。先合计再除以样本数，后者再开平方。每臂每步全年份共用 56,435 行。
+- `r08_groups.csv` 112 行，按两项主比较、两种规则、七年、四类分别报。`sync`、`ready_zero`、`unready` 分别为就绪且分区幅度为正、就绪且为零、未就绪。`no_chance` 表示没有合资格提前时点的事件。按先 e−2、再 e−1 取最早合资格时点。`events` 为场数，`q_early`、`ref_early`、`kept`、`gained`、`lost` 分别为 Q 早报、参照早报、共有、新增及丢失的早报。每个比较和规则分开核足 107 场，不能跨比较相加。
+- `eligible` 为按实际时点分组的合资格小时数，共 56,453 个。`q_false`、`ref_false` 为分别按实际虚警首发或链首分组的次数。无机会组没有对应的时点，三项均记 `NA`。它们和事件组使用不同分母。
