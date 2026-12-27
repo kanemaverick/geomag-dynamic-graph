@@ -175,3 +175,5 @@ python -B src/conditional_alert/check_r03.py
 [R10 可移植实现](../../../src/conditional_alert/r10/README.md)的 36 项合成测试通过。验证时只让既定策略受 A 的相应计数约束，全年排名与发报过程分开。测试范围限纯函数。
 
 [R11 设计](../../../src/conditional_alert/R11.md)分开检验输入、训练配对、磁经分区和时序变换，预先固定 M/F、M/X 两项主检验。
+
+[R11 可移植实现](../../../src/conditional_alert/r11/README.md)的 43 项合成测试通过，覆盖配对索引、损失与梯度、四区共同掩码、单年时钟和提前机会分类。真实回放另需封存输入。
