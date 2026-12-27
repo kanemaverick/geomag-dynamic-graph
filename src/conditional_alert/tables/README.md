@@ -94,3 +94,13 @@ view 的 on 表示台站准时。仅 timing 另列 late1 和 out3，分别指站
 - [r06_year.csv](r06_year.csv) 有 280 行。`n_events` 是全年场数，`n_eligible` 为合资格小时数。`raw`、`raw_bad`、`issued` 为原始触发、空触发、冷却或合并后发报。`early` 含 `two`，分别为至少提前一小时、提前两小时的场数。`hits` 包括零提前，`missed` 为漏报，`false` 为虚警次数。`g_false` 与 `other_false` 为既有正跳诊断窗内外的虚警，分组只作事后诊断。
 - [r06_pairs.csv](r06_pairs.csv) 有 350 行。21 个同路线配对和 4 个跨路线配对，各含两规则、七年。`ref_route` 和 `ref` 标记参照。`nXY` 的 X 为参照状态，Y 为当前状态，m、0、1、2 依次表示漏报、零提前、提前一小时、提前两小时。这 16 格之和是当年事件数。虚警不占事件格。
 - [r06_errors.csv](r06_errors.csv) 有 245 行。`n`、`sae`、`sse` 分别为样本数、绝对误差和、平方误差和。`horizon` 为 −1、0、1、2 时是连续 Dst 的共同时点，合并后用 Σsae/Σn 和 √(Σsse/Σn) 求 MAE、RMSE，单位 nT。H 或 E 为各自的二元目标，Brier 分数为 Σsse/Σn，取全部合资格时点。禁止将回归排序分数当概率，或用不同目标的 Brier 直接评优。
+
+## R07 有限修正与提前触发
+
+限 2015—2021 已见开发年。[实验设计](../R07.md)列出四条路线及各臂。运行 `python -B src/conditional_alert/check_r07.py`，程序复用 [R06 的计数函数](../check_r06.py)，并读取 `hist_year.csv` 中同年 A/J 及 `r06_year.csv` 中 C/S 参照。汇总只支持计数核查，无法恢复逐时分数或重建模型。
+
+- [r07_year.csv](r07_year.csv) 共 266 行，沿用上方 R06 年表字段。路线为 bounded、event_loss、persistent、drift。19 个执行位置包括重复拟合的 C、S、B，按 15 种配置解释。`rule` 分 cool3 和 merge24_same_raw。
+- [r07_pairs.csv](r07_pairs.csv) 共 266 行，按同路线 19 个比较、七年、两种规则。`nXY` 的 X 为参照，Y 为新臂，m、0、1、2 分别指漏报、零提前、早一小时、早两小时。每一行的 16 格合计为当年事件数。
+- [r07_flow.csv](r07_flow.csv) 共 21 行。三小时冷却的 C、S、B 各七年。`opportunity` 为有提前发报资格的场数，`fire` 为有原始提前触发的场数，`blocked` 为提前触发均被挡住的场数，`early` 为最终早报场数。`k` 是所有合资格小时的原始触发总次数。
+- [r07_rank.csv](r07_rank.csv) 共 21 行。S/C、B/C、B/S 各七年。`both_opportunity` 和 `no_opportunity` 区分有无共同提前机会。其余排名统计只含有机会的场次。`rank_up/same/down` 按最佳名次是否前移、不变、后移计场。`inside/straddles/outside` 按新臂同分名次区间与参照 K 的相对位置计场，末位 ≤K 为在内，首位 >K 为在外，其余跨界。`sum_dk` 是对有机会的每场重复计入当年 ΔK 后的和，不能当作年度总触发次数差。`sum_rank_gain` 为参照名次减新名次之和，`sum_dm` 是两者之和，即逐场 Δ(K−r) 的总和。
+- `gained/lost` 记录早报新增及丢失。`lost_without_fire/lost_blocked` 按新臂没有原始提前触发、触发均被挡住划分丢失。`lost_inside/outside/straddles` 按参照 K 划分同一批丢失。`gain_without_ref_fire/gain_ref_blocked` 按参照臂未提前触发或触发被挡划分新增。排名仅在发报锁定后计算。
