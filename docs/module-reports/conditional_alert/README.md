@@ -151,3 +151,7 @@ python -B src/conditional_alert/check_r03.py
 ## R06 数值核验
 
 [共同实现](../../../src/conditional_alert/r06/README.md)可用 `python -B -m unittest discover -s src/conditional_alert/r06 -t src` 运行。14 项合成测试核对可见时钟、背景、掩码和两类优化器。连同此前各目录共 233 项通过，原有六项年度检查通过。本次只提交算法与测试。
+
+## R07 开发年比较登记
+
+[预定条件及判据](../../../src/conditional_alert/R07.md)限定于 2015—2021 已见开发年。主候选分别与两项对照比较。全年排名只作事后诊断。
