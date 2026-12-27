@@ -169,3 +169,5 @@ python -B src/conditional_alert/check_r03.py
 [R09 设计](../../../src/conditional_alert/R09.md)已核对前推截止年、时钟、固定配对和年度约束。三条路线独立复拟同一主候选，重合的拟合不作重复证据。
 
 [R09 数值实现](../../../src/conditional_alert/r09/README.md)的 22 项合成测试已通过。检查涵盖连续小时差分、标签与权重、梯度、替代输入及驱动项。真实回放另需离线封存数据。
+
+[R10 设计](../../../src/conditional_alert/R10.md)在上一年验证时约束发报量，评价年不截断。等次数排名只作离线诊断。
