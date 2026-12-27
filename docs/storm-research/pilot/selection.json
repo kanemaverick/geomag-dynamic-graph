@@ -1,0 +1,81 @@
+{
+  "n": 4282,
+  "window": "2022 Jan-Jun, latest target strictly before July UTC",
+  "units": "nT",
+  "horizon_h": [
+    1,
+    2,
+    3
+  ],
+  "observed_std_change": [
+    4.10167,
+    6.65107,
+    8.35814
+  ],
+  "persist": {
+    "rmse": [
+      4.10167,
+      6.65108,
+      8.35814
+    ],
+    "bias": [
+      -0.00444,
+      -0.00607,
+      -0.00747
+    ],
+    "std_change": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "static": {
+    "rmse": [
+      3.80704,
+      6.38958,
+      8.0006
+    ],
+    "bias": [
+      -0.05501,
+      0.16858,
+      0.32666
+    ],
+    "std_change": [
+      0.98663,
+      1.27772,
+      1.8368
+    ],
+    "corr_predicted_change_with_observed_change": [
+      0.40854,
+      0.29836,
+      0.30385
+    ]
+  },
+  "dynamic": {
+    "rmse": [
+      3.809,
+      6.39141,
+      8.0073
+    ],
+    "bias": [
+      0.04448,
+      0.13122,
+      0.34531
+    ],
+    "std_change": [
+      0.97015,
+      1.26661,
+      1.82612
+    ],
+    "corr_predicted_change_with_observed_change": [
+      0.40942,
+      0.29724,
+      0.30124
+    ]
+  },
+  "residual_corr_static_dynamic": [
+    0.9998073557263939,
+    0.9999766431746074,
+    0.9999643022684552
+  ]
+}

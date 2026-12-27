@@ -1,0 +1,99 @@
+{
+  "nature": "engineering trial only, 2021 training and 2022 validation, no 2023-24 data",
+  "seed": 42,
+  "config": {
+    "history_hours": 12,
+    "horizons": [
+      1,
+      2,
+      3
+    ],
+    "baseline_window": 48,
+    "baseline_min_periods": 6,
+    "val_start": "2022-01-01T00",
+    "test_start": "2023-01-01T00",
+    "graph_signal": "dH_1h",
+    "graph_min_overlap": 10,
+    "graph_corr_threshold": 0.7,
+    "graph_threshold_mode": "hard",
+    "graph_corr_power": 1.0,
+    "graph_topk": 0,
+    "graph_norm": "sym",
+    "graph_self_loop": 1.0,
+    "geo_length_scale_km": 3500.0,
+    "hidden_dim": 48,
+    "global_dim": 32,
+    "num_gnn_layers": 2,
+    "gnn_use_interaction": true,
+    "gnn_pooling": "att_max_std",
+    "temporal_encoder": "gru",
+    "dropout": 0.25,
+    "use_ar_skip": true,
+    "epochs": 1,
+    "batch_size": 256,
+    "lr": 0.0008,
+    "weight_decay": 0.001,
+    "grad_clip": 2.0,
+    "early_stop_patience": 9,
+    "loss_type": "rmse",
+    "huber_delta": 15.0,
+    "lr_scheduler": "cosine",
+    "num_threads": 2,
+    "val_seed": 42,
+    "test_seeds": [
+      42,
+      123,
+      456
+    ]
+  },
+  "torch": "2.6.0+cpu",
+  "station_count": 68,
+  "n_train": 8698,
+  "n_val": 8698,
+  "n_test": 0,
+  "eval_test": false,
+  "trial_sha256": "9b80ba16a7d6981f110be5817a17407a6664df476093604b344e6e0941c4a217",
+  "source_qc_sha256": "495486a4c548f1b5881b793fb3b936ff25e82c915d1c1ddd1bb22d6417e23c89",
+  "issue_times_utc": [
+    "2021-01-03T11",
+    "2021-12-31T20",
+    "2022-01-03T11",
+    "2022-12-31T20"
+  ],
+  "persistence_rmse": [
+    4.1144245415230145,
+    6.677464046923319,
+    8.393812117143103
+  ],
+  "persistence_mean": 6.395233568529812,
+  "models": {
+    "gnn_dynamic_obs": {
+      "rmse_h1_h2_h3": [
+        3.818138143883674,
+        6.425705045526188,
+        8.060188548079541
+      ],
+      "rmse_mean": 6.101343912496468,
+      "seconds": 27.5425544000027,
+      "changed_tensors": 48,
+      "n_params": 91387,
+      "epochs": 1,
+      "batches": 34,
+      "state_sha256": "cf01b712a3ed0334f4a24f47bd81287bd6cac3bb98e6c5ac81a94d7942256433"
+    },
+    "gnn_static_geo": {
+      "rmse_h1_h2_h3": [
+        3.8162851866001453,
+        6.4232777325548005,
+        8.054777011152584
+      ],
+      "rmse_mean": 6.09811331010251,
+      "seconds": 26.139591599996493,
+      "changed_tensors": 48,
+      "n_params": 91387,
+      "epochs": 1,
+      "batches": 34,
+      "state_sha256": "631eb28adfff144c66d3d82b0858ded55d4188d1cbc37ce453ca4706a6d55fd5"
+    }
+  }
+}

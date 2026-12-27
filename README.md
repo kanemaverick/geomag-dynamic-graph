@@ -3,6 +3,23 @@
 **Dynamic Coupling of Geomagnetic Observatory Networks and Short-Term Geomagnetic Storm Forecasting**
 （WDC 68-Station & SuperMAG Polar Benchmarks）
 
+## 磁暴提前预警研究阶段归档　2026 年 12 月 27 日
+
+**[阶段小结与全部对照表](docs/storm-research/README.md)**　·　[复算与来源](docs/storm-research/CHECKS.md)　·　[短训练试验](docs/storm-research/pilot/README.md)
+
+在 2015—2024 年的 178 场 Dst 首次越线中，模拟只有 Dst 晚到两小时，整套发报方案 J 相对异步基准 A 从 34 场早报增至 47 场，虚警从 119 次减至 81 次。两者都使用台站。单独考察最新站值时，它们对填补过去一小时缺失的 Dst 帮助最大，对未来两小时的预测帮助有限。结论限于历史回放。
+
+|研究记录|原始结果与方法|跨批次汇总|
+|---|---|---|
+|DeepSeek 协作研究|[十年发报对照](src/autonomous_alert/RESULTS.md) · [延迟下的台站贡献](src/uncertain_alert/RESULTS.md) · [规则搜索](src/continuous_alert/RESULTS.md)|[25 批台站结构研究](src/station_structure/PROGRESS.md) · [14 个模块](src/README.md)|
+|Codex 独立研究|[R01—R11 结果](src/conditional_alert/RESULTS.md) · [预登记与方法](src/conditional_alert/README.md)|[七年开发对照表](docs/storm-research/codex.csv) · [年度核验](docs/module-reports/conditional_alert/README.md)|
+
+两条研究线均已收束，仍保留 J。下文保留[组员原版](https://github.com/kanemaverick/geomag-dynamic-graph/tree/77c39dbb2ac2b96fb7cd8f1234ffe9f955a1f7d4)的说明，原版论文、课件、基线代码及数据说明未改动。
+
+---
+
+## 原项目说明
+
 本仓库是课程研究项目《地磁台站动态耦合与磁暴短时预警》的公开基线（tag `v1.0-baseline`），收录论文、课堂汇报材料、科学插图、五月磁暴离线交互图、课堂复核实验、全部分析代码与核验文档。研究主体为 2012–2024 年 WDC Edinburgh 全球 68 个地磁台站小时均值网络与 NASA SPDF OMNI2 太阳风 / 京都 Dst 数据，另含 SuperMAG / BAS 极区（Dst 与 AE）基准与若干附录实验。
 
 > 本仓库只公开**代码、论文成品、插图、演示材料与汇总指标表**。原始地磁台站序列、逐时派生观测表、模型权重与大型离线复现包（约 170 MB 的 `evidence-full.zip` 及 4 个分包）**不在本仓库内**，需要时请按 [docs/DELIVERY.txt](docs/DELIVERY.txt) 向作者索取或按 [data/README.md](data/README.md) 从公开数据中心重新获取。
