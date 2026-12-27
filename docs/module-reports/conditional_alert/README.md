@@ -173,3 +173,5 @@ python -B src/conditional_alert/check_r03.py
 [R10 设计](../../../src/conditional_alert/R10.md)在上一年验证时约束发报量，评价年不截断。等次数排名只作离线诊断。
 
 [R10 可移植实现](../../../src/conditional_alert/r10/README.md)的 36 项合成测试通过。验证时只让既定策略受 A 的相应计数约束，全年排名与发报过程分开。测试范围限纯函数。
+
+[R11 设计](../../../src/conditional_alert/R11.md)分开检验输入、训练配对、磁经分区和时序变换，预先固定 M/F、M/X 两项主检验。
