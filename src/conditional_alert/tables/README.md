@@ -140,3 +140,15 @@ view 的 on 表示台站准时。仅 timing 另列 late1 和 out3，分别指站
 - [r10_intervals.csv](r10_intervals.csv) 有 50 行。23 个岗内配对及 P 对两项历史参照，每种规则各一行。差值均按比较对象减参照。min_omit 为删去任一年后早报净差的最小值，d_raw、d_issued 为触发差和实发差。early、hits、false、hours、issued 加后缀 lo、hi 表示按年成对重抽总差的 2.5% 和 97.5% 分位数。pass_r09、pass_r10 分列原判据和增加总实发约束的判据，retain_f 仅在 P/F 检查保住早报且减少虚警。1 为通过，0 表示未通过或不适用。仅主规则参与判定。
 
 核验脚本检查表间关系和既有对照，不能从汇总计数重建原始评分、门槛或事件身份。
+
+## R11 提前时点排序
+
+[方案](../R11.md)与[实现](../r11/README.md)规定训练时钟和配对方式。以下七表共 1,202 行，限 2015—2021 开发期。[核验脚本](../check_r11.py)另读 r10_year.csv 中的 A、F 和 hist_year.csv 中开发年 HIST_A、J。跨路线重复执行的位置不能相加。主规则 cool3 间隔至少三小时，merge24_same_raw 将同一组触发按相邻差不超过 24 小时合链。
+
+- [r11_year.csv](r11_year.csv) 有 322 行，按 route、arm、rule、year 区分路线、策略、规则、评价年。n_events 为越线场次，n_eligible 为合资格小时。raw、raw_bad 分别是触发次数和未覆盖越线窗口的触发次数。issued 是实际发报次数或链首数。early、two、hits、missed 分别为早报、提前两小时、总命中、漏报场次。early−two 给出提前一小时场次，hits−early 给出当小时命中，early+two 为总提前小时。false 为虚警次数，g_false 和 other_false 按原有正跳窗分列虚警。
+- [r11_pairs.csv](r11_pairs.csv) 有 350 行。每个岗内比较、每种规则及每年一张 4×4 事件转移矩阵。ref_route、ref 是参照，route、arm 为比较对象。n 后第一字符标参照状态，第二字符标比较对象状态。m、0、1、2 对应漏报、当小时、提前一小时、提前两小时。M/T 两处均留。
+- [r11_overlap.csv](r11_overlap.csv) 有 350 行，键同转移表。common_raw、common_issued、common_false 为同刻触发、同刻实发、同刻虚警次数。链式合并时后两项按链首。计数与是否命中同一事件分开。
+- [r11_flow.csv](r11_flow.csv) 有 42 行。按 timing 路线的六种 arm 和 year 列出 cool3 结果。no_chance、no_trigger、blocked、early 依次为无合资格提前点、有机会但没有提前触发、提前触发全被冷却挡住、已早报。四类互斥。跨模型的机会状态交叉表仅留本地。
+- [r11_rank.csv](r11_rank.csv) 有 42 行，键同机会表。各年从合资格时点中按分数降序、同分按 UTC 早者优先，含零分，与已选时点至少相隔三小时，取 16 个再按时间匹配。tied、selected_tied 为最终入选边界分数在全池同分时点数和实际入选数。其余字段同年度表。仅作离线比较。
+- [r11_race.csv](r11_race.csv) 有 42 行，键同机会表。comparable 是当小时与至少一个提前时点均合资格的场次。higher、equal、lower 是该场最高提前分相对当小时分严格大于、相等、小于的场次。该表不参与拟合或选阈。
+- [r11_intervals.csv](r11_intervals.csv) 有 54 行。25 个岗内配对位置另加 M/HIST_A、M/J，每种规则各一行。差值均为比较对象减参照。min_omit 为去掉任一年后最小早报差。d_raw 和 d_issued 是触发、实发合计差。pass_r09、pass_r10 标记原判和严格判，1 为通过，敏感性行的零仅为占位。early、hits、false、hours、issued 加后缀 _lo、_hi，给出七年成对重抽 20,000 次的五项总差 2.5% 和 97.5% 线性分位数。抽样只描述已见年。
